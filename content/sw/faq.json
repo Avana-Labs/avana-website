@@ -65,7 +65,7 @@
         {
           "id": "what-are-the-main-protocol-modules",
           "q": "Ni sehemu gani kuu za itifaki ya Avana?",
-          "a": "Uhifadhi: LPVault isiyobadilika kwa kila itifaki ya AMM kwa kila mnyororo, na leja ya Collateralization. Akaunti na tokeni: VaultToken na VaultTokenFactory, PositionProxy na ProxyManager. Sera: AaveAdapter (sehemu ya kuingia ya mkopaji), RiskModule (ukaguzi), MarketRegistry (masoko, njia, hali ya pause, breakers) na ParameterStore (vigezo vya hatari).\n\nOracles: LPOracle kwa kila soko na DebtOracle kwa kila mali ya deni isiyo GHO. Ufilisishaji: LPVaultSwap, mikataba ya njia za swap na PayoutEscrow, pamoja na msaidizi wa umma wa ufilisishaji wa flash wa Avana kwa waitaji wasioshikilia chochote cha mali ya deni. Ulipaji kwa dhamana hutumia chanzo cha flash juu ya Aave V3 Pool. Miundombinu: AvanaTimelock, Lock na Lens ya kusoma tu. Sehemu ya Wasanidi huorodhesha kila mkataba kwenye ukurasa wake wa Mikataba."
+          "a": "Custody: an immutable LPVault per AMM protocol per chain, and the Collateralization ledger. Accounts and tokens: VaultToken and VaultTokenFactory, PositionProxy and ProxyManager. Policy: the AaveAdapter (borrower entry point), RiskModule (checks), MarketRegistry (markets, routes, pause state, breakers) and ParameterStore (risk parameters).\n\nOracles: an LPOracle per market and a DebtOracle per non-GHO debt asset. Liquidation: LPVaultSwap, swap-route contracts and the PayoutEscrow, plus Avana's public flash liquidation helper for callers that hold none of the debt asset. Repay with collateral uses a flash source over the Aave V3 Pool. Infrastructure: AvanaTimelock and Lock. The Developers section lists every contract on its Contracts page."
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "id": "how-is-borrowing-capacity-calculated",
           "q": "Kiasi cha mikopo kinahesabiwaje?",
-          "a": "Uwezo wa kukopa = thamani ya nafasi ya LP × LP Collateral Factor, na LP Collateral Factor = Collateral Factor ya tokeni ya chini kabisa × kipengele cha hatari cha bwawa. Uwezo pia hutegemea deni lililopo, vikomo, ukwasi unaopatikana wa mstari wa mkopo na ukaguzi wa oracle.\n\nThamani za mfano: nafasi ya Uniswap v3 ya USDC/USDT yenye thamani ya $20,000 na Collateral Factor ya 80.00% hutoa $16,000 ya dhamana iliyopimwa. Lens inapendekeza kukopa hadi kipimo cha afya cha 1.10 (14,546.91 USDC hapa) na huonyesha kiwango cha juu kwa 1.00 (15,921.97 USDC)."
+          "a": "Borrowing capacity = LP position value × LP Collateral Factor, and LP Collateral Factor = lowest token Collateral Factor × pool risk factor. Capacity also depends on existing debt, caps, the credit line's available liquidity and oracle checks.\n\nExample values: a USDC/USDT Uniswap v3 position worth $20,000 with a Collateral Factor of 80.00% gives $16,000 of weighted collateral. The app recommends borrowing up to a health factor of 1.10 (14,546.91 USDC here) and shows the maximum at 1.00 (15,921.97 USDC)."
         },
         {
           "id": "why-is-borrow-power-lower-than-lp-value",
           "q": "Kwa nini nguvu ya kukopa ni chini ya thamani yangu ya LP?",
-          "a": "Collateral Factor huacha nafasi kwa mabadiliko ya bei, impermanent loss, mabadiliko ya masafa na gharama za ufilisishaji. Kipengele cha hatari cha bwawa ni 90% kwa kiwango cha juu. Kwa USDC/USDT, vipengele vya tokeni vya 90% na kipengele cha hatari cha bwawa cha 88.89% hutoa Collateral Factor ya 80%, kwa hivyo loan-to-value ya kufungua kwenye kipimo cha afya cha Lens cha 1.10 ni si zaidi ya takriban 72.7%.\n\nTofauti kati ya thamani na uwezo hutofautiana kati ya masoko kwa sababu kila soko lina kipengele chake cha hatari cha bwawa."
+          "a": "The Collateral Factor leaves room for price moves, impermanent loss, range changes and liquidation costs. The pool risk factor is at most 90%. For USDC/USDT, token factors of 90% and a pool risk factor of 88.89% give a Collateral Factor of 80%, so the opening loan-to-value at the recommended health factor of 1.10 is at most about 72.7%.\n\nThe gap between value and capacity differs between markets because each market has its own pool risk factor."
         },
         {
           "id": "what-assets-can-i-borrow",
@@ -171,7 +171,7 @@
         {
           "id": "is-there-a-minimum-health-factor",
           "q": "Je, kuna kipimo cha afya cha chini cha kukopa?",
-          "a": "Kwenye mnyororo, kikomo pekee ni kipimo cha afya cha Aave cha 1.00. Mwito wa borrow hupokea kipimo chako cha afya cha chini na hurejeshwa (revert) chini yake. Lens inapendekeza kubaki sawa na au juu ya 1.10.\n\nHakuna deni la chini. Kiwango cha chini madhubuti cha afya kwa kila soko kipo lakini kimezimwa wakati wa uzinduzi."
+          "a": "On-chain, the only limit is Aave's health factor of 1.00. The borrow call takes your own minimum health factor and reverts below it. The app recommends staying at or above 1.10.\n\nThere is no minimum debt. A per-market hard health floor exists but is off at launch."
         }
       ]
     },
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Watumiaji hufuatilia nini baada ya kufungua nafasi?",
-          "a": "Wakopaji hufuatilia kipimo cha afya, deni, thamani ya dhamana, kiwango cha kukopa, hali ya masafa, hali ya bei ya soko na umbali hadi ufilisishaji. Lens hutoa thamani hizi, ikiwa ni pamoja na viasi vya kukopa vinavyopendekezwa na vya juu kabisa na nafasi iliyobaki ya vikomo.\n\nKatika mtiririko wa Multiply wa sandbox, watumiaji pia huona kiwango cha leverage na vidhibiti vya kufungua."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
         }
       ]
     }

@@ -125,7 +125,7 @@ export default async function AllowedPoolsPage({ params }: LocaleParamsProps) {
             <li>A fork check before the proposal asserts that a full liquidation never seizes more than the collateral.</li>
           </ul>
           <div className="doc-topic type-doc-body">
-            Example: token factors of 76% and a pool risk factor of 0.8948 give a collateral factor of 68%. That is a maximum loan-to-value of 68% at health factor 1.00 and a recommended 61.8% at the Lens&apos;s health factor of 1.10.
+            Example: token factors of 76% and a pool risk factor of 0.8948 give a collateral factor of 68%. That is a maximum loan-to-value of 68% at health factor 1.00 and a recommended 61.8% at the recommended health factor of 1.10.
           </div>
         </section>
 
@@ -161,7 +161,7 @@ export default async function AllowedPoolsPage({ params }: LocaleParamsProps) {
                 <tr><td className="px-4 py-2">Composition</td><td className="px-4 py-2"><code className="type-doc-inline-code">composition</code></td><td className="px-4 py-2">Token amounts a number of units holds at an oracle price vector, from oracle prices only</td></tr>
                 <tr><td className="px-4 py-2">Unwind</td><td className="px-4 py-2"><code className="type-doc-inline-code">unwind, releaseToDepositor, unitsOf</code></td><td className="px-4 py-2">Removing exactly the given units for seizure, repay with collateral and partial removal</td></tr>
                 <tr><td className="px-4 py-2">Fees</td><td className="px-4 py-2"><code className="type-doc-inline-code">collectFees</code></td><td className="px-4 py-2">Paying accrued fees to the depositor of record</td></tr>
-                <tr><td className="px-4 py-2">Risk metadata</td><td className="px-4 py-2"><code className="type-doc-inline-code">riskMetadata, riskStatus, checkReadSafe, consistencyDeviation</code></td><td className="px-4 py-2">Range status, pool lock, pool share and time-weighted depth for the RiskModule, the LPOracle and the Lens</td></tr>
+                <tr><td className="px-4 py-2">Risk metadata</td><td className="px-4 py-2"><code className="type-doc-inline-code">riskMetadata, riskStatus, checkReadSafe, consistencyDeviation</code></td><td className="px-4 py-2">Range status, pool lock, pool share and time-weighted depth for the RiskModule and the LPOracle</td></tr>
               </tbody>
             </table>
           </div>
@@ -207,7 +207,7 @@ export default async function AllowedPoolsPage({ params }: LocaleParamsProps) {
             <li>Generation-prefixed position key: the position key carries the generation in its high byte, so the LPVault always calls the right position manager even though token IDs overlap between generations. A pledge from another generation reverts with <code className="type-doc-inline-code">PoolMismatch</code>.</li>
             <li>Unstaked positions only: a pledge reverts with <code className="type-doc-inline-code">PositionEncumbered</code> when the owner is a gauge. The LPVault never stakes or approves a custodied NFT, so a pledged position stays unstaked until it returns to its depositor.</li>
             <li>Lock check: every custody, removal and quote reverts with <code className="type-doc-inline-code">PoolLocked</code> while the 6-field slot0 shows the pool locked.</li>
-            <li>Fees of an unstaked position are reduced by the pool&apos;s staked share and its unstaked fee. Fees are never collateral, so this changes only the borrower&apos;s yield, which the Lens reports per market.</li>
+            <li>Fees of an unstaked position are reduced by the pool&apos;s staked share and its unstaked fee. Fees are never collateral, so this changes only the borrower&apos;s yield.</li>
           </ul>
         </section>
 

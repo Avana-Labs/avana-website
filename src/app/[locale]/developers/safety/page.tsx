@@ -159,7 +159,7 @@ export default async function RiskFrameworkPage({ params }: LocaleParamsProps) {
                   <td className="px-4 py-2">28,120 GHO</td>
                 </tr>
                 <tr>
-                  <td className="px-4 py-2">Recommended borrow shown by the Lens, at health factor 1.10</td>
+                  <td className="px-4 py-2">Recommended borrow, at health factor 1.10</td>
                   <td className="px-4 py-2">About 25,560 GHO</td>
                 </tr>
                 <tr>
@@ -174,7 +174,7 @@ export default async function RiskFrameworkPage({ params }: LocaleParamsProps) {
             </table>
           </div>
           <p className="mt-4 type-doc-body">
-            Aave&apos;s rule is the only on-chain borrowing limit: an account may borrow up to a health factor of 1.00. The Lens shows a recommended borrow at 1.10 beside that maximum, because a loan opened at full capacity has no buffer. An optional per-market hard health floor exists, off at launch, and is set only if stress tests justify it.
+            Aave&apos;s rule is the only on-chain borrowing limit: an account may borrow up to a health factor of 1.00. The app shows a recommended borrow at 1.10 beside that maximum, because a loan opened at full capacity has no buffer. An optional per-market hard health floor exists, off at launch, and is set only if stress tests justify it.
           </p>
         </section>
 
@@ -396,7 +396,7 @@ export default async function RiskFrameworkPage({ params }: LocaleParamsProps) {
             <li>A price state of Cached or Expired, a route disagreement, or a stale debt feed</li>
           </ul>
           <p className="mb-4 type-doc-body">
-            For each market, the Lens reports vault-token supply alongside the liquidity held in the LPVault, so anyone can check on-chain that every vault token is backed one for one. Avana Labs publishes weekly usage reports and monthly revenue reports covering:
+            For each market, vault-token supply and the liquidity held in the LPVault are readable on-chain, so anyone can check on-chain that every vault token is backed one for one. Avana Labs publishes weekly usage reports and monthly revenue reports covering:
           </p>
           <ul className="list-disc space-y-2 ps-5 type-doc-body">
             <li>Figures per chain</li>

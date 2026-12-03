@@ -99,7 +99,7 @@ title: Contract Addresses
 | --- | --- | --- |
 | Hub | Tier 3. | @{aave.hubs.ethereum} |
 
-#### Lens modules (called only through Lens)
+#### Market pools (one per market)
 
 | Name | Address |
 | --- | --- |
@@ -114,7 +114,7 @@ test("Network data files fill @{key} cells, chain ID and explorer", () => {
   const [table, details] = network.sections[0].blocks;
   assert.equal(table.table.rows[0][2], "0x0000000000000000000000000000000000001001");
   assert.equal(details.type, "details");
-  assert.equal(details.title, "Lens modules (called only through Lens)");
+  assert.equal(details.title, "Market pools (one per market)");
   assert.equal(details.blocks[0].table.rows[0][1], book.addresses["markets.v4.poolId"]);
   assert.deepEqual([...used.get("ethereum-sepolia")].sort(), ["aave.hubs.ethereum", "markets.v4.poolId"]);
 });

@@ -110,7 +110,7 @@ export default async function PriceStatesPage({ params }: LocaleParamsProps) {
           </p>
           <ul className="list-disc space-y-2 ps-5 type-doc-body">
             <li>Avana never seizes an Expired market, so the value 1 only lowers the account&apos;s health factor and never sizes a seizure.</li>
-            <li>Avana&apos;s own valuations keep using the last accepted price: caps, the minimum pledge value, the restore amount of a rescue top-up and Lens previews.</li>
+            <li>Avana&apos;s own valuations keep using the last accepted price: caps, the minimum pledge value and the restore amount of a rescue top-up.</li>
             <li>A non-GHO debt asset whose DebtOracle is Expired is served at its last accepted price raised by <code className="type-doc-inline-code">debtStressRiseBps</code>, so stale debt counts higher, never lower.</li>
             <li>The Expired latch is set only from Chainlink source timestamps, never from a caught error, a failed configuration read or a gas shortfall.</li>
           </ul>
@@ -276,7 +276,7 @@ export default async function PriceStatesPage({ params }: LocaleParamsProps) {
             <li>The RiskModule refuses borrows and withdrawals with debt with <code className="type-doc-inline-code">PriceNotLive</code>. LPVaultSwap refuses to seize the market with <code className="type-doc-inline-code">StalePrice</code>. Repay and debt-free withdrawal continue.</li>
             <li>After 1 hour of Cached the market is Expired and serves 1, so Aave counts the collateral as worthless while repay and exits keep working; the oracle emits <code className="type-doc-inline-code">OutageExpiredLatched</code>. Operators follow P-02 and may switch to the standby route.</li>
             <li>The feed publishes again and the next poke accepts it, emitting <code className="type-doc-inline-code">GraceStarted</code> with an end time 1,800 seconds after the recovery.</li>
-            <li>For 30 minutes LPVaultSwap seizes only accounts below health factor 0.95; an account at 0.97 is refused with <code className="type-doc-inline-code">GraceHealthFactor</code>. After that, every account below 1.00 can be liquidated. The Lens price-state view shows the state and grace end throughout.</li>
+            <li>For 30 minutes LPVaultSwap seizes only accounts below health factor 0.95; an account at 0.97 is refused with <code className="type-doc-inline-code">GraceHealthFactor</code>. After that, every account below 1.00 can be liquidated.</li>
             <li>A debt asset behaves the same way through its DebtOracle, except that once Expired it serves the accepted price raised by the stress rise, so debt is never undervalued.</li>
           </ol>
         </section>

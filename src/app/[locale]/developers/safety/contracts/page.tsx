@@ -92,7 +92,7 @@ export default async function ContractsArchitecturePage({ params }: LocaleParams
                 </tr>
                 <tr>
                   <td className="px-4 py-2">Immutable</td>
-                  <td className="px-4 py-2">Each LPVault (one per AMM protocol per chain), Collateralization, vault tokens and the VaultTokenFactory, every PositionProxy and the ProxyManager, the Lock, swap-route versions, the flash source implementations, the payout escrow (PayoutEscrow), the AvanaTimelock, the Lens, the flash liquidation helpers</td>
+                  <td className="px-4 py-2">Each LPVault (one per AMM protocol per chain), Collateralization, vault tokens and the VaultTokenFactory, every PositionProxy and the ProxyManager, the Lock, swap-route versions, the flash source implementations, the payout escrow (PayoutEscrow), the AvanaTimelock, the flash liquidation helpers</td>
                   <td className="px-4 py-2">These hold the rules that bound every upgrade: positions return only to their depositor of record, the backing ledger and exposure counters, the seizure share and supply checks, the rule that seized vault tokens go only to LPVaultSwap, the flash-loan checks, escrowed payouts and the timelock&apos;s own delays and roles.</td>
                 </tr>
                 <tr>
@@ -107,7 +107,7 @@ export default async function ContractsArchitecturePage({ params }: LocaleParams
             An immutable component is replaced by deploying a new version and pointing the upgradeable layer at it through the timelock: a new swap route, or a new flash source for repay with collateral, at the normal delay, or, for an LPVault or ledger fault, offboarding the affected markets and relisting them on fixed contracts. A PositionProxy has no logic, no implementation pointer and no upgrade path; it executes only the AaveAdapter&apos;s calls, so account logic changes only with an AaveAdapter upgrade.
           </p>
           <p className="type-doc-body">
-            The Lens is a read-only periphery contract with no state and no admin. No core contract calls it or depends on what it returns, so it can be replaced at any time. The flash liquidation helper is also immutable periphery outside the core contracts, with no owner, admin, upgrade path, setter or sweep. One public instance per chain (<code className="type-doc-inline-code">IFlashLiquidator</code>) lets anyone liquidate without holding the debt asset, and an operator may deploy its own operator variant (<code className="type-doc-inline-code">IOperatorFlashLiquidator</code>). No core contract calls a helper: LPVaultSwap sees it as an ordinary caller.
+            The flash liquidation helper is immutable periphery outside the core contracts, with no owner, admin, upgrade path, setter or sweep. One public instance per chain (<code className="type-doc-inline-code">IFlashLiquidator</code>) lets anyone liquidate without holding the debt asset, and an operator may deploy its own operator variant (<code className="type-doc-inline-code">IOperatorFlashLiquidator</code>). No core contract calls a helper: LPVaultSwap sees it as an ordinary caller.
           </p>
         </section>
 

@@ -39,7 +39,6 @@ export const developerPaths = [
   "/developers/integrations/price-oracles",
   "/developers/integrations/router-contract",
   "/developers/integrations/price-states",
-  "/developers/integrations/lens",
   "/developers/integrations/market-lifecycle",
   "/developers/liquidation",
   "/developers/liquidation/liquidators",

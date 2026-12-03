@@ -65,7 +65,7 @@
         {
           "id": "what-are-the-main-protocol-modules",
           "q": "Avana protokolünün ana bölümleri nelerdir?",
-          "a": "Saklama: zincir başına AMM protokolü başına değiştirilemez bir LPVault ve Collateralization defteri. Hesaplar ve token'lar: VaultToken ve VaultTokenFactory, PositionProxy ve ProxyManager. Politika: AaveAdapter (borçlu giriş noktası), RiskModule (kontroller), MarketRegistry (piyasalar, rotalar, duraklatma durumu, devre kesiciler) ve ParameterStore (risk parametreleri).\n\nOracle'lar: piyasa başına bir LPOracle ve GHO dışındaki her borç varlığı için bir DebtOracle. Likidasyon: LPVaultSwap, swap rotası sözleşmeleri ve PayoutEscrow, artı borç varlığından hiç tutmayan çağıranlar için Avana'nın herkese açık flash likidasyon yardımcısı. Teminatla geri ödeme, Aave V3 Pool üzerinde bir flash kaynağı kullanır. Altyapı: AvanaTimelock, Lock ve salt okunur Lens. Geliştiriciler bölümü her sözleşmeyi Sözleşmeler sayfasında listeler."
+          "a": "Custody: an immutable LPVault per AMM protocol per chain, and the Collateralization ledger. Accounts and tokens: VaultToken and VaultTokenFactory, PositionProxy and ProxyManager. Policy: the AaveAdapter (borrower entry point), RiskModule (checks), MarketRegistry (markets, routes, pause state, breakers) and ParameterStore (risk parameters).\n\nOracles: an LPOracle per market and a DebtOracle per non-GHO debt asset. Liquidation: LPVaultSwap, swap-route contracts and the PayoutEscrow, plus Avana's public flash liquidation helper for callers that hold none of the debt asset. Repay with collateral uses a flash source over the Aave V3 Pool. Infrastructure: AvanaTimelock and Lock. The Developers section lists every contract on its Contracts page."
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "id": "how-is-borrowing-capacity-calculated",
           "q": "Borçlanma kapasitesi nasıl hesaplanır?",
-          "a": "Borçlanma kapasitesi = LP pozisyon değeri × LP Teminat Faktörü ve LP Teminat Faktörü = en düşük token Teminat Faktörü × havuz risk faktörü. Kapasite ayrıca mevcut borca, üst sınırlara, kredi hattının kullanılabilir likiditesine ve oracle kontrollerine bağlıdır.\n\nÖrnek değerler: %80.00 Teminat Faktörüne sahip $20,000 değerinde bir USDC/USDT Uniswap v3 pozisyonu $16,000 ağırlıklı teminat verir. Lens 1.10 sağlık faktörüne kadar borç almayı önerir (burada 14,546.91 USDC) ve azamiyi 1.00'da gösterir (15,921.97 USDC)."
+          "a": "Borrowing capacity = LP position value × LP Collateral Factor, and LP Collateral Factor = lowest token Collateral Factor × pool risk factor. Capacity also depends on existing debt, caps, the credit line's available liquidity and oracle checks.\n\nExample values: a USDC/USDT Uniswap v3 position worth $20,000 with a Collateral Factor of 80.00% gives $16,000 of weighted collateral. The app recommends borrowing up to a health factor of 1.10 (14,546.91 USDC here) and shows the maximum at 1.00 (15,921.97 USDC)."
         },
         {
           "id": "why-is-borrow-power-lower-than-lp-value",
           "q": "Borçlanma gücü, LP değerimden neden daha düşük?",
-          "a": "Teminat Faktörü fiyat hareketleri, geçici kayıp, aralık değişiklikleri ve likidasyon maliyetleri için pay bırakır. Havuz risk faktörü en fazla %90'dır. USDC/USDT için %90 token faktörleri ve %88.89 havuz risk faktörü %80 Teminat Faktörü verir, bu nedenle Lens'in 1.10 sağlık faktöründe açılış kredi-değer oranı en fazla yaklaşık %72.7'dir.\n\nDeğer ile kapasite arasındaki fark piyasalar arasında farklılık gösterir, çünkü her piyasanın kendi havuz risk faktörü vardır."
+          "a": "The Collateral Factor leaves room for price moves, impermanent loss, range changes and liquidation costs. The pool risk factor is at most 90%. For USDC/USDT, token factors of 90% and a pool risk factor of 88.89% give a Collateral Factor of 80%, so the opening loan-to-value at the recommended health factor of 1.10 is at most about 72.7%.\n\nThe gap between value and capacity differs between markets because each market has its own pool risk factor."
         },
         {
           "id": "what-assets-can-i-borrow",
@@ -171,7 +171,7 @@
         {
           "id": "is-there-a-minimum-health-factor",
           "q": "Borçlanma için asgari bir sağlık faktörü var mı?",
-          "a": "Zincir üstünde tek sınır Aave'nin 1.00 sağlık faktörüdür. Borçlanma çağrısı kendi asgari sağlık faktörünüzü alır ve bunun altında geri döner. Lens 1.10'da veya üzerinde kalmayı önerir.\n\nAsgari borç yoktur. Piyasa başına katı bir sağlık tabanı vardır ancak lansmanda kapalıdır."
+          "a": "On-chain, the only limit is Aave's health factor of 1.00. The borrow call takes your own minimum health factor and reverts below it. The app recommends staying at or above 1.10.\n\nThere is no minimum debt. A per-market hard health floor exists but is off at launch."
         }
       ]
     },
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Kullanıcılar bir pozisyon açtıktan sonra neyi izler?",
-          "a": "Borçlular sağlık faktörünü, borcu, teminat değerini, borçlanma oranını, aralık durumunu, piyasanın fiyat durumunu ve likidasyona olan mesafeyi izler. Lens, önerilen ve azami borç tutarları ile üst sınır boşluğu dahil bu değerleri sunar.\n\nSandbox Multiply akışında kullanıcılar ayrıca kaldıraç seviyesini ve çözme kontrollerini görür."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
         }
       ]
     }

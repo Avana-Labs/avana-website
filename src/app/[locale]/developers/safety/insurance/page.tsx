@@ -106,7 +106,7 @@ export default async function InsuranceFundsPage({ params }: LocaleParamsProps) 
             Example values; the funding ARFC sets the real ones. At an illustrative ratio of 20% (2,000 bps), a 2,000,000 GHO credit line on the Avana Ethereum Hub needs at least 400,000 GHO in its Umbrella. Raising one Spoke&apos;s draw cap from 1,200,000 to 1,250,000 GHO, so that the summed caps reach 2,050,000 GHO, needs at least 410,000 GHO; until Avana Labs funds 10,000 GHO more, the raise reverts.
           </div>
           <p className="type-doc-body">
-            Beyond the ratio, caps are sized so that each reserve covers two modelled losses per (Hub, debt asset): an incident term over a 48-hour window, which includes a debt-asset price rise, and a tail term for one pool token going to zero. The Lens reports the cap-based tail coverage, and monitoring warns below 150% of the minimum and pages below 100%.
+            Beyond the ratio, caps are sized so that each reserve covers two modelled losses per (Hub, debt asset): an incident term over a 48-hour window, which includes a debt-asset price rise, and a tail term for one pool token going to zero. Monitoring tracks the cap-based tail coverage, warns below 150% of the minimum and pages below 100%.
           </p>
         </section>
 
@@ -145,14 +145,14 @@ export default async function InsuranceFundsPage({ params }: LocaleParamsProps) 
           <ul className="mb-4 list-disc space-y-2 ps-5 type-doc-body">
             <li>Every drawing Spoke&apos;s draw cap on that (Hub, asset) is set to 0 through the Aave Guardian.</li>
             <li>Monitoring raises the <code className="type-doc-inline-code">UncoveredDeficit(hub, asset, amount)</code> alarm, which goes to lenders through the app.</li>
-            <li>The Lens publishes the uncovered amount and the deficit-adjusted share price, so every lender sees the loss before withdrawing.</li>
+            <li>The uncovered amount and the deficit-adjusted share price are public, so every lender sees the loss before withdrawing.</li>
             <li>The Aave DAO realizes the uncovered amount against supplier shares. A top-up by Avana Labs or the DAO before realization lets the coverage caller eliminate the remainder instead.</li>
           </ul>
           <div className="type-doc-code-block">
             <code className="type-doc-body text-gray-900">{"priceAdj = (A − uncovered) / Sh"}</code>
           </div>
           <div className="doc-topic type-doc-body">
-            Example values (Ethereum, GHO): the Hub&apos;s GHO has A = 2,000,000 GHO and Sh = 1,950,000 shares. A deficit of 130,000 GHO meets a reserve holding 100,000 GHO, because earlier coverage drew it below its 400,000 GHO minimum. After coverage 30,000 GHO stays uncovered. The Lens shows an adjusted price of (2,000,000 − 100,000 − 30,000) / (1,950,000 − 97,500) ≈ 1.00944 GHO per share, against an unadjusted 1.02564. A lender holding 18,525 shares, 1% of the remaining shares, bears 300 GHO of the loss once it is realized.
+            Example values (Ethereum, GHO): the Hub&apos;s GHO has A = 2,000,000 GHO and Sh = 1,950,000 shares. A deficit of 130,000 GHO meets a reserve holding 100,000 GHO, because earlier coverage drew it below its 400,000 GHO minimum. After coverage 30,000 GHO stays uncovered. The adjusted price is (2,000,000 − 100,000 − 30,000) / (1,950,000 − 97,500) ≈ 1.00944 GHO per share, against an unadjusted 1.02564. A lender holding 18,525 shares, 1% of the remaining shares, bears 300 GHO of the loss once it is realized.
           </div>
         </section>
 
@@ -176,7 +176,7 @@ export default async function InsuranceFundsPage({ params }: LocaleParamsProps) 
                 </tr>
                 <tr>
                   <td className="px-4 py-2">2. Preview</td>
-                  <td className="px-4 py-2">Avana&apos;s keeper previews the liquidation through the Lens: the bonus is the maximum 5%, and the collateral covers only 10,000 / 1.05 = 9,523.81 GHO of debt, so the preview flags a deficit.</td>
+                  <td className="px-4 py-2">Avana&apos;s keeper simulates the liquidation: the bonus is the maximum 5%, and the collateral covers only 10,000 / 1.05 = 9,523.81 GHO of debt, so the preview flags a deficit.</td>
                 </tr>
                 <tr>
                   <td className="px-4 py-2">3. Liquidation</td>

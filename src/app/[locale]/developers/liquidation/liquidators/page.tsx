@@ -377,12 +377,12 @@ export default async function DeveloperLiquidatorsPage({ params }: LocaleParamsP
         <section id="sizing" className="mb-10">
           <h2 className="mb-4 type-doc-section-title">Sizing a Call</h2>
           <p className="mb-4 type-doc-body">
-            Callers size each call from the Lens preview, <code className="type-doc-inline-code">previewLiquidation(proxy, debtReserveId, deadline)</code>. It returns LiquidationParams that can be sent unchanged, plus the expected seizure, the recovery floor, the gross and net payout, and the loss the caller may bear at oracle prices.
+            Callers size each call by simulating it against the current block: LiquidationParams that can be sent unchanged, plus the expected seizure, the recovery floor, the gross and net payout, and the loss the caller may bear at oracle prices.
           </p>
           <ul className="mb-4 list-disc space-y-2 ps-5 type-doc-body">
             <li>The preview sets routeMode to PrimaryThenBackup when the primary route of every pool token is usable, else BackupOnly. It leaves minPayout and maxShortfall at 0 and minAmounts empty, so the caller sets its own risk and capital limits.</li>
             <li>Set debtToCover to the previewed Aave amount: the repayment to Aave&apos;s target health factor, or the whole debt in the reserve when Aave&apos;s dust rule applies. There is no minimum size per call.</li>
-            <li>Aave V4&apos;s dust rule can raise the repayment needed to finish a liquidation to the whole debt. For a whole-debt close the Lens quotes debtToCover as the whole debt plus a 500 bps margin, rounded up, or stays at least 500 bps below Aave&apos;s dust boundary. Aave pulls only what it needs, and the rest returns inside keeperOut.</li>
+            <li>Aave V4&apos;s dust rule can raise the repayment needed to finish a liquidation to the whole debt. For a whole-debt close callers quote debtToCover as the whole debt plus a 500 bps margin, rounded up, or stays at least 500 bps below Aave&apos;s dust boundary. Aave pulls only what it needs, and the rest returns inside keeperOut.</li>
             <li>Set minPayout to the funding plus the previewed net payout, less at least 1% of that net payout.</li>
             <li>Set a deadline a short time ahead. 120 s is 10 Ethereum blocks and 60 Base blocks.</li>
             <li>Through a helper, read its maxFlashLoan and flashPremium, and set its top-up bound to at least the premium plus the previewed caller loss, less the previewed net payout.</li>
@@ -391,7 +391,7 @@ export default async function DeveloperLiquidatorsPage({ params }: LocaleParamsP
             Caller inputs are bounds, not exact values. A borrower who repays 1 wei, or repays enough to leave the debt just under the dust threshold, changes the amounts but not the outcome. Oversizing costs a self-funded caller nothing; through a helper it costs only the premium on the part Aave did not use.
           </p>
           <div className="mb-4 doc-topic type-doc-body">
-            Example: the Lens previews a whole debt of 1,950 USDC with a 500 bps margin, so debtToCover is 2,047.5 USDC. A 1-wei repayment lands first. Aave pulls 1,949.999999 USDC, and the 97.500001 USDC it did not pull returns to the caller inside keeperOut.
+            Example: a simulation shows a whole debt of 1,950 USDC with a 500 bps margin, so debtToCover is 2,047.5 USDC. A 1-wei repayment lands first. Aave pulls 1,949.999999 USDC, and the 97.500001 USDC it did not pull returns to the caller inside keeperOut.
           </div>
           <div className="mb-4 doc-topic type-doc-body">
             Example: the same 2,047.5 USDC borrowed whole through the public helper at 5 bps carries a 1.02375 USDC premium. LPVaultSwap pays the helper keeperOut = 2,118.3 USDC; the helper repays 2,048.52375 USDC and pays its caller 69.77625 USDC. The premium on the unused 97.5 USDC, 0.04875 USDC, falls on the caller alone.
@@ -437,7 +437,7 @@ export default async function DeveloperLiquidatorsPage({ params }: LocaleParamsP
             How Avana&apos;s keeper and other committed operators run liquidations:
           </p>
           <ul className="mb-4 list-disc space-y-2 ps-5 type-doc-body">
-            <li>Size by simulation: re-run the Lens preview for each account at each new block and keep signed calls current, with the helper&apos;s flash amount checked against the Aave V3 Pool&apos;s idle liquidity and the operator&apos;s own funds ready for the rest.</li>
+            <li>Size by simulation: re-simulate each account at each new block and keep signed calls current, with the helper&apos;s flash amount checked against the Aave V3 Pool&apos;s idle liquidity and the operator&apos;s own funds ready for the rest.</li>
             <li>Submit through private order flow on Ethereum, so a pending call is not front-run or left in the public mempool.</li>
             <li>Poke oracles: the LP Oracle and DebtOracle poke function is a permissionless cache write that keepers run on every feed update. LPVaultSwap also pokes the seized market and the repaid reserve inside every call. A poke needs a minimum amount of gas, and a gas-starved poke reverts the whole liquidation.</li>
             <li>Send one account per transaction. Separate transactions never contend for the lock, which is released at the end of each call.</li>

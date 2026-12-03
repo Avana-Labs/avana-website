@@ -30,7 +30,6 @@ const sections = [
   { id: "freeze", title: "Address Freeze and the Helper" },
   { id: "payouts", title: "Fees and Payouts" },
   { id: "deficits", title: "Deficits and Multi-Debt Accounts" },
-  { id: "preview", title: "Lens Preview" },
   { id: "removed", title: "Not in the Design" },
 ]
 
@@ -521,29 +520,6 @@ export default async function LiquidationDesignPage({ params }: LocaleParamsProp
           </p>
         </section>
 
-        <section id="preview" className="mb-10">
-          <h2 className="mb-4 type-doc-section-title">Lens Preview</h2>
-          <p className="mb-4 type-doc-body">
-            The Lens function <code className="type-doc-inline-code">previewLiquidation(proxy, debtReserveId, deadline)</code> returns ready-to-send liquidation parameters that can be submitted unchanged. It reports:
-          </p>
-          <ul className="mb-4 list-disc space-y-2 ps-5 type-doc-body">
-            <li>the health factor, the bonus, the Spoke&apos;s liquidation configuration and every gate evaluated as LPVaultSwap evaluates it;</li>
-            <li>the number of active committed operators, for information only, since it gates no liquidation;</li>
-            <li>the debt Aave would repay, sized with Aave V4&apos;s pinned liquidation formulas, including the whole-debt case of the dust rule;</li>
-            <li>the expected seizure and the recovery floor;</li>
-            <li>the expected gross payout (the funding returned plus the reward) and the expected net payout beyond the funding;</li>
-            <li>the expected caller loss: how far the payout can fall below the funding at oracle prices.</li>
-          </ul>
-          <p className="mb-4 type-doc-body">
-            The returned parameters have no funding field, because the caller always funds debtToCover itself. They carry a route mode (PrimaryThenBackup when every primary route is usable, otherwise BackupOnly), a minimum payout of 0 and a top-up limit of 0, which leaves those risk choices to the caller. For a whole-debt close the Lens adds a 500 bps margin to debtToCover; the part Aave does not pull returns to the caller.
-          </p>
-          <p className="mb-4 type-doc-body">
-            The preview reads no flash source and quotes no flash loan. A caller that borrows through a helper reads the helper&apos;s own maxFlashLoan and flashPremium quotes, and sets the helper&apos;s top-up bound to at least the premium plus the expected caller loss, minus the expected net payout.
-          </p>
-          <p className="mb-4 type-doc-body">
-            The Lens is periphery: no Avana contract calls it, and no result of it is used on-chain. On execution, Aave sizes the seizure and LPVaultSwap measures what was spent and seized.
-          </p>
-        </section>
 
         <section id="removed" className="mb-10">
           <h2 className="mb-4 type-doc-section-title">Not in the Design</h2>

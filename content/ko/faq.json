@@ -65,7 +65,7 @@
         {
           "id": "what-are-the-main-protocol-modules",
           "q": "Avana 프로토콜의 주요 부분은 무엇입니까?",
-          "a": "보관: 체인별 AMM 프로토콜당 하나의 불변 LPVault와 Collateralization 원장. 계정과 토큰: VaultToken과 VaultTokenFactory, PositionProxy와 ProxyManager. 정책: AaveAdapter(차입자 진입점), RiskModule(검사), MarketRegistry(마켓, 경로, 일시 중지 상태, 차단기), ParameterStore(리스크 파라미터).\n\n오라클: 마켓별 LPOracle과 GHO가 아닌 부채 자산별 DebtOracle. 청산: LPVaultSwap, 스왑 경로 컨트랙트, PayoutEscrow, 그리고 부채 자산을 전혀 보유하지 않은 호출자를 위한 Avana의 공개 플래시 청산 헬퍼. 담보로 상환은 Aave V3 Pool 위의 플래시 소스를 사용합니다. 인프라: AvanaTimelock, Lock, 읽기 전용 Lens. Developers 섹션의 Contracts 페이지에 모든 컨트랙트가 나열되어 있습니다."
+          "a": "Custody: an immutable LPVault per AMM protocol per chain, and the Collateralization ledger. Accounts and tokens: VaultToken and VaultTokenFactory, PositionProxy and ProxyManager. Policy: the AaveAdapter (borrower entry point), RiskModule (checks), MarketRegistry (markets, routes, pause state, breakers) and ParameterStore (risk parameters).\n\nOracles: an LPOracle per market and a DebtOracle per non-GHO debt asset. Liquidation: LPVaultSwap, swap-route contracts and the PayoutEscrow, plus Avana's public flash liquidation helper for callers that hold none of the debt asset. Repay with collateral uses a flash source over the Aave V3 Pool. Infrastructure: AvanaTimelock and Lock. The Developers section lists every contract on its Contracts page."
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "id": "how-is-borrowing-capacity-calculated",
           "q": "대출 한도는 어떻게 계산되나요?",
-          "a": "차입 한도 = LP 포지션 가치 × LP 담보 계수이며, LP 담보 계수 = 가장 낮은 토큰 담보 계수 × 풀 리스크 계수입니다. 한도는 기존 부채, 한도, 신용 한도의 이용 가능한 유동성, 오라클 검사에도 영향을 받습니다.\n\n예시 값: 담보 계수가 80.00%인 $20,000 규모의 USDC/USDT Uniswap v3 포지션은 $16,000의 가중 담보를 제공합니다. Lens는 헬스 팩터 1.10까지의 차입(이 경우 14,546.91 USDC)을 권장하고, 1.00 기준 최댓값(15,921.97 USDC)을 표시합니다."
+          "a": "Borrowing capacity = LP position value × LP Collateral Factor, and LP Collateral Factor = lowest token Collateral Factor × pool risk factor. Capacity also depends on existing debt, caps, the credit line's available liquidity and oracle checks.\n\nExample values: a USDC/USDT Uniswap v3 position worth $20,000 with a Collateral Factor of 80.00% gives $16,000 of weighted collateral. The app recommends borrowing up to a health factor of 1.10 (14,546.91 USDC here) and shows the maximum at 1.00 (15,921.97 USDC)."
         },
         {
           "id": "why-is-borrow-power-lower-than-lp-value",
           "q": "왜 대출 한도가 제 LP 값보다 낮은가요?",
-          "a": "담보 계수는 가격 변동, 비영구적 손실, 범위 변화, 청산 비용을 위한 여유를 남깁니다. 풀 리스크 계수는 최대 90%입니다. USDC/USDT의 경우 토큰 계수 90%와 풀 리스크 계수 88.89%로 담보 계수는 80%가 되므로, Lens의 헬스 팩터 1.10에서 초기 LTV는 최대 약 72.7%입니다.\n\n각 마켓에는 자체 풀 리스크 계수가 있으므로 가치와 한도 사이의 차이는 마켓마다 다릅니다."
+          "a": "The Collateral Factor leaves room for price moves, impermanent loss, range changes and liquidation costs. The pool risk factor is at most 90%. For USDC/USDT, token factors of 90% and a pool risk factor of 88.89% give a Collateral Factor of 80%, so the opening loan-to-value at the recommended health factor of 1.10 is at most about 72.7%.\n\nThe gap between value and capacity differs between markets because each market has its own pool risk factor."
         },
         {
           "id": "what-assets-can-i-borrow",
@@ -171,7 +171,7 @@
         {
           "id": "is-there-a-minimum-health-factor",
           "q": "차입에 최소 헬스 팩터가 있나요?",
-          "a": "온체인에서 유일한 한도는 Aave의 헬스 팩터 1.00입니다. borrow 호출은 사용자가 정한 최소 헬스 팩터를 받으며, 그 아래로 내려가면 되돌려집니다. Lens는 1.10 이상을 유지하도록 권장합니다.\n\n최소 부채는 없습니다. 마켓별 고정 건전성 하한이 있지만 출시 시에는 꺼져 있습니다."
+          "a": "On-chain, the only limit is Aave's health factor of 1.00. The borrow call takes your own minimum health factor and reverts below it. The app recommends staying at or above 1.10.\n\nThere is no minimum debt. A per-market hard health floor exists but is off at launch."
         }
       ]
     },
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "사용자는 포지션을 연 후 무엇을 모니터링합니까?",
-          "a": "차입자는 헬스 팩터, 부채, 담보 가치, 차입 금리, 범위 상태, 마켓의 가격 상태, 청산까지의 거리를 모니터링합니다. Lens는 권장 및 최대 차입액과 한도 여유분을 포함해 이 값들을 제공합니다.\n\n샌드박스의 Multiply 흐름에서는 레버리지 수준과 언와인드 제어도 표시됩니다."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
         }
       ]
     }

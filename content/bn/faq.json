@@ -65,7 +65,7 @@
         {
           "id": "what-are-the-main-protocol-modules",
           "q": "অভানা প্রোটোকলের প্রধান অংশগুলি কী কী?",
-          "a": "কাস্টডি: প্রতিটি চেইনে প্রতিটি AMM প্রোটোকলের জন্য একটি অপরিবর্তনীয় LPVault, এবং Collateralization লেজার। অ্যাকাউন্ট ও টোকেন: VaultToken ও VaultTokenFactory, PositionProxy ও ProxyManager। নীতি: AaveAdapter (ঋণগ্রহীতার এন্ট্রি পয়েন্ট), RiskModule (যাচাই), MarketRegistry (মার্কেট, রুট, পজ অবস্থা, ব্রেকার) এবং ParameterStore (রিস্ক প্যারামিটার)।\n\nওরাকল: প্রতিটি মার্কেটে একটি LPOracle এবং প্রতিটি GHO-বহির্ভূত ঋণ অ্যাসেটে একটি DebtOracle। লিকুইডেশন: LPVaultSwap, swap-রুট কন্ট্র্যাক্ট ও PayoutEscrow, সঙ্গে কোনো ঋণ অ্যাসেট ধারণ করেন না এমন কলকারীদের জন্য Avana-র পাবলিক ফ্ল্যাশ লিকুইডেশন হেল্পার। কোল্যাটারাল দিয়ে পরিশোধ Aave V3 Pool-এর ওপর একটি ফ্ল্যাশ সোর্স ব্যবহার করে। অবকাঠামো: AvanaTimelock, Lock এবং কেবল-পঠনযোগ্য Lens। Developers বিভাগ এর Contracts পেজে প্রতিটি কন্ট্র্যাক্ট তালিকাভুক্ত করে।"
+          "a": "Custody: an immutable LPVault per AMM protocol per chain, and the Collateralization ledger. Accounts and tokens: VaultToken and VaultTokenFactory, PositionProxy and ProxyManager. Policy: the AaveAdapter (borrower entry point), RiskModule (checks), MarketRegistry (markets, routes, pause state, breakers) and ParameterStore (risk parameters).\n\nOracles: an LPOracle per market and a DebtOracle per non-GHO debt asset. Liquidation: LPVaultSwap, swap-route contracts and the PayoutEscrow, plus Avana's public flash liquidation helper for callers that hold none of the debt asset. Repay with collateral uses a flash source over the Aave V3 Pool. Infrastructure: AvanaTimelock and Lock. The Developers section lists every contract on its Contracts page."
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "id": "how-is-borrowing-capacity-calculated",
           "q": "ঋণের সক্ষমতা কীভাবে হিসাব করা হয়?",
-          "a": "Borrowing capacity = LP position value × LP Collateral Factor, এবং LP Collateral Factor = lowest token Collateral Factor × pool risk factor। সক্ষমতা বিদ্যমান ঋণ, ক্যাপ, ক্রেডিট লাইনের উপলব্ধ লিকুইডিটি ও ওরাকল যাচাইয়ের ওপরও নির্ভর করে।\n\nউদাহরণ মান: 80.00% Collateral Factor সহ $20,000 মূল্যের একটি USDC/USDT Uniswap v3 পজিশন $16,000 ভারযুক্ত কোল্যাটারাল দেয়। Lens হেলথ ফ্যাক্টর 1.10 পর্যন্ত ধার নেওয়ার সুপারিশ করে (এখানে 14,546.91 USDC) এবং 1.00-এ সর্বোচ্চ দেখায় (15,921.97 USDC)।"
+          "a": "Borrowing capacity = LP position value × LP Collateral Factor, and LP Collateral Factor = lowest token Collateral Factor × pool risk factor. Capacity also depends on existing debt, caps, the credit line's available liquidity and oracle checks.\n\nExample values: a USDC/USDT Uniswap v3 position worth $20,000 with a Collateral Factor of 80.00% gives $16,000 of weighted collateral. The app recommends borrowing up to a health factor of 1.10 (14,546.91 USDC here) and shows the maximum at 1.00 (15,921.97 USDC)."
         },
         {
           "id": "why-is-borrow-power-lower-than-lp-value",
           "q": "আমার এলপি মূল্যের চেয়ে ঋণ নেওয়ার ক্ষমতা কেন কম?",
-          "a": "Collateral Factor মূল্য ওঠানামা, ইমপারমানেন্ট লস, রেঞ্জ পরিবর্তন ও লিকুইডেশন খরচের জন্য জায়গা রাখে। পুল রিস্ক ফ্যাক্টর সর্বোচ্চ 90%। USDC/USDT-এর জন্য, 90% টোকেন ফ্যাক্টর এবং 88.89% পুল রিস্ক ফ্যাক্টর মিলে 80% Collateral Factor দেয়, তাই Lens-এর হেলথ ফ্যাক্টর 1.10-এ প্রারম্ভিক loan-to-value সর্বোচ্চ প্রায় 72.7%।\n\nমূল্য ও সক্ষমতার মধ্যকার ব্যবধান মার্কেট ভেদে ভিন্ন, কারণ প্রতিটি মার্কেটের নিজস্ব পুল রিস্ক ফ্যাক্টর আছে।"
+          "a": "The Collateral Factor leaves room for price moves, impermanent loss, range changes and liquidation costs. The pool risk factor is at most 90%. For USDC/USDT, token factors of 90% and a pool risk factor of 88.89% give a Collateral Factor of 80%, so the opening loan-to-value at the recommended health factor of 1.10 is at most about 72.7%.\n\nThe gap between value and capacity differs between markets because each market has its own pool risk factor."
         },
         {
           "id": "what-assets-can-i-borrow",
@@ -171,7 +171,7 @@
         {
           "id": "is-there-a-minimum-health-factor",
           "q": "ঋণগ্রহণের জন্য কি কোনো ন্যূনতম হেলথ ফ্যাক্টর আছে?",
-          "a": "অন-চেইনে একমাত্র সীমা Aave-এর হেলথ ফ্যাক্টর 1.00। borrow কলটি আপনার নিজস্ব ন্যূনতম হেলথ ফ্যাক্টর নেয় এবং তার নিচে রিভার্ট করে। Lens 1.10 বা তার ওপরে থাকার সুপারিশ করে।\n\nকোনো ন্যূনতম ঋণ নেই। একটি প্রতি-মার্কেট কঠোর হেলথ ফ্লোর আছে কিন্তু লঞ্চে বন্ধ।"
+          "a": "On-chain, the only limit is Aave's health factor of 1.00. The borrow call takes your own minimum health factor and reverts below it. The app recommends staying at or above 1.10.\n\nThere is no minimum debt. A per-market hard health floor exists but is off at launch."
         }
       ]
     },
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "একটি পজিশন খোলার পর ব্যবহারকারীরা কী পর্যবেক্ষণ করেন?",
-          "a": "ঋণগ্রহীতারা হেলথ ফ্যাক্টর, ঋণ, কোল্যাটারালের মূল্য, ঋণের হার, রেঞ্জের অবস্থা, মার্কেটের মূল্য অবস্থা এবং লিকুইডেশন থেকে দূরত্ব পর্যবেক্ষণ করেন। Lens এই মানগুলো প্রকাশ করে, সুপারিশকৃত ও সর্বোচ্চ ঋণের পরিমাণ এবং ক্যাপ হেডরুমসহ।\n\nস্যান্ডবক্সের Multiply প্রবাহে ব্যবহারকারীরা লিভারেজের মাত্রা ও আনওয়াইন্ড নিয়ন্ত্রণও দেখেন।"
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
         }
       ]
     }

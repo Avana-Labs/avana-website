@@ -420,7 +420,7 @@ export default async function GovernancePage({ params }: LocaleParamsProps) {
             <li>Schedule: the short delay applies only when every call is a tightening; one loosening call makes the whole batch wait 5 days.</li>
             <li>Review: monitoring alerts on the scheduled call, and any canceller can cancel during the delay.</li>
             <li>Execute: anyone executes it within 14 days of its ready time. Each setter re-checks its bounds at execution, so a value that became unsafe while queued reverts.</li>
-            <li>Confirm: the live-configuration check and the Lens cap headroom confirm the result.</li>
+            <li>Confirm: the live-configuration check and the cap headroom confirm the result.</li>
           </ul>
           <h3 className="mb-2 type-doc-subsection-title">Loosening limits</h3>
           <p className="mb-4 type-doc-body">

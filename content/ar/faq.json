@@ -65,7 +65,7 @@
         {
           "id": "what-are-the-main-protocol-modules",
           "q": "ما الأجزاء الرئيسية لبروتوكول Avana؟",
-          "a": "الحفظ: LPVault غير قابل للتغيير لكل بروتوكول AMM على كل سلسلة، وسجل Collateralization. والحسابات والرموز: VaultToken وVaultTokenFactory، وPositionProxy وProxyManager. والسياسات: AaveAdapter (نقطة دخول المقترض)، وRiskModule (الفحوصات)، وMarketRegistry (الأسواق، والمسارات، وحالة الإيقاف المؤقت، والقواطع)، وParameterStore (معايير المخاطر).\n\nالأوراكل: LPOracle لكل سوق وDebtOracle لكل أصل دين غير GHO. والتصفية: LPVaultSwap، وعقود مسارات المبادلة، وPayoutEscrow، إضافة إلى مساعد التصفية الفورية العام التابع لـAvana للمستدعين الذين لا يملكون أي قدر من أصل الدين. ويستخدم السداد بالضمان مصدر قروض فورية عبر Aave V3 Pool. والبنية التحتية: AvanaTimelock، وLock، وLens للقراءة فقط. ويسرد قسم المطورين كل عقد في صفحة العقود الخاصة به."
+          "a": "Custody: an immutable LPVault per AMM protocol per chain, and the Collateralization ledger. Accounts and tokens: VaultToken and VaultTokenFactory, PositionProxy and ProxyManager. Policy: the AaveAdapter (borrower entry point), RiskModule (checks), MarketRegistry (markets, routes, pause state, breakers) and ParameterStore (risk parameters).\n\nOracles: an LPOracle per market and a DebtOracle per non-GHO debt asset. Liquidation: LPVaultSwap, swap-route contracts and the PayoutEscrow, plus Avana's public flash liquidation helper for callers that hold none of the debt asset. Repay with collateral uses a flash source over the Aave V3 Pool. Infrastructure: AvanaTimelock and Lock. The Developers section lists every contract on its Contracts page."
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "id": "how-is-borrowing-capacity-calculated",
           "q": "كيف تُحسب سعة الاقتراض؟",
-          "a": "القدرة الاقتراضية = قيمة مركز LP × LP Collateral Factor، وLP Collateral Factor = أدنى Collateral Factor للرمز × عامل مخاطر المجمع. وتعتمد القدرة أيضًا على الدين القائم، والسقوف، والسيولة المتاحة في خط الائتمان، وفحوصات الأوراكل.\n\nقيم توضيحية: مركز USDC/USDT على Uniswap v3 بقيمة $20,000 مع Collateral Factor قدره 80.00% يعطي $16,000 من الضمان المرجّح. ويوصي Lens بالاقتراض حتى عامل صحة 1.10 (14,546.91 USDC هنا) ويعرض الحد الأقصى عند 1.00 (15,921.97 USDC)."
+          "a": "Borrowing capacity = LP position value × LP Collateral Factor, and LP Collateral Factor = lowest token Collateral Factor × pool risk factor. Capacity also depends on existing debt, caps, the credit line's available liquidity and oracle checks.\n\nExample values: a USDC/USDT Uniswap v3 position worth $20,000 with a Collateral Factor of 80.00% gives $16,000 of weighted collateral. The app recommends borrowing up to a health factor of 1.10 (14,546.91 USDC here) and shows the maximum at 1.00 (15,921.97 USDC)."
         },
         {
           "id": "why-is-borrow-power-lower-than-lp-value",
           "q": "لماذا تكون قدرة الاقتراض أقل من قيمة LP؟",
-          "a": "يترك Collateral Factor هامشًا لتحركات الأسعار، والخسارة غير الدائمة، وتغيرات النطاق، وتكاليف التصفية. وعامل مخاطر المجمع 90% كحد أقصى. وبالنسبة إلى USDC/USDT، تعطي عوامل رموز قدرها 90% وعامل مخاطر مجمع قدره 88.89% قيمة Collateral Factor قدرها 80%، لذا تكون نسبة القرض إلى القيمة الافتتاحية عند عامل الصحة في Lens البالغ 1.10 نحو 72.7% كحد أقصى.\n\nتختلف الفجوة بين القيمة والقدرة بين الأسواق لأن لكل سوق عامل مخاطر مجمع خاصًا به."
+          "a": "The Collateral Factor leaves room for price moves, impermanent loss, range changes and liquidation costs. The pool risk factor is at most 90%. For USDC/USDT, token factors of 90% and a pool risk factor of 88.89% give a Collateral Factor of 80%, so the opening loan-to-value at the recommended health factor of 1.10 is at most about 72.7%.\n\nThe gap between value and capacity differs between markets because each market has its own pool risk factor."
         },
         {
           "id": "what-assets-can-i-borrow",
@@ -171,7 +171,7 @@
         {
           "id": "is-there-a-minimum-health-factor",
           "q": "هل يوجد حد أدنى لعامل الصحة للاقتراض؟",
-          "a": "على السلسلة، الحد الوحيد هو عامل الصحة 1.00 في Aave. ويأخذ استدعاء الاقتراض الحد الأدنى لعامل الصحة الذي تحدده أنت ويُلغى إذا كان أقل منه. ويوصي Lens بالبقاء عند 1.10 أو أعلى.\n\nلا يوجد حد أدنى للدين. ويوجد حد أدنى صارم للصحة لكل سوق لكنه معطّل عند الإطلاق."
+          "a": "On-chain, the only limit is Aave's health factor of 1.00. The borrow call takes your own minimum health factor and reverts below it. The app recommends staying at or above 1.10.\n\nThere is no minimum debt. A per-market hard health floor exists but is off at launch."
         }
       ]
     },
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "ما الذي يراقبه المستخدمون بعد فتح مركزية؟",
-          "a": "يراقب المقترضون عامل الصحة، والدين، وقيمة الضمان، ومعدل الاقتراض، وحالة النطاق، وحالة السعر في السوق، والمسافة إلى التصفية. ويعرض Lens هذه القيم، بما في ذلك مبالغ الاقتراض الموصى بها والقصوى والهامش المتاح في السقوف.\n\nفي تدفق Multiply في بيئة الاختبار، يرى المستخدمون أيضًا مستوى الرافعة وأدوات التفكيك."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
         }
       ]
     }

@@ -10,31 +10,18 @@ export async function generateMetadata({ params }: LocaleParamsProps): Promise<M
   const locale = await resolveLocaleParam(params)
   return createDocsMetadata(locale, 'getting-started/manage-loans', {
     title: "Manage Loans",
-    description: "How to monitor an Avana account and change it while a loan is open: Lens views, price states, top-ups and rescue top-ups, re-credit, partial liquidity removal, repay with collateral, and what stays open during pauses.",
+    description: "How to monitor an Avana account and change it while a loan is open: price states, top-ups and rescue top-ups, re-credit, partial liquidity removal, repay with collateral, and what stays open during pauses.",
   })
 }
 
 const sections = [
   { id: "overview", title: "Overview" },
-  { id: "monitoring", title: "Monitoring" },
   { id: "price-states", title: "Price States" },
   { id: "top-ups", title: "Top-Ups and Rescue Top-Ups" },
   { id: "recredit", title: "Re-Credit Added Liquidity" },
   { id: "partial-removal", title: "Partial Liquidity Removal" },
   { id: "repay-with-collateral", title: "Repay with Collateral" },
   { id: "during-pauses", title: "What Stays Open During Pauses" },
-]
-
-const lensRows = [
-  ["getAccount", "The account for one wallet and market: proxy, borrowNonce, Aave health factor, collateral value, debt value, average collateral factor, risk premium, borrow count, debt on each approved debt reserve, gate status, breaker reasons, rescue units and whether the wallet is frozen."],
-  ["getRecords", "The account's records, at most 16, in seizure order (largest credited first)."],
-  ["getPriceState", "The market's price state, served and accepted price, feed ages, deviations, and any disagreement or grace window."],
-  ["getDebtPriceState", "A debt reserve's Aave price source, price, source timestamp, age and freshness for borrowing and liquidation."],
-  ["getBreakerStatus / getDebtBreakerStatus", "Whether a market breaker or a debt-reserve breaker is tripped or recovering, and why."],
-  ["getApplicationState / getPauseReason", "The Hub's pause state (None, Frozen or Paused) and, when Paused, its reason (General or MintPathSuspect)."],
-  ["isFrozenAddress", "Whether an address is frozen."],
-  ["getEscrowClaimable", "Payouts held for the account in the payout escrow after a liquidation whose transfer failed."],
-  ["previewBorrowRecommended / quoteRepayAll / previewRecredit / previewRepayWithCollateral", "Previews for the next borrow, repay-all, re-credit or repay with collateral."],
 ]
 
 const priceStateRows = [
@@ -96,37 +83,10 @@ export default async function ManageLoansPage({ params }: LocaleParamsProps) {
             To raise the health factor a borrower can repay any amount, pledge another position as a top-up, re-credit liquidity added to a pledged position, or repay with collateral. To take collateral out while debt remains, a borrower can withdraw a whole record or remove part of one, as long as the account stays above the health floor.
           </p>
           <div className="doc-topic type-doc-body">
-            Health factor 1.10 is a guide, not a limit: the Lens recommends borrowing to 1.10, and an indebted account below 1.10 can use rescue top-ups. Liquidation starts below 1.00.
+            Health factor 1.10 is a guide, not a limit: the app recommends borrowing to 1.10, and an indebted account below 1.10 can use rescue top-ups. Liquidation starts below 1.00.
           </div>
         </section>
 
-        <section id="monitoring" className="mb-10">
-          <h2 className="mb-4 type-doc-section-title">Monitoring</h2>
-          <p className="mb-4 type-doc-body">
-            The Lens is a read-only contract, one per chain, for apps, keepers and monitoring. Its views never revert on a price state; they revert only while an Avana call is in flight in the same transaction.
-          </p>
-          <div className="overflow-x-auto">
-            <table className="type-doc-table">
-              <thead className="bg-gray-50">
-                <tr>
-                  <th className="text-left px-4 py-2 type-doc-subsection-title">View</th>
-                  <th className="text-left px-4 py-2 type-doc-subsection-title">Returns</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-200">
-                {lensRows.map((row) => (
-                  <tr key={row[0]}>
-                    <td className="px-4 py-2"><code className="type-doc-inline-code">{row[0]}</code></td>
-                    <td className="px-4 py-2">{row[1]}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="mt-4 type-doc-body">
-            The health factor and its formula are explained in <Link href="/developers/architecture/health-factor" className="text-type-accent hover:underline">Health Factor</Link>.
-          </p>
-        </section>
 
         <section id="price-states" className="mb-10">
           <h2 className="mb-4 type-doc-section-title">Price States</h2>

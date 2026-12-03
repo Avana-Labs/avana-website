@@ -362,7 +362,6 @@ export default async function EmergencyControlsPage({ params }: LocaleParamsProp
             <li>Manual trips: a freeze guardian at once, or the timelock at the short delay.</li>
             <li>Resets with <code className="type-doc-inline-code">resetMarketBreaker</code> or <code className="type-doc-inline-code">resetDebtBreaker</code>: a pause guardian at once, or the timelock at the normal delay.</li>
             <li>A reset clears only latched reasons and reverts with <code className="type-doc-inline-code">ConditionStillHolds</code> while a latched condition other than MANUAL is still true.</li>
-            <li>Lens shows each breaker&apos;s reasons and, for a temporary gate in recovery, when it reopens.</li>
           </ul>
         </section>
 
@@ -481,11 +480,11 @@ export default async function EmergencyControlsPage({ params }: LocaleParamsProp
                 </tr>
                 <tr>
                   <td className="px-4 py-2">3</td>
-                  <td className="px-4 py-2">The share falls back below the cap. With gateRecoverySeconds = 1,800 the gate reopens at t = 2,800; the Lens shows it as recovering until then.</td>
+                  <td className="px-4 py-2">The share falls back below the cap. With gateRecoverySeconds = 1,800 the gate reopens at t = 2,800.</td>
                 </tr>
                 <tr>
                   <td className="px-4 py-2">4</td>
-                  <td className="px-4 py-2">Aave records a 10,000 GHO deficit on the CDP Spoke&apos;s GHO reserve, equal to breakerDeficitMax. The next poke latches DEFICIT (BreakerLatched) and GHO borrows revert with DebtBreakerTripped. The Lens shows the uncovered amount.</td>
+                  <td className="px-4 py-2">Aave records a 10,000 GHO deficit on the CDP Spoke&apos;s GHO reserve, equal to breakerDeficitMax. The next poke latches DEFICIT (BreakerLatched) and GHO borrows revert with DebtBreakerTripped.</td>
                 </tr>
                 <tr>
                   <td className="px-4 py-2">5</td>
@@ -517,7 +516,7 @@ export default async function EmergencyControlsPage({ params }: LocaleParamsProp
                 </tr>
                 <tr>
                   <td className="px-4 py-2">2</td>
-                  <td className="px-4 py-2">The app reads the application state and pause reason from the Lens: Paused, MintPathSuspect.</td>
+                  <td className="px-4 py-2">The app reads the application state and pause reason on-chain: Paused, MintPathSuspect.</td>
                 </tr>
                 <tr>
                   <td className="px-4 py-2">3</td>

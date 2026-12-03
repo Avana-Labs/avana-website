@@ -186,7 +186,7 @@ export default async function WithdrawCollateralPage({ params }: LocaleParamsPro
             </code>
           </div>
           <p className="mb-4 type-doc-body">
-            For each named debt reserve the call runs a repay-all with the caller as payer and borrower, under that reserve&apos;s own cap, and refunds the unused part in the same call. The app sets each cap, and its approval, to the Lens quoteRepayAll value. If Aave still reports any debt, the call reverts with DebtRemaining for the first borrowed reserve. Otherwise it makes a debt-free withdrawal.
+            For each named debt reserve the call runs a repay-all with the caller as payer and borrower, under that reserve&apos;s own cap, and refunds the unused part in the same call. The app sets each cap, and its approval, to a repay-all quote sized to the deadline. If Aave still reports any debt, the call reverts with DebtRemaining for the first borrowed reserve. Otherwise it makes a debt-free withdrawal.
           </p>
           <p className="mb-4 type-doc-body">
             It reads no pause state, breaker, freeze, sequencer gate, price or MarketRegistry view and calls no RiskModule function. It therefore works under a Frozen or Paused Hub, under any breaker, for a frozen wallet and during a Base sequencer grace window. Any failure reverts all of it.

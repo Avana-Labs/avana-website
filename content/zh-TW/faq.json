@@ -65,7 +65,7 @@
         {
           "id": "what-are-the-main-protocol-modules",
           "q": "Avana 協議的主要組成部分有哪些？",
-          "a": "保管：每條鏈每個 AMM 協議一個不可變的 LPVault，以及 Collateralization 帳本。帳戶與代幣：VaultToken 與 VaultTokenFactory、PositionProxy 與 ProxyManager。政策：AaveAdapter（借款人進入點）、RiskModule（檢查）、MarketRegistry（市場、路徑、暫停狀態、熔斷器）與 ParameterStore（風險參數）。\n\n預言機：每個市場一個 LPOracle，每種非 GHO 債務資產一個 DebtOracle。清算：LPVaultSwap、兌換路徑合約與 PayoutEscrow，以及供未持有任何債務資產之呼叫者使用的 Avana 公開閃電清算輔助合約。以抵押品還款使用建立在 Aave V3 Pool 之上的閃電貸來源。基礎設施：AvanaTimelock、Lock 與唯讀的 Lens。開發者章節的合約頁面列出了每個合約。"
+          "a": "Custody: an immutable LPVault per AMM protocol per chain, and the Collateralization ledger. Accounts and tokens: VaultToken and VaultTokenFactory, PositionProxy and ProxyManager. Policy: the AaveAdapter (borrower entry point), RiskModule (checks), MarketRegistry (markets, routes, pause state, breakers) and ParameterStore (risk parameters).\n\nOracles: an LPOracle per market and a DebtOracle per non-GHO debt asset. Liquidation: LPVaultSwap, swap-route contracts and the PayoutEscrow, plus Avana's public flash liquidation helper for callers that hold none of the debt asset. Repay with collateral uses a flash source over the Aave V3 Pool. Infrastructure: AvanaTimelock and Lock. The Developers section lists every contract on its Contracts page."
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "id": "how-is-borrowing-capacity-calculated",
           "q": "借款容量如何計算？",
-          "a": "借款能力 = LP 部位價值 × LP Collateral Factor，而 LP Collateral Factor = 最低的代幣 Collateral Factor × 池風險係數。額度也取決於現有債務、上限、信用額度的可用流動性與預言機檢查。\n\n範例數值：一個價值 $20,000、Collateral Factor 為 80.00% 的 USDC/USDT Uniswap v3 部位，可提供 $16,000 的加權抵押品。Lens 建議借款至健康因子 1.10（此處為 14,546.91 USDC），並顯示 1.00 時的最大值（15,921.97 USDC）。"
+          "a": "Borrowing capacity = LP position value × LP Collateral Factor, and LP Collateral Factor = lowest token Collateral Factor × pool risk factor. Capacity also depends on existing debt, caps, the credit line's available liquidity and oracle checks.\n\nExample values: a USDC/USDT Uniswap v3 position worth $20,000 with a Collateral Factor of 80.00% gives $16,000 of weighted collateral. The app recommends borrowing up to a health factor of 1.10 (14,546.91 USDC here) and shows the maximum at 1.00 (15,921.97 USDC)."
         },
         {
           "id": "why-is-borrow-power-lower-than-lp-value",
           "q": "為什麼借款能力低於我的 LP 價值？",
-          "a": "Collateral Factor 為價格變動、無常損失、區間變化與清算成本預留空間。池風險係數最多為 90%。對於 USDC/USDT，90% 的代幣係數與 88.89% 的池風險係數得出 80% 的 Collateral Factor，因此在 Lens 的健康因子 1.10 下，開倉貸款價值比最多約為 72.7%。\n\n由於每個市場都有自己的池風險係數，價值與額度之間的差距因市場而異。"
+          "a": "The Collateral Factor leaves room for price moves, impermanent loss, range changes and liquidation costs. The pool risk factor is at most 90%. For USDC/USDT, token factors of 90% and a pool risk factor of 88.89% give a Collateral Factor of 80%, so the opening loan-to-value at the recommended health factor of 1.10 is at most about 72.7%.\n\nThe gap between value and capacity differs between markets because each market has its own pool risk factor."
         },
         {
           "id": "what-assets-can-i-borrow",
@@ -171,7 +171,7 @@
         {
           "id": "is-there-a-minimum-health-factor",
           "q": "借款有最低健康因子嗎？",
-          "a": "在鏈上，唯一的限制是 Aave 的健康因子 1.00。借款呼叫會接受你自己的最低健康因子，低於該值時回滾。Lens 建議保持在 1.10 或以上。\n\n沒有最低債務。各市場的硬性健康下限雖然存在，但上線時關閉。"
+          "a": "On-chain, the only limit is Aave's health factor of 1.00. The borrow call takes your own minimum health factor and reverts below it. The app recommends staying at or above 1.10.\n\nThere is no minimum debt. A per-market hard health floor exists but is off at launch."
         }
       ]
     },
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "開倉後使用者監控什麼？",
-          "a": "借款人會監控健康因子、債務、抵押品價值、借款利率、區間狀態、市場的價格狀態以及與清算的距離。Lens 提供這些數值，包括建議與最大借款金額以及上限餘裕。\n\n在沙盒的 Multiply 流程中，使用者也會看到槓桿水準與拆解控制項。"
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
         }
       ]
     }

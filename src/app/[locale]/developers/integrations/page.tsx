@@ -55,7 +55,6 @@ export default async function SupportedIntegrationsPage({ params }: LocaleParams
                 <tr><td className="px-4 py-2">AaveAdapter</td><td className="px-4 py-2">Borrowers, apps, anyone repaying for a borrower</td><td className="px-4 py-2">Every borrower action: pledge, re-credit, borrow, repay, withdraw, partial removal, repay-all-and-withdraw, repay with collateral, fee collection, zero-credit release. One per chain.</td></tr>
                 <tr><td className="px-4 py-2">LPVaultSwap</td><td className="px-4 py-2">Any unfrozen address: Avana&apos;s keeper, other liquidators and flash liquidation helpers</td><td className="px-4 py-2">Liquidation with <code className="type-doc-inline-code">liquidate</code>, the only liquidation entry point, funded with the caller&apos;s own debt asset</td></tr>
                 <tr><td className="px-4 py-2">Flash liquidation helper</td><td className="px-4 py-2">Liquidation callers that hold none of the debt asset</td><td className="px-4 py-2"><code className="type-doc-inline-code">flashLiquidate</code>: flash-borrows the debt asset from the Aave V3 Pool, calls liquidate and repays the loan from the caller&apos;s payout. Public and immutable, one per chain.</td></tr>
-                <tr><td className="px-4 py-2">Lens</td><td className="px-4 py-2">Apps, keepers, monitoring</td><td className="px-4 py-2">Read-only views and previews; never authorizes an action</td></tr>
                 <tr><td className="px-4 py-2">LPOracle, DebtOracle</td><td className="px-4 py-2">Keepers, anyone</td><td className="px-4 py-2"><code className="type-doc-inline-code">poke()</code> to store price state; views for state and ages</td></tr>
                 <tr><td className="px-4 py-2">Uniswap v3 or Slipstream position manager</td><td className="px-4 py-2">Borrowers</td><td className="px-4 py-2">The per-token approval of a position to the LPVault before a pledge, and adding liquidity before a re-credit</td></tr>
               </tbody>
@@ -80,8 +79,8 @@ export default async function SupportedIntegrationsPage({ params }: LocaleParams
             <table className="type-doc-table">
               <thead className="bg-gray-50"><tr><th className="text-left px-4 py-2 type-doc-subsection-title">Component</th><th className="text-left px-4 py-2 type-doc-subsection-title">What it does</th></tr></thead>
               <tbody className="divide-y divide-gray-200">
-                <tr><td className="px-4 py-2"><code className="type-doc-inline-code">packages/protocol</code></td><td className="px-4 py-2">Calldata builders for every AMM integration and chain, built in the browser from a bundled, verified deployment manifest. It records the Lens address and ships the upstream Aave error ABIs. Its builders request only the exact approvals listed below.</td></tr>
-                <tr><td className="px-4 py-2">Keeper</td><td className="px-4 py-2">Avana&apos;s keepers poke every oracle on schedule, record breaker breaches every block, liquidate every eligible account using the Lens liquidation preview, fund the debt asset from their own inventory or through the flash liquidation helper, pay their own gas and accept a recovery a few units below the debt repaid out of their own payout.</td></tr>
+                <tr><td className="px-4 py-2"><code className="type-doc-inline-code">packages/protocol</code></td><td className="px-4 py-2">Calldata builders for every AMM integration and chain, built in the browser from a bundled, verified deployment manifest. It ships the upstream Aave error ABIs. Its builders request only the exact approvals listed below.</td></tr>
+                <tr><td className="px-4 py-2">Keeper</td><td className="px-4 py-2">Avana&apos;s keepers poke every oracle on schedule, record breaker breaches every block, liquidate every eligible account after simulating each liquidation, fund the debt asset from their own inventory or through the flash liquidation helper, pay their own gas and accept a recovery a few units below the debt repaid out of their own payout.</td></tr>
                 <tr><td className="px-4 py-2">Indexer</td><td className="px-4 py-2">A Ponder indexer stores live chain events in Postgres for the app: positions, debt and health factors.</td></tr>
                 <tr><td className="px-4 py-2">App backend</td><td className="px-4 py-2">Stores app data, preferences and intent status. It never supplies a transaction target or calldata, so a compromised backend cannot redirect a user&apos;s transaction.</td></tr>
               </tbody>
@@ -95,7 +94,7 @@ export default async function SupportedIntegrationsPage({ params }: LocaleParams
         <section id="accounts" className="mb-10">
           <h2 className="mb-4 type-doc-section-title">Accounts and Positions</h2>
           <ul className="list-disc space-y-2 ps-5 type-doc-body">
-            <li>Each wallet gets one PositionProxy per CDP Spoke and market, deployed on its first pledge. The proxy address is known before deployment from the Lens or the Adapter&apos;s <code className="type-doc-inline-code">predictProxy</code> view.</li>
+            <li>Each wallet gets one PositionProxy per CDP Spoke and market, deployed on its first pledge. The proxy address is known before deployment from the Adapter&apos;s <code className="type-doc-inline-code">predictProxy</code> view.</li>
             <li>Each proxy is a separate Aave account with its own health factor. A problem in one market never makes another market of the same wallet liquidatable.</li>
             <li>Positions are named by the AMM integration identifier and a position key: the token ID for Uniswap v3, and the token ID with the position-manager generation in its high byte for Slipstream.</li>
             <li>A market accepts only positions whose tick range equals the market&apos;s exactly.</li>
@@ -107,7 +106,7 @@ export default async function SupportedIntegrationsPage({ params }: LocaleParams
           <p className="mb-4 type-doc-body">Users grant only two kinds of approval, each for exactly what one transaction needs:</p>
           <ul className="mb-4 list-disc space-y-2 ps-5 type-doc-body">
             <li>For a pledge, an approval of exactly one position to the immutable LPVault of that AMM protocol: a per-token ERC-721 approval or permit for Uniswap v3 and Slipstream, or an exact LP-token amount for a fungible-share protocol.</li>
-            <li>For a repay, an approval to the AaveAdapter of exactly the repay amount in the debt asset, for the account being repaid. For a repay-all it is the Lens repay-all quote; the Adapter pulls it in full and refunds the rest in the same call, leaving zero allowance.</li>
+            <li>For a repay, an approval to the AaveAdapter of exactly the repay amount in the debt asset, for the account being repaid. For a repay-all it is a repay-all quote sized to the deadline; the Adapter pulls it in full and refunds the rest in the same call, leaving zero allowance.</li>
           </ul>
           <div className="doc-topic type-doc-body">
             Never use an operator approval for all tokens or an unlimited allowance. Never approve the RiskModule, MarketRegistry, ParameterStore, an oracle, LPVaultSwap, a swap route, the flash source or a proxy. The AaveAdapter is the only spender a user trusts beyond the immutable LPVaults, and an exact amount limits what a faulty Adapter could pull to that one repay.
@@ -117,7 +116,7 @@ export default async function SupportedIntegrationsPage({ params }: LocaleParams
         <section id="deadlines-nonces" className="mb-10">
           <h2 className="mb-4 type-doc-section-title">Deadlines and Nonces</h2>
           <ul className="list-disc space-y-2 ps-5 type-doc-body">
-            <li>Every AaveAdapter entry point and every liquidation takes a deadline and reverts once the block timestamp passes it. Lens previews take the same deadline and add the margins (interest accrual, Aave&apos;s dust rule) that keep the transaction valid until then.</li>
+            <li>Every AaveAdapter entry point and every liquidation takes a deadline and reverts once the block timestamp passes it. Previews use the same deadline and add the margins (interest accrual, Aave&apos;s dust rule) that keep the transaction valid until then.</li>
             <li>Every borrow names the proxy&apos;s current borrow nonce. The Adapter consumes it, so a borrow cannot be replayed or reordered.</li>
             <li>Borrow, withdraw and partial removal take a minimum health factor that the caller chooses. Repay with collateral takes minimum amounts and a minimum repayment, and every swap leg also carries an oracle-derived minimum output.</li>
             <li>There is no minimum borrow beyond a non-zero amount and no minimum debt. Each pledge must be worth at least the market&apos;s minimum pledge value ($10 at launch).</li>
@@ -149,7 +148,7 @@ export default async function SupportedIntegrationsPage({ params }: LocaleParams
             </table>
           </div>
           <p className="mt-4 type-doc-body">
-            Borrowers and apps should watch the timelock&apos;s scheduled operations: every normal-delay change is public for 5 days before it executes, which is the window to exit if a change is unwelcome. The Lens emits no events.
+            Borrowers and apps should watch the timelock&apos;s scheduled operations: every normal-delay change is public for 5 days before it executes, which is the window to exit if a change is unwelcome.
           </p>
         </section>
 
@@ -157,7 +156,6 @@ export default async function SupportedIntegrationsPage({ params }: LocaleParams
           <h2 className="mb-4 type-doc-section-title">Integration Pages</h2>
           <ul className="list-disc space-y-2 ps-5 type-doc-body">
             <li><Link href="/developers/integrations/router-contract" className="text-type-accent hover:underline">AaveAdapter Entry Points</Link></li>
-            <li><Link href="/developers/integrations/lens" className="text-type-accent hover:underline">Lens</Link></li>
             <li><Link href="/developers/integrations/price-oracles" className="text-type-accent hover:underline">Price Oracles</Link></li>
             <li><Link href="/developers/integrations/price-states" className="text-type-accent hover:underline">Price States</Link></li>
             <li><Link href="/developers/integrations/allowed-pools" className="text-type-accent hover:underline">Allowed LP Pools</Link></li>
