@@ -11,21 +11,11 @@ The developer Reference pages render these files at build time:
 
 ## Where they come from
 
-The source of truth is kept outside this repository, next to the protocol team's reference notes. These files are copies. Do not edit them here; edit the source and sync.
+The three pages are generated in the monorepo by `contracts/script/address-book/address-book.ts` from a network's deployment folder (its release manifest and the deploy outputs beside it); see the monorepo's `docs/address-book/README.md`. Do not edit the generated network sections here; regenerate them and copy the three files in.
 
-```bash
-# default source: ../avana-internal-references/reference/site-reference
-AVANA_REFERENCE_DIR=/path/to/site-reference npm run sync:reference
-```
+The current pages cover Ethereum Sepolia, release `v0.1.0-sepolia.4` (commit `67218b5`). Each network section writes its addresses into the table cells and states its chain ID and explorer, so `networks/ethereum-sepolia.json` holds only the network's metadata and an empty `addresses` object.
 
-The sync script checks every network file, parses each page against them, and stops if a page names a key that a network file lacks. It warns about network-file keys that no page shows. Commit the updated copies; the build reads only this folder, so CI and Vercel never need the outside folder. `npm run sync:reference -- --check` exits non-zero when the committed copies differ from the source.
-
-## Deploying a network
-
-Addresses live only in `networks/<network>.json`, so a deployment swaps those files and nothing else:
-
-1. In the source folder, replace the placeholder values in `networks/ethereum-sepolia.json` and `networks/base-sepolia.json` with the deployed addresses. Each key is the address's path in the release manifest (see below).
-2. Run `npm run sync:reference` here and commit the result.
+`npm run sync:reference` still copies pages that use `@{key}` references from an outside folder (`AVANA_REFERENCE_DIR`); it is not used for the generated pages.
 
 ## Network files
 
@@ -34,27 +24,11 @@ Addresses live only in `networks/<network>.json`, so a deployment swaps those fi
   "network": "ethereum-sepolia",
   "chainId": 11155111,
   "explorer": "https://sepolia.etherscan.io",
-  "addresses": { "aave.hubs.ethereum": "0x…", "avana.timelock": "0x…" }
+  "addresses": {}
 }
 ```
 
-Keys follow the release manifest (`packages/protocol/src/manifest/types.ts` in the monorepo). A list entry is named by its label, asset, artifact or kind instead of its index where the manifest has one:
-
-| Key | Manifest value |
-| --- | --- |
-| `aave.hubs.<label>`, `aave.borrowSpokes.<label>`, `aave.lendSpokes.<label>` | the entry with that `label`, its `address` |
-| `avana.<contract>` | `avana.<contract>.address` |
-| `avana.lpVaults.<kind>` | the `lpVaults` entry with that `kind` |
-| `avana.lensModules.<Contract>` | the `lensModules` entry whose `artifact` is that contract |
-| `avana.firstLossReserves.<SYMBOL>`, `avana.daoDeficitOffsets.<SYMBOL>` | the entry whose `asset` is that token |
-| `avana.operatorHelpers.0`, `avana.operatorHelpers.0.fundingSafe` | the first operator helper, its `address` and `fundingSafe` |
-| `debtReserves.<SYMBOL>.debtOracle` | the debt reserve of that asset, its `debtOracle.address` |
-| `markets.<market>.pool`, `.poolId`, `.referencePool` | the market listed under that name in the Hub file, its `pool` (Uniswap v3, Aero Slipstream), `poolId` (Uniswap v4) and Uniswap v3 reference pool |
-| `external.<group>.<name>` | the `external` entry with that `group` and `name` |
-| `create3Factory`, `feeRecipient`, `sequencerFeed`, `aave.accessManager`, `aave.v3Pool`, `uniswapV4.poolManager` | the top-level value at that path |
-| `roles.<holder>`, `roles.keepers.<n>` | the role table value |
-
-Keys starting with `_` are comments. A value must be a 20-byte address or, for a Uniswap v4 PoolId, a 32-byte hash. Placeholders start with 30 zero hex digits (56 for a PoolId): the page shows them without an explorer link.
+A page may still name an address as `@{key}` in a network group; the key must then be in that network's `addresses`. Keys starting with `_` are comments. A value must be a 20-byte address or, for a Uniswap v4 PoolId, a 32-byte hash. Placeholders start with 30 zero hex digits (56 for a PoolId): the page shows them without an explorer link.
 
 ## Page format
 

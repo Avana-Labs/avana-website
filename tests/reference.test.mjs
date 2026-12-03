@@ -164,13 +164,13 @@ for (const name of ["addresses", "parameters", "access-controls"]) {
   });
 }
 
-test("Contract Addresses tables have exactly Name, Description and Address", { skip: !existsSync("content/reference/addresses.md") }, () => {
+test("Contract Addresses tables end with an address column", { skip: !existsSync("content/reference/addresses.md") }, () => {
   const doc = parseReferenceMarkdown(readFileSync("content/reference/addresses.md", "utf8"), "addresses.md", { books });
   const tables = doc.groups.flatMap((group) => group.sections.flatMap((section) => section.blocks))
     .flatMap((block) => (block.type === "details" ? block.blocks : [block]))
     .filter((block) => block.type === "table");
   assert.ok(tables.length > 0);
-  for (const block of tables) assert.deepEqual(block.table.headers, ["Name", "Description", "Address"]);
+  for (const block of tables) assert.ok(["Address", "LPOracle"].includes(block.table.headers.at(-1)), block.table.headers.join(", "));
 });
 
 test("Every network file address is used on a page", { skip: Object.keys(books).length === 0 }, () => {
