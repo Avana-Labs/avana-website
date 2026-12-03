@@ -12,8 +12,8 @@ test("Markdown negotiation honors media type quality", () => {
 });
 
 test("Markdown serves only registered public pages", () => {
-  assert.equal(getMarkdownForPath("/pricing").status, 200);
-  assert.equal(getMarkdownForPath("/de/pricing/").status, 200);
+  assert.equal(getMarkdownForPath("/faq").status, 200);
+  assert.equal(getMarkdownForPath("/de/faq/").status, 200);
   assert.equal(getMarkdownForPath("/developers/integrations").status, 200);
 });
 

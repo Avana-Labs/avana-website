@@ -6,7 +6,6 @@ export const landingPaths = [
   siteRoutes.developers,
   siteRoutes.newsroom,
   siteRoutes.faq,
-  siteRoutes.pricing,
   siteRoutes.borrow,
   siteRoutes.lend,
   siteRoutes.multiply,

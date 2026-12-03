@@ -17,7 +17,6 @@
       "products": "Products",
       "resources": "Resources",
       "developers": "Developers",
-      "pricing": "Pricing",
       "helpCenter": "Help Center",
       "aaveArfc": "Aave ARFC",
       "borrow": "Borrow",
@@ -246,10 +245,6 @@
       "title": "Developers",
       "description": "Technical documentation for integrating with Avana. Learn about LP token collateral, health factors, liquidation flows, and smart contract architecture on Aave v4."
     },
-    "pricing": {
-      "title": "Pricing",
-      "description": "What Avana charges: a front-end fee on each action, a share of liquidation gains, and points."
-    },
     "privacy": {
       "title": "Privacy Policy",
       "description": "Avana privacy policy."
@@ -325,74 +320,6 @@
     "brand": {
       "title": "Brand kit",
       "subtitle": "Marks, colors, and guidance for partner-facing surfaces"
-    }
-  },
-  "pricing": {
-    "title": "Pricing",
-    "subtitleLine1": "An app fee on each action and a share of liquidation gains.",
-    "subtitleLine2": "Borrow rates and risk premiums are Aave V4 rates, set by the Aave DAO and paid to lenders. Avana takes no share of them.",
-    "interfaceRate": "Front-end fee: 10 bps (0.10%)",
-    "includes": "Details:",
-    "frontEnd": {
-      "title": "Front-end fee",
-      "subtitle": "Charged by the Avana app",
-      "value": "10",
-      "unit": "bps per action",
-      "description": "Added to your action as one token transfer in the same transaction batch: swaps, borrow, repay, pledge and lend actions. No contract charges it, and it is capped at 25 bps.",
-      "items": {
-        "one": "9 bps after 30 days of membership",
-        "two": "8 bps after 90 days, 7 bps after 180 days",
-        "three": "Membership counts from your wallet's first interaction"
-      }
-    },
-    "liquidation": {
-      "title": "Liquidation fee",
-      "subtitle": "Only when a position is liquidated",
-      "value": "20%",
-      "unit": "of the oracle gain",
-      "description": "The oracle gain is the oracle value of the seized collateral minus the debt repaid. Avana's share is capped by the surplus the liquidation actually realizes, so the debt is always repaid first.",
-      "items": {
-        "one": "The liquidator keeps the rest of the gain as its reward",
-        "two": "Recovery above oracle value goes to the borrower, or to the First-Loss Reserve if debt is left",
-        "three": "Paid in the debt asset to Avana's timelocked fee recipient"
-      }
-    },
-    "points": {
-      "title": "Points",
-      "subtitle": "Rewards for using Avana",
-      "value": "1",
-      "unit": "point per $1 of fees",
-      "description": "Points are tracked in the Avana app. There is no token and nothing on chain. Redeem points for a temporary discount on the front-end fee.",
-      "items": {
-        "one": "1 point per $1 of front-end fees paid",
-        "two": "100 points per 30 days of membership",
-        "three": "Quests: first deposit, borrow, repay, pledge, referrals and more"
-      }
-    },
-    "faq": {
-      "title": "Frequently asked questions",
-      "items": {
-        "frontEndFee": {
-          "question": "What does the Avana app charge?",
-          "answer": "A front-end fee of 10 bps of the action's amount (for a pledge or a collateral withdrawal, of the position's value), added as one transfer in the same transaction batch as the action. It drops to 9, 8 and 7 bps after 30, 90 and 180 days of membership. It is never above 25 bps, the ceiling in Avana's listing ARFC, and it is shown before you sign."
-        },
-        "borrowRate": {
-          "question": "Does Avana take a share of interest?",
-          "answer": "No. Borrow rates and risk premiums are Aave V4 rates set by the Aave DAO. Interest goes to the Hub's lenders, after any liquidity fee the Aave DAO sets for its treasury. Avana takes no share of it."
-        },
-        "liquidationFee": {
-          "question": "How does the liquidation fee work?",
-          "answer": "When a position is liquidated, Avana takes 20% of the oracle gain: the oracle value of the seized collateral minus the debt repaid. The fee is capped by the surplus the liquidation actually realizes, so it never stops a liquidation. The liquidator keeps the rest of the gain, and any recovery above oracle value goes to the borrower."
-        },
-        "points": {
-          "question": "How do points work?",
-          "answer": "You earn 1 point per $1 of front-end fees paid, 100 points for every 30 days of membership, and points for quests such as your first deposit, borrow, repay, pledge and referrals. Redeem points for a temporary discount on the front-end fee. Points are not a token and are not recorded on chain."
-        },
-        "separateCosts": {
-          "question": "Which costs are separate from Avana's fees?",
-          "answer": "Network gas, DEX swap fees and Aave interest are separate. The app shows the fee, the gas estimate and the total before you sign."
-        }
-      }
     }
   },
   "faq": {

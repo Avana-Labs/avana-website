@@ -14,7 +14,6 @@
       "themeToggle": "Zaɓin jigo"
     },
     "nav": {
-      "pricing": "Farashi",
       "products": "Kayayyaki",
       "resources": "Albarkatu",
       "developers": "Masu haɓakawa",
@@ -201,10 +200,6 @@
     }
   },
   "meta": {
-    "pricing": {
-      "title": "Farashi",
-      "description": "Abin da Avana ke caji: kuɗin interface a kowane mataki, kaso daga ribar liquidation, da maki."
-    },
     "siteTitle": "Avana - Ara Bisa Ga Matsayi LP Akan Aave v4",
     "siteDescription": "Buɗe ruwa daga cikin LP alamomin ku. Ara har zuwa 80% akan Uniswap, Curve, da Balancer matsayi yayin da kuke ci gaba da samun kuɗin ciniki akan Aave v4.",
     "ogDescription": "Buɗe ƙarar kuɗi daga cikin tikiti ɗinku LP yayin da kuke ci gaba da samun kuɗin ciniki.",
@@ -325,74 +320,6 @@
     "brand": {
       "title": "Kayan tambari",
       "subtitle": "Alamomi, launuka, da jagora don saman da ke fuskantar abokin tarayya"
-    }
-  },
-  "pricing": {
-    "title": "Farashi",
-    "subtitleLine1": "Kudin manhaja a kowane mataki da kaso daga ribar liquidation.",
-    "subtitleLine2": "Farashin rance da ƙarin kuɗin haɗari farashin Aave V4 ne, wanda Aave DAO ke saitawa kuma ake biyan masu ba da rance. Avana ba ta karɓar kaso daga ciki.",
-    "interfaceRate": "Kudin manhaja: 10 bps (0.10%)",
-    "includes": "Cikakkun bayanai:",
-    "frontEnd": {
-      "title": "Kudin manhaja",
-      "subtitle": "Manhajar Avana ce ke karɓa",
-      "value": "10",
-      "unit": "bps a kowane mataki",
-      "description": "Ana ƙara shi a matakinka a matsayin canja wurin token guda ɗaya a cikin rukunin ma’amaloli ɗaya: swap, karɓar rance, biyan bashi, jingina da ba da rance. Babu wata kwangila da ke karɓa, kuma iyakarsa 25 bps ce.",
-      "items": {
-        "one": "9 bps bayan kwanaki 30 na zama memba",
-        "two": "8 bps bayan kwanaki 90, 7 bps bayan kwanaki 180",
-        "three": "Ana ƙidaya zama memba daga mu’amalar farko ta walat ɗinka"
-      }
-    },
-    "liquidation": {
-      "title": "Kudin liquidation",
-      "subtitle": "Sai lokacin da aka yi liquidation na matsayi",
-      "value": "20%",
-      "unit": "na ribar oracle",
-      "description": "Ribar oracle ita ce ƙimar oracle na jinginar da aka ƙwace ban da bashin da aka biya. Kason Avana yana da iyaka da rarar da liquidation ɗin ya samu a zahiri, don haka ana fara biyan bashin koyaushe.",
-      "items": {
-        "one": "Mai liquidation yana riƙe sauran ribar a matsayin ladansa",
-        "two": "Abin da aka dawo da shi sama da ƙimar oracle yana zuwa ga mai karɓar rance, ko ga First-Loss Reserve idan bashi ya rage",
-        "three": "Ana biya a kadarar bashi ga mai karɓar kuɗin Avana da ke da timelock"
-      }
-    },
-    "points": {
-      "title": "Maki",
-      "subtitle": "Lada don amfani da Avana",
-      "value": "1",
-      "unit": "maki a kan kowane $1 na kudi",
-      "description": "Ana bin diddigin maki a cikin manhajar Avana. Babu token kuma babu komai a kan chain. Yi amfani da maki don samun ragi na ɗan lokaci a kan kudin manhaja.",
-      "items": {
-        "one": "Maki 1 a kan kowane $1 na kudin manhaja da aka biya",
-        "two": "Maki 100 a kowane kwanaki 30 na zama memba",
-        "three": "Ayyuka: ajiya ta farko, karɓar rance, biyan bashi, jingina, gayyata da ƙari"
-      }
-    },
-    "faq": {
-      "title": "Tambayoyin da ake yawan yi",
-      "items": {
-        "frontEndFee": {
-          "question": "Me manhajar Avana ke caji?",
-          "answer": "Kudin manhaja na 10 bps na adadin matakin (don jingina ko cire jingina, na ƙimar matsayin), wanda ake ƙarawa a matsayin canja wuri guda ɗaya a cikin rukunin ma’amaloli ɗaya da matakin. Yana sauka zuwa 9, 8 da 7 bps bayan kwanaki 30, 90 da 180 na zama memba. Ba ya taɓa wuce 25 bps, iyakar da ke cikin ARFC na jera Avana, kuma ana nuna shi kafin ka sa hannu."
-        },
-        "borrowRate": {
-          "question": "Shin Avana tana karɓar kaso daga riba?",
-          "answer": "A’a. Farashin rance da ƙarin kuɗin haɗari farashin Aave V4 ne da Aave DAO ke saitawa. Riba tana zuwa ga masu ba da rance na Hub, bayan duk wani kudin liquidity da Aave DAO ke saitawa don baitulmalinta. Avana ba ta karɓar kaso daga ciki."
-        },
-        "liquidationFee": {
-          "question": "Yaya kudin liquidation yake aiki?",
-          "answer": "Idan aka yi liquidation na matsayi, Avana tana karɓar 20% na ribar oracle: ƙimar oracle na jinginar da aka ƙwace ban da bashin da aka biya. Kudin yana da iyaka da rarar da liquidation ɗin ya samu a zahiri, don haka ba ya taɓa hana liquidation. Mai liquidation yana riƙe sauran ribar, kuma duk abin da aka dawo da shi sama da ƙimar oracle yana zuwa ga mai karɓar rance."
-        },
-        "points": {
-          "question": "Yaya maki ke aiki?",
-          "answer": "Kana samun maki 1 a kan kowane $1 na kudin manhaja da aka biya, maki 100 a kowane kwanaki 30 na zama memba, da maki don ayyuka kamar ajiyarka ta farko, karɓar rance, biyan bashi, jingina da gayyata. Yi amfani da maki don samun ragi na ɗan lokaci a kan kudin manhaja. Maki ba token ba ne kuma ba a yin rikodinsu a kan chain."
-        },
-        "separateCosts": {
-          "question": "Waɗanne kuɗaɗe ne suka bambanta da kudin Avana?",
-          "answer": "Gas na hanyar sadarwa, kudin DEX swap da ribar Aave sun bambanta. Manhajar tana nuna kudin, ƙiyasin gas da jimilla kafin ka sa hannu."
-        }
-      }
     }
   },
   "faq": {

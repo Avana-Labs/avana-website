@@ -14,7 +14,6 @@
       "themeToggle": "Design-Einstellung"
     },
     "nav": {
-      "pricing": "Preise",
       "products": "Produkte",
       "resources": "Ressourcen",
       "developers": "Entwickler",
@@ -201,10 +200,6 @@
     }
   },
   "meta": {
-    "pricing": {
-      "title": "Preise",
-      "description": "Was Avana berechnet: eine Interface-Gebühr pro Aktion, ein Anteil an Liquidationsgewinnen und Punkte."
-    },
     "siteTitle": "Avana - Gegen LP Positionen auf Aave v4 leihen",
     "siteDescription": "Entsperren Sie Liquidität aus Ihren LP Token. Leihen Sie sich bis zu 80 % gegen Uniswap, Curve und Balancer Positionen, während Sie weiterhin Handelsgebühren auf Aave v4 verdienen.",
     "ogDescription": "Schalten Sie Liquidität aus Ihren LP Token frei, während Sie weiterhin Handelsgebühren verdienen.",
@@ -325,74 +320,6 @@
     "brand": {
       "title": "Markenkit",
       "subtitle": "Markierungen, Farben und Hinweise für partnergerichtete Oberflächen"
-    }
-  },
-  "pricing": {
-    "title": "Preise",
-    "subtitleLine1": "Eine App-Gebühr pro Aktion und ein Anteil an Liquidationsgewinnen.",
-    "subtitleLine2": "Kreditzinsen und Risikoprämien sind Aave-V4-Sätze, von der Aave DAO festgelegt und an die Kreditgeber gezahlt. Avana erhält davon keinen Anteil.",
-    "interfaceRate": "Front-End-Gebühr: 10 bps (0,10 %)",
-    "includes": "Details:",
-    "frontEnd": {
-      "title": "Front-End-Gebühr",
-      "subtitle": "Von der Avana-App erhoben",
-      "value": "10",
-      "unit": "bps pro Aktion",
-      "description": "Wird Ihrer Aktion als ein Token-Transfer im selben Transaktions-Batch hinzugefügt: bei Swaps, Kreditaufnahme, Rückzahlung, Verpfändung und Verleihen. Kein Contract erhebt sie, und sie ist auf 25 bps begrenzt.",
-      "items": {
-        "one": "9 bps nach 30 Tagen Mitgliedschaft",
-        "two": "8 bps nach 90 Tagen, 7 bps nach 180 Tagen",
-        "three": "Die Mitgliedschaft zählt ab der ersten Interaktion Ihrer Wallet"
-      }
-    },
-    "liquidation": {
-      "title": "Liquidationsgebühr",
-      "subtitle": "Nur wenn eine Position liquidiert wird",
-      "value": "20 %",
-      "unit": "des Oracle-Gewinns",
-      "description": "Der Oracle-Gewinn ist der Oracle-Wert der beschlagnahmten Sicherheiten abzüglich der zurückgezahlten Schuld. Der Anteil von Avana ist auf den Überschuss begrenzt, den die Liquidation tatsächlich erzielt, sodass die Schuld immer zuerst zurückgezahlt wird.",
-      "items": {
-        "one": "Der Liquidator behält den Rest des Gewinns als Belohnung",
-        "two": "Erlöse über dem Oracle-Wert gehen an den Kreditnehmer oder an die First-Loss Reserve, wenn Schulden verbleiben",
-        "three": "Zahlung im Schuldenasset an den Gebührenempfänger von Avana mit Timelock"
-      }
-    },
-    "points": {
-      "title": "Punkte",
-      "subtitle": "Belohnungen für die Nutzung von Avana",
-      "value": "1",
-      "unit": "Punkt pro $1 Gebühren",
-      "description": "Punkte werden in der Avana-App erfasst. Es gibt keinen Token und nichts On-Chain. Lösen Sie Punkte für einen befristeten Rabatt auf die Front-End-Gebühr ein.",
-      "items": {
-        "one": "1 Punkt pro $1 gezahlter Front-End-Gebühren",
-        "two": "100 Punkte pro 30 Tage Mitgliedschaft",
-        "three": "Quests: erste Einzahlung, Kreditaufnahme, Rückzahlung, Verpfändung, Empfehlungen und mehr"
-      }
-    },
-    "faq": {
-      "title": "Häufig gestellte Fragen",
-      "items": {
-        "frontEndFee": {
-          "question": "Was berechnet die Avana-App?",
-          "answer": "Eine Front-End-Gebühr von 10 bps des Betrags der Aktion (bei einer Verpfändung oder einer Abhebung von Sicherheiten: des Positionswerts), hinzugefügt als ein Transfer im selben Transaktions-Batch wie die Aktion. Nach 30, 90 und 180 Tagen Mitgliedschaft sinkt sie auf 9, 8 und 7 bps. Sie liegt nie über 25 bps, der Obergrenze im Listing-ARFC von Avana, und wird angezeigt, bevor Sie signieren."
-        },
-        "borrowRate": {
-          "question": "Erhält Avana einen Anteil an den Zinsen?",
-          "answer": "Nein. Kreditzinsen und Risikoprämien sind Aave-V4-Sätze, die von der Aave DAO festgelegt werden. Die Zinsen gehen an die Kreditgeber des Hub, abzüglich einer etwaigen Liquiditätsgebühr, die die Aave DAO für ihre Treasury festlegt. Avana erhält davon keinen Anteil."
-        },
-        "liquidationFee": {
-          "question": "Wie funktioniert die Liquidationsgebühr?",
-          "answer": "Wird eine Position liquidiert, erhält Avana 20 % des Oracle-Gewinns: den Oracle-Wert der beschlagnahmten Sicherheiten abzüglich der zurückgezahlten Schuld. Die Gebühr ist auf den Überschuss begrenzt, den die Liquidation tatsächlich erzielt, sodass sie eine Liquidation nie verhindert. Der Liquidator behält den Rest des Gewinns, und Erlöse über dem Oracle-Wert gehen an den Kreditnehmer."
-        },
-        "points": {
-          "question": "Wie funktionieren Punkte?",
-          "answer": "Sie erhalten 1 Punkt pro $1 gezahlter Front-End-Gebühren, 100 Punkte für je 30 Tage Mitgliedschaft und Punkte für Quests wie Ihre erste Einzahlung, Kreditaufnahme, Rückzahlung, Verpfändung und Empfehlungen. Lösen Sie Punkte für einen befristeten Rabatt auf die Front-End-Gebühr ein. Punkte sind kein Token und werden nicht On-Chain erfasst."
-        },
-        "separateCosts": {
-          "question": "Welche Kosten sind von den Gebühren von Avana getrennt?",
-          "answer": "Netzwerk-Gas, DEX-Swap-Gebühren und Aave-Zinsen sind separat. Die App zeigt die Gebühr, die Gas-Schätzung und den Gesamtbetrag, bevor Sie signieren."
-        }
-      }
     }
   },
   "faq": {

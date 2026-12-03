@@ -35,7 +35,6 @@ test("Avana cyan controls keep white text", () => {
     "src/app/[locale]/newsroom/blog-index.tsx",
     "src/app/[locale]/not-found.tsx",
     "src/app/[locale]/page.tsx",
-    "src/app/[locale]/pricing/page.tsx",
     "src/components/footer.tsx",
     "src/components/homepage/HomepageNewsroomSection.tsx",
     "src/components/root-not-found-document.tsx",
