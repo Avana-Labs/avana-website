@@ -94,6 +94,7 @@ Each router takes the wallet's tokens by one Permit2 signature and forwards the 
 | AvanaBorrowRouter | Borrow and Loop actions in one call each, fee included: it calls a registered AaveAdapter as the wallet that called it. Its target registry is changed through Avana's AccessManager. | 0x93a15835C4539Ddab78AcFdd707c726854F2A9fb |
 | AvanaActionRouter | Lend and Umbrella actions in one call each, fee included: it mints or credits the result to the wallet, and on a Lend Spoke acts as the wallet's position manager. Its target registry is changed through Avana's AccessManager. | 0xD5DBb2b7184d35c3f26FA4754f06a31053b2F396 |
 | Permit2 | Uniswap's signature-based token approvals; both routers pull tokens through it. | 0x000000000022D473030F116dDEE9F6B43aC78BA3 |
+| LoopHook | Uniswap v4 hook of the Loop pools (integration 3): sets each Loop pool's swap fee and approves the debt assets routed through it. Not upgradeable; its fee configs and routed debt assets are changed through Avana's AccessManager. | 0x57D08bE840307Ea6d26f9348ce3c201d80BF4C80 |
 
 ### Markets
 

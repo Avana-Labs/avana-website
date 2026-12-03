@@ -61,7 +61,7 @@ The execution delay the governance Safe's governance role carries on this networ
 | VaultToken, one per market | No | Avana's AccessManager | `VaultToken.sol` |
 | LPOracle, one per market | No | None: stateless | `LPOracle.sol` |
 | AvanaBorrowRouter, AvanaActionRouter | No | Avana's AccessManager (target registry only) | `routers/AvanaBorrowRouter.sol`, `routers/AvanaActionRouter.sol` |
-| LoopHook (Uniswap v4 hook of the Loop pools) | No | Avana's AccessManager | `hooks/LoopHook.sol` |
+| LoopHook (Uniswap v4 hook of the Loop pools; address on [Contract Addresses](/developers/reference/addresses?network=ethereum-sepolia#routers)) | No | Avana's AccessManager | `hooks/LoopHook.sol` |
 | FlashLiquidator, one per integration and operator | No | None: only its `OPERATOR` calls it | `packages/liquidator/src/FlashLiquidator.sol`, `03_DeployAvana.s.sol` |
 
 ### Roles on Avana's AccessManager
