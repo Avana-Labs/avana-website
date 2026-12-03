@@ -92,7 +92,7 @@ export default async function IntroductionPage({ params }: LocaleParamsProps) {
             <table className="type-doc-table">
               <thead className="bg-gray-50"><tr><th className="text-left px-4 py-2 type-doc-subsection-title">Action</th><th className="text-left px-4 py-2 type-doc-subsection-title">How it works</th></tr></thead>
               <tbody className="divide-y divide-gray-200">
-                <tr><td className="px-4 py-2">Borrow</td><td className="px-4 py-2">The RiskModule checks prices, flags, configuration and breakers; the borrower passes a minimum health factor, and Aave refuses any borrow below 1.00. There is no minimum debt. The Lens shows a recommended borrow at health factor 1.10.</td></tr>
+                <tr><td className="px-4 py-2">Borrow</td><td className="px-4 py-2">The RiskModule checks prices, flags, configuration and breakers; the borrower passes a minimum health factor, and Aave refuses any borrow below 1.00. There is no minimum debt. The app shows a recommended borrow at health factor 1.10.</td></tr>
                 <tr><td className="px-4 py-2">Collect fees</td><td className="px-4 py-2">The depositor collects separated fees at any time. Units, vault tokens and debt are untouched.</td></tr>
                 <tr><td className="px-4 py-2">Repay</td><td className="px-4 py-2">Any payer repays any account&apos;s debt through the AaveAdapter. No Avana pause, freeze, breaker or price state blocks it.</td></tr>
                 <tr><td className="px-4 py-2">Withdraw</td><td className="px-4 py-2">The vault tokens are burned and the whole position returns to the depositor with its uncollected fees. A debt-free withdrawal reads no registry state and works in every state.</td></tr>

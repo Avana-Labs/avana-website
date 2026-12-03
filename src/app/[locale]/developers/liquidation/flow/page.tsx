@@ -94,7 +94,7 @@ export default async function LiquidationFlowPage({ params }: LocaleParamsProps)
         <section id="params" className="mb-10">
           <h2 className="mb-4 type-doc-section-title">Call Parameters</h2>
           <p className="mb-4 type-doc-body">
-            The call is <code className="type-doc-inline-code">liquidate(LiquidationParams params)</code>. The Lens function previewLiquidation returns parameters that can be sent unchanged.
+            The call is <code className="type-doc-inline-code">liquidate(LiquidationParams params)</code>.
           </p>
           <div className="mb-4 overflow-x-auto">
             <table className="type-doc-table">
@@ -122,12 +122,12 @@ export default async function LiquidationFlowPage({ params }: LocaleParamsProps)
           </p>
           <h3 className="mb-2 type-doc-subsection-title">Sizing the call</h3>
           <ul className="mb-4 list-disc space-y-2 ps-5 type-doc-body">
-            <li>debtToCover is the Lens&apos;s previewed Aave amount. When Aave&apos;s dust rule asks for the whole debt, the Lens quotes the whole debt plus a 500 bps margin, rounded up.</li>
+            <li>debtToCover is the simulated Aave amount. When Aave&apos;s dust rule asks for the whole debt, the caller quotes the whole debt plus a 500 bps margin, rounded up.</li>
             <li>The minimum payout is the funding plus the previewed net payout less at least 1% of that net payout: minPayout ≤ X + ⌊0.99 × (previewed keeperOut − X)⌋.</li>
             <li>The deadline is a few blocks ahead, for example t + 36 on Ethereum (three blocks) or t + 6 on Base. On Ethereum, callers submit through private order flow.</li>
           </ul>
           <div className="mb-4 doc-topic type-doc-body">
-            Example: the Lens previews a whole debt of 1,950 USDC, so debtToCover is ⌈1,950 × 1.05⌉ = 2,047.5 USDC. A 1-wei repay lands first, Aave pulls 1,949.999999 USDC, and the 97.500001 USDC it did not pull returns to the caller inside its payout.
+            Example: a simulation shows a whole debt of 1,950 USDC, so debtToCover is ⌈1,950 × 1.05⌉ = 2,047.5 USDC. A 1-wei repay lands first, Aave pulls 1,949.999999 USDC, and the 97.500001 USDC it did not pull returns to the caller inside its payout.
           </div>
         </section>
 
@@ -583,7 +583,7 @@ export default async function LiquidationFlowPage({ params }: LocaleParamsProps)
             Example (Ethereum, USDC debt, helper without FLASH_BORROWER): the helper borrows 1,950 USDC at 5 bps, a premium of 0.975 USDC. LPVaultSwap pays it keeperOut = 2,020.8 USDC, the helper repays 1,950.975 USDC and pays its caller 69.825 USDC, which passes a minimum of 69 USDC.
           </div>
           <div className="mb-4 doc-topic type-doc-body">
-            Example (oversized loan): the Lens margin of 2,047.5 USDC borrowed whole at 5 bps carries a premium of 1.02375 USDC. LPVaultSwap pays the helper 2,118.3 USDC, including the 97.5 USDC Aave did not use. The helper repays 2,048.52375 USDC and pays its caller 69.77625 USDC, so the premium on the unused 97.5 USDC, 0.04875 USDC, falls on the caller alone.
+            Example (oversized loan): the margined amount of 2,047.5 USDC borrowed whole at 5 bps carries a premium of 1.02375 USDC. LPVaultSwap pays the helper 2,118.3 USDC, including the 97.5 USDC Aave did not use. The helper repays 2,048.52375 USDC and pays its caller 69.77625 USDC, so the premium on the unused 97.5 USDC, 0.04875 USDC, falls on the caller alone.
           </div>
         </section>
 

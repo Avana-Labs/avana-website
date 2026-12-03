@@ -14,7 +14,6 @@
       "themeToggle": "主題偏好"
     },
     "nav": {
-      "pricing": "定價",
       "products": "產品",
       "resources": "資源",
       "developers": "開發者",
@@ -150,7 +149,6 @@
         "accessControls": "存取控制",
         "securityVerification": "安全與驗證",
         "audits": "稽核",
-        "lens": "Lens",
         "protocolOverview": "協議概覽"
       },
       "reference": {
@@ -201,10 +199,6 @@
     }
   },
   "meta": {
-    "pricing": {
-      "title": "定價",
-      "description": "Avana 的收費：每次操作的介面費、清算收益的一部分，以及積分。"
-    },
     "siteTitle": "Avana - 在 Aave v4 上借貸 LP 個頭寸",
     "siteDescription": "從您的LP代幣中釋放流動性。對Uniswap、Curve和Balancer頭寸借款最高可達80%，同時繼續在Aave v4上賺取交易費用。",
     "ogDescription": "在繼續賺取交易費用的同時，從您的LP個代幣中釋放流動性。",
@@ -325,74 +319,6 @@
     "brand": {
       "title": "品牌套件",
       "subtitle": "面向合作伙伴的表面的標記、顏色和指引"
-    }
-  },
-  "pricing": {
-    "title": "定價",
-    "subtitleLine1": "每次操作收取一筆應用程式費用，另收取清算收益的一部分。",
-    "subtitleLine2": "借款利率和風險溢價是 Aave V4 的利率，由 Aave DAO 設定並支付給出借人。Avana 不從中抽取任何份額。",
-    "interfaceRate": "介面手續費：10 bps（0.10%）",
-    "includes": "詳情：",
-    "frontEnd": {
-      "title": "介面手續費",
-      "subtitle": "由 Avana 應用程式收取",
-      "value": "10",
-      "unit": "bps / 每次操作",
-      "description": "以同一交易批次中的一筆代幣轉帳形式附加到你的操作上，適用於兌換、借款、還款、質押和出借操作。沒有任何合約收取此費用，上限為 25 bps。",
-      "items": {
-        "one": "會員滿 30 天後為 9 bps",
-        "two": "滿 90 天後為 8 bps，滿 180 天後為 7 bps",
-        "three": "會員時長從你的錢包首次互動時開始計算"
-      }
-    },
-    "liquidation": {
-      "title": "清算費",
-      "subtitle": "僅在倉位被清算時收取",
-      "value": "20%",
-      "unit": "按預言機收益計",
-      "description": "預言機收益是被扣押抵押品的預言機價值減去已償還的債務。Avana 的份額以清算實際實現的盈餘為上限，因此債務總是優先獲得償還。",
-      "items": {
-        "one": "清算人保留其餘收益作為獎勵",
-        "two": "超出預言機價值的回收部分歸借款人；如仍有剩餘債務，則歸 First-Loss Reserve",
-        "three": "以債務資產支付給 Avana 設有時間鎖的費用接收者"
-      }
-    },
-    "points": {
-      "title": "積分",
-      "subtitle": "使用 Avana 的獎勵",
-      "value": "1",
-      "unit": "積分 / 每 $1 手續費",
-      "description": "積分在 Avana 應用程式內記錄。沒有代幣，也不上鏈。可兌換積分，取得介面手續費的臨時折扣。",
-      "items": {
-        "one": "每支付 $1 介面手續費獲得 1 積分",
-        "two": "每 30 天會員時長獲得 100 積分",
-        "three": "任務：首次存款、借款、還款、質押、邀請等"
-      }
-    },
-    "faq": {
-      "title": "常見問題",
-      "items": {
-        "frontEndFee": {
-          "question": "Avana 應用程式收取什麼費用？",
-          "answer": "介面手續費為操作金額的 10 bps（質押或提取抵押品時，按倉位價值計算），以與該操作同一交易批次中的一筆轉帳形式附加。會員滿 30、90 和 180 天後，費用分別降至 9、8 和 7 bps。費用絕不超過 25 bps，即 Avana 上架 ARFC 中規定的上限，並會在你簽名前顯示。"
-        },
-        "borrowRate": {
-          "question": "Avana 會從利息中抽成嗎？",
-          "answer": "不會。借款利率和風險溢價是由 Aave DAO 設定的 Aave V4 利率。利息在扣除 Aave DAO 為其金庫設定的流動性費用（如有）後，歸 Hub 的出借人所有。Avana 不從中抽取任何份額。"
-        },
-        "liquidationFee": {
-          "question": "清算費如何運作？",
-          "answer": "倉位被清算時，Avana 收取預言機收益的 20%，即被扣押抵押品的預言機價值減去已償還的債務。該費用以清算實際實現的盈餘為上限，因此絕不會阻礙清算。其餘收益歸清算人所有，超出預言機價值的回收部分歸借款人。"
-        },
-        "points": {
-          "question": "積分如何運作？",
-          "answer": "每支付 $1 介面手續費可獲得 1 積分，每 30 天會員時長可獲得 100 積分，完成首次存款、借款、還款、質押和邀請等任務也可獲得積分。可兌換積分，取得介面手續費的臨時折扣。積分不是代幣，也不會記錄在鏈上。"
-        },
-        "separateCosts": {
-          "question": "哪些費用與 Avana 的收費分開？",
-          "answer": "網路 Gas、DEX 兌換手續費和 Aave 利息均單獨計算。應用程式會在你簽名前顯示手續費、Gas 估算和總額。"
-        }
-      }
     }
   },
   "faq": {

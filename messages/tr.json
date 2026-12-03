@@ -14,7 +14,6 @@
       "themeToggle": "Tema tercihi"
     },
     "nav": {
-      "pricing": "Fiyatlandırma",
       "products": "Ürünler",
       "resources": "Kaynaklar",
       "developers": "Geliştiriciler",
@@ -150,7 +149,6 @@
         "accessControls": "Erişim Denetimi",
         "securityVerification": "Güvenlik ve Doğrulama",
         "audits": "Denetimler",
-        "lens": "Lens",
         "protocolOverview": "Protokole Genel Bakış"
       },
       "reference": {
@@ -201,10 +199,6 @@
     }
   },
   "meta": {
-    "pricing": {
-      "title": "Fiyatlandırma",
-      "description": "Avana’nın ücretleri: her işlemde bir arayüz ücreti, likidasyon kazançlarından bir pay ve puanlar."
-    },
     "siteTitle": "Avana - Aave v4 üzerinde LP Pozisyona Karşı Ödünç Al",
     "siteDescription": "LP tokenlerinizden likiditeyi açın. Uniswap, Curve ve Balancer pozisyonlarına karşı %80'e kadar borç alın ve Aave v4 üzerinden ticaret ücretleri kazanmaya devam edin.",
     "ogDescription": "Ticaret ücretleri kazanmaya devam ederken LP jetonunuzdan likidite açın.",
@@ -325,74 +319,6 @@
     "brand": {
       "title": "Marka seti",
       "subtitle": "Ortak taraflara bakan yüzeyler için işaretler, renkler ve yönergeler"
-    }
-  },
-  "pricing": {
-    "title": "Fiyatlandırma",
-    "subtitleLine1": "Her işlemde bir uygulama ücreti ve tasfiye kazançlarından bir pay.",
-    "subtitleLine2": "Borçlanma oranları ve risk primleri, Aave DAO tarafından belirlenen ve borç verenlere ödenen Aave V4 oranlarıdır. Avana bunlardan pay almaz.",
-    "interfaceRate": "Arayüz ücreti: 10 bps (%0,10)",
-    "includes": "Ayrıntılar:",
-    "frontEnd": {
-      "title": "Arayüz ücreti",
-      "subtitle": "Avana uygulaması tarafından alınır",
-      "value": "10",
-      "unit": "işlem başına bps",
-      "description": "İşleminize aynı işlem grubunda tek bir token transferi olarak eklenir: swap, borç alma, geri ödeme, rehin ve borç verme işlemleri. Hiçbir sözleşme bu ücreti almaz ve üst sınırı 25 bps'tir.",
-      "items": {
-        "one": "30 günlük üyelikten sonra 9 bps",
-        "two": "90 günden sonra 8 bps, 180 günden sonra 7 bps",
-        "three": "Üyelik, cüzdanınızın ilk etkileşiminden itibaren sayılır"
-      }
-    },
-    "liquidation": {
-      "title": "Tasfiye ücreti",
-      "subtitle": "Yalnızca bir pozisyon tasfiye edildiğinde",
-      "value": "%20",
-      "unit": "oracle kazancından",
-      "description": "Oracle kazancı, el konulan teminatın oracle değerinden geri ödenen borcun çıkarılmasıyla bulunur. Avana'nın payı, tasfiyenin fiilen sağladığı fazla ile sınırlıdır; bu nedenle borç her zaman önce geri ödenir.",
-      "items": {
-        "one": "Tasfiyeci, kazancın geri kalanını ödülü olarak tutar",
-        "two": "Oracle değerinin üzerindeki tahsilat borçluya, borç kalırsa First-Loss Reserve'e gider",
-        "three": "Borç varlığı cinsinden Avana'nın timelock'lu ücret alıcısına ödenir"
-      }
-    },
-    "points": {
-      "title": "Puanlar",
-      "subtitle": "Avana'yı kullanmanın ödülleri",
-      "value": "1",
-      "unit": "ücretlerde $1 başına puan",
-      "description": "Puanlar Avana uygulamasında takip edilir. Token yoktur ve zincir üstünde hiçbir şey yoktur. Puanları arayüz ücretinde geçici bir indirim için kullanın.",
-      "items": {
-        "one": "Ödenen arayüz ücretlerinde $1 başına 1 puan",
-        "two": "30 günlük üyelik başına 100 puan",
-        "three": "Görevler: ilk yatırma, borç alma, geri ödeme, rehin, davetler ve daha fazlası"
-      }
-    },
-    "faq": {
-      "title": "Sık sorulan sorular",
-      "items": {
-        "frontEndFee": {
-          "question": "Avana uygulaması ne kadar ücret alır?",
-          "answer": "İşlem tutarının 10 bps'i kadar bir arayüz ücreti (rehin veya teminat çekme işleminde pozisyon değerinin), işlemle aynı işlem grubunda tek bir transfer olarak eklenir. 30, 90 ve 180 günlük üyelikten sonra 9, 8 ve 7 bps'e düşer. Avana'nın listeleme ARFC'sindeki üst sınır olan 25 bps'i asla aşmaz ve imzalamadan önce gösterilir."
-        },
-        "borrowRate": {
-          "question": "Avana faizden pay alır mı?",
-          "answer": "Hayır. Borçlanma oranları ve risk primleri, Aave DAO tarafından belirlenen Aave V4 oranlarıdır. Faiz, Aave DAO'nun hazinesi için belirlediği likidite ücreti varsa düşüldükten sonra Hub'ın borç verenlerine gider. Avana bundan pay almaz."
-        },
-        "liquidationFee": {
-          "question": "Tasfiye ücreti nasıl işler?",
-          "answer": "Bir pozisyon tasfiye edildiğinde Avana, oracle kazancının %20'sini alır: el konulan teminatın oracle değeri eksi geri ödenen borç. Ücret, tasfiyenin fiilen sağladığı fazla ile sınırlıdır; bu nedenle bir tasfiyeyi asla engellemez. Tasfiyeci kazancın geri kalanını tutar ve oracle değerinin üzerindeki tahsilat borçluya gider."
-        },
-        "points": {
-          "question": "Puanlar nasıl işler?",
-          "answer": "Ödenen arayüz ücretlerinde $1 başına 1 puan, her 30 günlük üyelik için 100 puan ve ilk yatırma, borç alma, geri ödeme, rehin ve davetler gibi görevler için puan kazanırsınız. Puanları arayüz ücretinde geçici bir indirim için kullanın. Puanlar bir token değildir ve zincir üstünde kaydedilmez."
-        },
-        "separateCosts": {
-          "question": "Hangi maliyetler Avana'nın ücretlerinden ayrıdır?",
-          "answer": "Ağ gas'ı, DEX takas ücretleri ve Aave faizi ayrıdır. Uygulama, imzalamadan önce ücreti, gas tahminini ve toplamı gösterir."
-        }
-      }
     }
   },
   "faq": {

@@ -79,8 +79,8 @@ export default async function DeveloperAppKitPage({ params }: LocaleParamsProps)
             An AppKit integration connects an existing position view to the matching Avana borrowing flow. These notes cover context transfer and the boundary between the partner interface and Avana&apos;s protocol operations.
           </p>
           <ul className="list-disc space-y-2 ps-5 type-doc-body">
-            <li>Read account, price-state, cap and preview data from the Lens rather than recomputing collateral values or health factors in the partner interface.</li>
-            <li>Show the recommended borrow at health factor 1.10 next to the protocol maximum at 1.00, as the Lens returns them.</li>
+            <li>Read account, price-state, cap and preview data from the contracts rather than recomputing collateral values or health factors in the partner interface.</li>
+            <li>Show the recommended borrow at health factor 1.10 next to the protocol maximum at 1.00, as the Avana app shows them.</li>
             <li>Build transactions with the calldata builders in <code className="type-doc-inline-code">packages/protocol</code> from the verified deployment manifest. Never take a transaction target or calldata from a backend.</li>
             <li>Request only exact approvals: one position to the market&apos;s LPVault for a pledge, and the exact repay amount to the AaveAdapter for a repay. Never an operator approval for all tokens or an unlimited allowance.</li>
             <li>Show when a market is not Live, a Hub is paused or frozen, or a breaker is tripped, so users understand why a pledge or borrow would revert.</li>

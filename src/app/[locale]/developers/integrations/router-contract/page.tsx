@@ -174,7 +174,7 @@ export default async function RouterContractPage({ params }: LocaleParamsProps) 
             <li>Deadline: every entry point reverts with <code className="type-doc-inline-code">DeadlineExpired</code> when the block timestamp is past the deadline, so a transaction held back by a builder or a congested chain cannot execute later on different terms.</li>
             <li>Nonce: each borrow names the proxy&apos;s current borrow nonce in <code className="type-doc-inline-code">expectedNonce</code>, read from <code className="type-doc-inline-code">borrowNonce(proxy)</code>. The Adapter consumes it and increments it; a mismatch reverts with <code className="type-doc-inline-code">BadNonce</code>, so a signed borrow cannot be replayed or reordered. A reverted borrow leaves the nonce unchanged.</li>
             <li>Minimum health factor: borrow, withdraw, partial removal and repay with collateral take a <code className="type-doc-inline-code">minHealthFactor</code> in WAD. After a borrow or a withdrawal with debt, the health factor excluding rescue units must be at least the larger of 1.00, the market&apos;s optional hard floor (off by default) and this value. Pass 0 for no extra bound.</li>
-            <li>The Lens recommends borrowing to a health factor of 1.10. No contract enforces that value; a caller who passes 1.10 as the minimum gets it enforced.</li>
+            <li>The app recommends borrowing to a health factor of 1.10. No contract enforces that value; a caller who passes 1.10 as the minimum gets it enforced.</li>
           </ul>
         </section>
 
@@ -186,7 +186,7 @@ export default async function RouterContractPage({ params }: LocaleParamsProps) 
           <p className="mb-4 type-doc-body">Users grant only two kinds of approval:</p>
           <ul className="list-disc space-y-2 ps-5 type-doc-body">
             <li>For a pledge, an approval of exactly one position to the immutable LPVault of that AMM protocol: a per-token ERC-721 approval or permit for Uniswap v3 and Slipstream. Never an operator approval for all tokens.</li>
-            <li>For a repay, an approval to the AaveAdapter of exactly the repay amount in the debt asset. For a repay-all, the amount is the Lens repay-all quote; the Adapter pulls it in full and refunds the unused part in the same call, leaving zero allowance.</li>
+            <li>For a repay, an approval to the AaveAdapter of exactly the repay amount in the debt asset. For a repay-all, the amount is a repay-all quote sized to the deadline; the Adapter pulls it in full and refunds the unused part in the same call, leaving zero allowance.</li>
           </ul>
         </section>
 

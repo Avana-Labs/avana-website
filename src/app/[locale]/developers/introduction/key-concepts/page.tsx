@@ -163,7 +163,7 @@ export default async function KeyConceptsPage({ params }: LocaleParamsProps) {
         <section id="health-factor" className="mb-10">
           <h2 className="mb-4 type-doc-section-title">Health Factor</h2>
           <p className="mb-4 type-doc-body">
-            Aave V4 computes one health factor per account, so per market. The only on-chain borrow limit is Aave&apos;s 1.00, plus the minimum health factor the borrower passes with each call. The Lens shows a recommended borrow at 1.10 next to the maximum at 1.00. An account holds at most 16 positions per market, and there is no minimum debt. See{" "}
+            Aave V4 computes one health factor per account, so per market. The only on-chain borrow limit is Aave&apos;s 1.00, plus the minimum health factor the borrower passes with each call. The app shows a recommended borrow at 1.10 next to the maximum at 1.00. An account holds at most 16 positions per market, and there is no minimum debt. See{" "}
             <Link href="/developers/architecture/health-factor" className="text-type-accent hover:underline">Health Factor</Link>.
           </p>
         </section>

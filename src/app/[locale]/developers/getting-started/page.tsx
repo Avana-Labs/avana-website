@@ -26,7 +26,6 @@ const sections = [
   { id: "what-is-minted", title: "What Is Minted" },
   { id: "events", title: "Events" },
   { id: "failures", title: "Failures" },
-  { id: "lens-pre-checks", title: "Lens Pre-Checks" },
   { id: "worked-example", title: "Worked Example" },
 ]
 
@@ -311,7 +310,7 @@ export default async function DepositLPPage({ params }: LocaleParamsProps) {
             </table>
           </div>
           <p className="mb-4 type-doc-body">
-            The rescue target health factor of 1.10 is the level the Lens recommends borrowing to. It is not an opening floor: Avana enforces no health factor above Aave&apos;s 1.00 when you borrow. Paused with reason MintPathSuspect refuses every pledge, rescue top-ups included, because every pledge mints vault tokens.
+            The rescue target health factor of 1.10 is the level the app recommends borrowing to. It is not an opening floor: Avana enforces no health factor above Aave&apos;s 1.00 when you borrow. Paused with reason MintPathSuspect refuses every pledge, rescue top-ups included, because every pledge mints vault tokens.
           </p>
         </section>
 
@@ -329,7 +328,7 @@ export default async function DepositLPPage({ params }: LocaleParamsProps) {
             For NFT positions the topUp argument is empty. Collateralization reads the position&apos;s live liquidity and credits the units above the record&apos;s credited units. The added units run every check of a top-up of that size (or of a new-account pledge if the account has no debt), including the sequencer gate and the rescue rule. The Adapter then mints and supplies exactly the added units, and the record&apos;s charge basis is rebased so that later exits release exactly what was booked. Units admitted through the slice or a rescue exemption are rescue units.
           </p>
           <p className="mb-4 type-doc-body">
-            An account that already holds 16 records adds collateral this way instead of with a new position. Before calling, the app can read the units, charge and whether only a rescue top-up can book them with the Lens view previewRecredit. If any check fails, nothing is minted or booked and the added liquidity stays with the position uncredited.
+            An account that already holds 16 records adds collateral this way instead of with a new position. If any check fails, nothing is minted or booked and the added liquidity stays with the position uncredited.
           </p>
         </section>
 
@@ -460,19 +459,6 @@ export default async function DepositLPPage({ params }: LocaleParamsProps) {
           </div>
         </section>
 
-        <section id="lens-pre-checks" className="mb-10">
-          <h2 className="mb-4 type-doc-section-title">Lens Pre-Checks</h2>
-          <p className="mb-4 type-doc-body">
-            The Lens is a read-only contract, one per chain, that an app calls before signing. Its views never revert on a price state, and the pledge itself repeats every check on-chain.
-          </p>
-          <ul className="list-disc space-y-2 ps-5 type-doc-body">
-            <li><code className="type-doc-inline-code">getPriceState</code>: the market&apos;s price state, served and accepted price, and feed ages, read with the market&apos;s vault token.</li>
-            <li><code className="type-doc-inline-code">getCapHeadroom</code>: the market, token and depositor headroom, minPledgeUsd and Aave cap headroom, read with the market&apos;s vault token and the depositor.</li>
-            <li><code className="type-doc-inline-code">predictProxy</code>: the wallet&apos;s proxy address for the market and whether it is deployed yet.</li>
-            <li><code className="type-doc-inline-code">previewRecredit</code>: the units a re-credit would add, their charge, and whether only a rescue top-up can book them.</li>
-            <li><code className="type-doc-inline-code">getAccount</code>: after the pledge, the account&apos;s collateral, Aave health factor and gate status.</li>
-          </ul>
-        </section>
 
         <section id="worked-example" className="mb-10">
           <h2 className="mb-4 type-doc-section-title">Worked Example</h2>
@@ -483,13 +469,13 @@ export default async function DepositLPPage({ params }: LocaleParamsProps) {
             Carol has no proxy in market 3. She holds a Uniswap v3 position NFT with L = 10,000,000,000 (about 10,000 USDC and 10,000 USDT).
           </p>
           <ul className="list-disc space-y-2 ps-5 type-doc-body mb-4">
-            <li>Her app reads the Lens: the market is Live (the USDC/USD feed last published 72,000 seconds ago, fresh until 88,200), Regular headroom is $4,000,000, the minimum pledge is $10, and predictProxy returns her proxy address.</li>
+            <li>Her app reads the market state: the market is Live (the USDC/USD feed last published 72,000 seconds ago, fresh until 88,200), Regular headroom is $4,000,000, the minimum pledge is $10, and predictProxy returns her proxy address.</li>
             <li>She approves the Uniswap v3 LPVault for her NFT on the NonfungiblePositionManager, then calls pledge on market 3 with her position and a deadline of now + 600.</li>
             <li>The ProxyManager deploys her proxy P and the vault token registers it. The LPVault checks the pool, the fee tier and the exact ticks, takes the NFT and reads 10,000,000,000 units.</li>
             <li>The RiskModule checks: value ⌊10,000,000,000 × 200,000,000 / 10^6⌋ = $20,000 ≥ $10; the $20,000 charge fits the $4,000,000 room; pool share (400,000,000,000 + 10,000,000,000) × 10^4 = 4.1 × 10^15 ≤ 1,000 × 2 × 10^13, so Avana holds 2.05% of the pool; record 1 of 16.</li>
             <li>Collateralization books $20,000 in Regular and in the USDC, USDT and depositor counters. The Adapter mints 10,000,000,000 units to P, which supplies them and enables them as collateral.</li>
             <li>Events: ProxyDeployed, UserProxyCreated, ProxyAdded, PositionReceived, CollateralPledged, CollateralSupplied, CollateralAdded.</li>
-            <li>The account now shows collateral $20,000 and CF-weighted collateral $16,000. The Lens recommends borrowing up to $14,545.45 of debt value (HF 1.10) and shows the protocol maximum of $16,000 (HF 1.00).</li>
+            <li>The account now shows collateral $20,000 and CF-weighted collateral $16,000. The app recommends borrowing up to $14,545.45 of debt value (HF 1.10) and shows the protocol maximum of $16,000 (HF 1.00).</li>
           </ul>
           <h3 className="mb-2 type-doc-subsection-title">Failing variants</h3>
           <ul className="list-disc space-y-2 ps-5 type-doc-body mb-4">

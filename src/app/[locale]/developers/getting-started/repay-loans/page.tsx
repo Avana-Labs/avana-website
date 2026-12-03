@@ -139,7 +139,7 @@ export default async function RepayLoansPage({ params }: LocaleParamsProps) {
         <section id="repay-all" className="mb-10">
           <h2 className="mb-4 type-doc-section-title">Repay All with a Spend Cap</h2>
           <p className="mb-4 type-doc-body">
-            Debt keeps accruing between signing and inclusion, so a cap equal to the debt quoted at signing would always fall short. Instead, the app reads a cap quoted to the deadline from the Lens and sets both the approval and maxRepaySpend to it:
+            Debt keeps accruing between signing and inclusion, so a cap equal to the debt quoted at signing would always fall short. Instead, the app computes a cap quoted to the deadline and sets both the approval and maxRepaySpend to it:
           </p>
           <div className="type-doc-code-block mb-4">
             <code className="type-doc-body text-gray-900">

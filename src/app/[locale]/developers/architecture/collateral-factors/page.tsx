@@ -98,7 +98,7 @@ export default async function CollateralFactorsPage({ params }: LocaleParamsProp
             Avana draws on Gauntlet&apos;s analysis of LP collateral, which recommends conservative starting factors. When the borrowed asset is not one of the pool&apos;s own tokens, such as GHO borrowed against WETH/USDC, it suggests starting as low as 0.25 times the lower underlying factor. Final factors are calibrated per market with the service providers.
           </p>
           <p className="mb-4 type-doc-body">
-            With an 89.48% pool risk factor, a pool of two tokens with 76% factors has a collateral factor of 68%. Borrowing to the Lens recommendation of health factor 1.10 then gives an opening loan-to-value of about 61.8% (68% divided by 1.10).
+            With an 89.48% pool risk factor, a pool of two tokens with 76% factors has a collateral factor of 68%. Borrowing to the recommended health factor of 1.10 then gives an opening loan-to-value of about 61.8% (68% divided by 1.10).
           </p>
         </section>
 
@@ -127,14 +127,14 @@ export default async function CollateralFactorsPage({ params }: LocaleParamsProp
               <tbody className="divide-y divide-gray-200">
                 <tr><td className="px-4 py-2">Carol pledges a position with liquidity 10,000,000,000</td><td className="px-4 py-2">10,000 whole vault tokens, $20,000</td></tr>
                 <tr><td className="px-4 py-2">CF-weighted collateral</td><td className="px-4 py-2">$20,000 × 80.00% = $16,000</td></tr>
-                <tr><td className="px-4 py-2">Recommended borrow shown by the Lens (health factor 1.10)</td><td className="px-4 py-2">14,546.91 USDC</td></tr>
+                <tr><td className="px-4 py-2">Recommended borrow (health factor 1.10)</td><td className="px-4 py-2">14,546.91 USDC</td></tr>
                 <tr><td className="px-4 py-2">Protocol maximum (health factor 1.00)</td><td className="px-4 py-2">15,921.97 USDC</td></tr>
                 <tr><td className="px-4 py-2">Carol borrows 13,000 USDC (debt value $12,998.70)</td><td className="px-4 py-2">Health factor 16,000 / 12,998.70 = 1.2309</td></tr>
               </tbody>
             </table>
           </div>
           <p className="mt-4 mb-4 type-doc-body">
-            The Lens previews add a small margin for interest accrued before the transaction is included, so the previews sit slightly below the plain ratios.
+            The app&apos;s previews add a small margin for interest accrued before the transaction is included, so the previews sit slightly below the plain ratios.
           </p>
           <h3 className="mb-2 type-doc-subsection-title">ARFC illustration</h3>
           <p className="mb-4 type-doc-body">

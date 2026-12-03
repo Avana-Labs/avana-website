@@ -89,7 +89,6 @@ const programs = [
       "The packages/protocol calldata builders: targets, approvals, receivers and amounts",
       "Avana's keeper",
       "The Convex backend",
-      "The Lens read-only views",
       "Frontend issues with direct wallet-risk consequences",
     ],
     risks: [

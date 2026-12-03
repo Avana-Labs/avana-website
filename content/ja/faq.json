@@ -65,7 +65,7 @@
         {
           "id": "what-are-the-main-protocol-modules",
           "q": "Avana プロトコルの主な部分は何ですか？",
-          "a": "カストディ：チェーンごと、AMMプロトコルごとのイミュータブルなLPVaultと、Collateralization台帳。アカウントとトークン：VaultTokenとVaultTokenFactory、PositionProxyとProxyManager。ポリシー：AaveAdapter（借り手のエントリポイント）、RiskModule（チェック）、MarketRegistry（マーケット、ルート、一時停止状態、ブレーカー）、ParameterStore（リスクパラメーター）。\n\nオラクル：マーケットごとのLPOracleと、GHO以外の債務資産ごとのDebtOracle。清算：LPVaultSwap、スワップルートのコントラクト、PayoutEscrow、そして債務資産をまったく保有していない呼び出し元のためのAvanaの公開フラッシュ清算ヘルパー。担保による返済は、Aave V3 Poolを利用するフラッシュソースを使用します。インフラ：AvanaTimelock、Lock、読み取り専用のLens。開発者セクションの「コントラクト」ページにすべてのコントラクトが掲載されています。"
+          "a": "Custody: an immutable LPVault per AMM protocol per chain, and the Collateralization ledger. Accounts and tokens: VaultToken and VaultTokenFactory, PositionProxy and ProxyManager. Policy: the AaveAdapter (borrower entry point), RiskModule (checks), MarketRegistry (markets, routes, pause state, breakers) and ParameterStore (risk parameters).\n\nOracles: an LPOracle per market and a DebtOracle per non-GHO debt asset. Liquidation: LPVaultSwap, swap-route contracts and the PayoutEscrow, plus Avana's public flash liquidation helper for callers that hold none of the debt asset. Repay with collateral uses a flash source over the Aave V3 Pool. Infrastructure: AvanaTimelock and Lock. The Developers section lists every contract on its Contracts page."
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "id": "how-is-borrowing-capacity-calculated",
           "q": "借入可能額はどのように計算されますか？",
-          "a": "借入能力 = LPポジションの価値 × LP担保係数、LP担保係数 = 最も低いトークンの担保係数 × プールリスク係数 です。借入能力は、既存の債務、上限、与信枠の利用可能な流動性、オラクルのチェックにも左右されます。\n\n値は例です：担保係数80.00%の$20,000のUSDC/USDT Uniswap v3ポジションでは、加重担保は$16,000になります。Lensはヘルスファクター1.10までの借入（この場合14,546.91 USDC）を推奨し、1.00での最大値（15,921.97 USDC）を表示します。"
+          "a": "Borrowing capacity = LP position value × LP Collateral Factor, and LP Collateral Factor = lowest token Collateral Factor × pool risk factor. Capacity also depends on existing debt, caps, the credit line's available liquidity and oracle checks.\n\nExample values: a USDC/USDT Uniswap v3 position worth $20,000 with a Collateral Factor of 80.00% gives $16,000 of weighted collateral. The app recommends borrowing up to a health factor of 1.10 (14,546.91 USDC here) and shows the maximum at 1.00 (15,921.97 USDC)."
         },
         {
           "id": "why-is-borrow-power-lower-than-lp-value",
           "q": "なぜ借入可能額は私のLPの値よりも低いのですか？",
-          "a": "担保係数は、価格の変動、インパーマネントロス、レンジの変化、清算コストのための余地を残します。プールリスク係数は最大90%です。USDC/USDTでは、トークン係数90%とプールリスク係数88.89%により担保係数は80%となるため、Lensのヘルスファクター1.10での開始時のLTVは最大で約72.7%です。\n\n価値と借入能力の差はマーケットによって異なります。各マーケットに独自のプールリスク係数があるためです。"
+          "a": "The Collateral Factor leaves room for price moves, impermanent loss, range changes and liquidation costs. The pool risk factor is at most 90%. For USDC/USDT, token factors of 90% and a pool risk factor of 88.89% give a Collateral Factor of 80%, so the opening loan-to-value at the recommended health factor of 1.10 is at most about 72.7%.\n\nThe gap between value and capacity differs between markets because each market has its own pool risk factor."
         },
         {
           "id": "what-assets-can-i-borrow",
@@ -171,7 +171,7 @@
         {
           "id": "is-there-a-minimum-health-factor",
           "q": "借入に最小ヘルスファクターはありますか？",
-          "a": "オンチェーンの唯一の制限は、Aaveのヘルスファクター1.00です。borrowの呼び出しはあなた自身が指定する最小ヘルスファクターを受け取り、それを下回るとリバートします。Lensは1.10以上を維持することを推奨しています。\n\n最小債務はありません。マーケットごとのハードな健全性の下限はありますが、ローンチ時はオフです。"
+          "a": "On-chain, the only limit is Aave's health factor of 1.00. The borrow call takes your own minimum health factor and reverts below it. The app recommends staying at or above 1.10.\n\nThere is no minimum debt. A per-market hard health floor exists but is off at launch."
         }
       ]
     },
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "ポジションを開いた後、ユーザーは何を監視しますか？",
-          "a": "借り手は、ヘルスファクター、債務、担保価値、借入金利、レンジの状態、マーケットの価格状態、清算までの距離を監視します。Lensは、推奨借入額と最大借入額、上限の余裕枠を含め、これらの値を提供します。\n\nサンドボックスのMultiplyフローでは、ユーザーはレバレッジの水準と解消の操作も確認できます。"
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
         }
       ]
     }

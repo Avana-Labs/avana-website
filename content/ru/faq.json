@@ -65,7 +65,7 @@
         {
           "id": "what-are-the-main-protocol-modules",
           "q": "Каковы основные части протокола Avana?",
-          "a": "Хранение: неизменяемый LPVault на каждый протокол AMM в каждой сети и реестр Collateralization. Аккаунты и токены: VaultToken и VaultTokenFactory, PositionProxy и ProxyManager. Политика: AaveAdapter (точка входа заёмщика), RiskModule (проверки), MarketRegistry (рынки, маршруты, состояние паузы, предохранители) и ParameterStore (параметры риска).\n\nОракулы: LPOracle на каждый рынок и DebtOracle на каждый долговой актив, отличный от GHO. Ликвидация: LPVaultSwap, контракты маршрутов обмена и PayoutEscrow, а также общедоступный вспомогательный контракт флеш-ликвидации Avana для вызывающих, у которых нет долгового актива. Погашение залогом использует флеш-источник поверх Aave V3 Pool. Инфраструктура: AvanaTimelock, Lock и Lens только для чтения. В разделе для разработчиков на странице «Контракты» перечислены все контракты."
+          "a": "Custody: an immutable LPVault per AMM protocol per chain, and the Collateralization ledger. Accounts and tokens: VaultToken and VaultTokenFactory, PositionProxy and ProxyManager. Policy: the AaveAdapter (borrower entry point), RiskModule (checks), MarketRegistry (markets, routes, pause state, breakers) and ParameterStore (risk parameters).\n\nOracles: an LPOracle per market and a DebtOracle per non-GHO debt asset. Liquidation: LPVaultSwap, swap-route contracts and the PayoutEscrow, plus Avana's public flash liquidation helper for callers that hold none of the debt asset. Repay with collateral uses a flash source over the Aave V3 Pool. Infrastructure: AvanaTimelock and Lock. The Developers section lists every contract on its Contracts page."
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "id": "how-is-borrowing-capacity-calculated",
           "q": "Как рассчитывается кредитоспособность?",
-          "a": "Заёмная способность = стоимость LP-позиции × коэффициент залога LP, а коэффициент залога LP = наименьший коэффициент залога токена × коэффициент риска пула. Заёмная способность также зависит от существующего долга, лимитов, доступной ликвидности кредитной линии и проверок оракула.\n\nПримерные значения: позиция USDC/USDT в Uniswap v3 стоимостью $20,000 с коэффициентом залога 80.00% даёт $16,000 взвешенного залога. Lens рекомендует занимать до фактора здоровья 1.10 (здесь 14,546.91 USDC) и показывает максимум при 1.00 (15,921.97 USDC)."
+          "a": "Borrowing capacity = LP position value × LP Collateral Factor, and LP Collateral Factor = lowest token Collateral Factor × pool risk factor. Capacity also depends on existing debt, caps, the credit line's available liquidity and oracle checks.\n\nExample values: a USDC/USDT Uniswap v3 position worth $20,000 with a Collateral Factor of 80.00% gives $16,000 of weighted collateral. The app recommends borrowing up to a health factor of 1.10 (14,546.91 USDC here) and shows the maximum at 1.00 (15,921.97 USDC)."
         },
         {
           "id": "why-is-borrow-power-lower-than-lp-value",
           "q": "Почему кредитная способность ниже моего значения LP?",
-          "a": "Коэффициент залога оставляет запас на движение цен, непостоянные потери, изменения диапазона и расходы на ликвидацию. Коэффициент риска пула составляет не более 90%. Для USDC/USDT коэффициенты токенов 90% и коэффициент риска пула 88.89% дают коэффициент залога 80%, поэтому начальное отношение займа к стоимости при факторе здоровья Lens 1.10 составляет не более примерно 72.7%.\n\nРазница между стоимостью и заёмной способностью различается между рынками, потому что у каждого рынка свой коэффициент риска пула."
+          "a": "The Collateral Factor leaves room for price moves, impermanent loss, range changes and liquidation costs. The pool risk factor is at most 90%. For USDC/USDT, token factors of 90% and a pool risk factor of 88.89% give a Collateral Factor of 80%, so the opening loan-to-value at the recommended health factor of 1.10 is at most about 72.7%.\n\nThe gap between value and capacity differs between markets because each market has its own pool risk factor."
         },
         {
           "id": "what-assets-can-i-borrow",
@@ -171,7 +171,7 @@
         {
           "id": "is-there-a-minimum-health-factor",
           "q": "Есть ли минимальный фактор здоровья для заимствования?",
-          "a": "В сети единственное ограничение — фактор здоровья Aave 1.00. Вызов borrow принимает ваш собственный минимальный фактор здоровья и отменяется, если результат ниже него. Lens рекомендует оставаться на уровне 1.10 или выше.\n\nМинимального долга нет. Жёсткий минимальный порог здоровья для каждого рынка существует, но при запуске выключен."
+          "a": "On-chain, the only limit is Aave's health factor of 1.00. The borrow call takes your own minimum health factor and reverts below it. The app recommends staying at or above 1.10.\n\nThere is no minimum debt. A per-market hard health floor exists but is off at launch."
         }
       ]
     },
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Что пользователи отслеживают после открытия позиции?",
-          "a": "Заёмщики отслеживают фактор здоровья, долг, стоимость залога, ставку заимствования, статус диапазона, состояние цены рынка и расстояние до ликвидации. Lens предоставляет эти значения, включая рекомендуемую и максимальную суммы заимствования и запас лимитов.\n\nВ сценарии Multiply в песочнице пользователи также видят уровень плеча и элементы управления для разворачивания позиции."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
         }
       ]
     }

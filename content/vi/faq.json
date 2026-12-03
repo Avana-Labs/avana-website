@@ -65,7 +65,7 @@
         {
           "id": "what-are-the-main-protocol-modules",
           "q": "Các phần chính của giao thức Avana là gì?",
-          "a": "Lưu ký: một LPVault bất biến cho mỗi giao thức AMM trên mỗi chuỗi, và sổ cái Collateralization. Tài khoản và token: VaultToken và VaultTokenFactory, PositionProxy và ProxyManager. Chính sách: AaveAdapter (điểm vào của người vay), RiskModule (các phép kiểm tra), MarketRegistry (thị trường, tuyến, trạng thái tạm dừng, cầu dao) và ParameterStore (tham số rủi ro).\n\nOracle: một LPOracle cho mỗi thị trường và một DebtOracle cho mỗi tài sản nợ không phải GHO. Thanh lý: LPVaultSwap, các hợp đồng tuyến hoán đổi và PayoutEscrow, cùng trình hỗ trợ thanh lý flash công khai của Avana cho các bên gọi không nắm giữ tài sản nợ. Việc hoàn trả bằng tài sản thế chấp dùng một nguồn flash trên Aave V3 Pool. Hạ tầng: AvanaTimelock, Lock và Lens chỉ đọc. Mục Nhà phát triển liệt kê mọi hợp đồng trên trang Hợp đồng."
+          "a": "Custody: an immutable LPVault per AMM protocol per chain, and the Collateralization ledger. Accounts and tokens: VaultToken and VaultTokenFactory, PositionProxy and ProxyManager. Policy: the AaveAdapter (borrower entry point), RiskModule (checks), MarketRegistry (markets, routes, pause state, breakers) and ParameterStore (risk parameters).\n\nOracles: an LPOracle per market and a DebtOracle per non-GHO debt asset. Liquidation: LPVaultSwap, swap-route contracts and the PayoutEscrow, plus Avana's public flash liquidation helper for callers that hold none of the debt asset. Repay with collateral uses a flash source over the Aave V3 Pool. Infrastructure: AvanaTimelock and Lock. The Developers section lists every contract on its Contracts page."
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "id": "how-is-borrowing-capacity-calculated",
           "q": "Khả năng vay được tính toán như thế nào?",
-          "a": "Khả năng vay = giá trị vị thế LP × hệ số tài sản thế chấp LP, và hệ số tài sản thế chấp LP = hệ số tài sản thế chấp thấp nhất của token × hệ số rủi ro pool. Khả năng vay cũng phụ thuộc vào khoản nợ hiện có, các giới hạn, thanh khoản khả dụng của hạn mức tín dụng và các phép kiểm tra oracle.\n\nGiá trị ví dụ: một vị thế Uniswap v3 USDC/USDT trị giá $20,000 với hệ số tài sản thế chấp 80.00% cho ra $16,000 tài sản thế chấp có trọng số. Lens khuyến nghị vay đến hệ số sức khỏe 1.10 (14,546.91 USDC trong trường hợp này) và hiển thị mức tối đa ở 1.00 (15,921.97 USDC)."
+          "a": "Borrowing capacity = LP position value × LP Collateral Factor, and LP Collateral Factor = lowest token Collateral Factor × pool risk factor. Capacity also depends on existing debt, caps, the credit line's available liquidity and oracle checks.\n\nExample values: a USDC/USDT Uniswap v3 position worth $20,000 with a Collateral Factor of 80.00% gives $16,000 of weighted collateral. The app recommends borrowing up to a health factor of 1.10 (14,546.91 USDC here) and shows the maximum at 1.00 (15,921.97 USDC)."
         },
         {
           "id": "why-is-borrow-power-lower-than-lp-value",
           "q": "Tại sao khả năng vay lại thấp hơn giá trị LP của tôi?",
-          "a": "Hệ số tài sản thế chấp chừa chỗ cho biến động giá, tổn thất tạm thời, thay đổi khoảng giá và chi phí thanh lý. Hệ số rủi ro pool tối đa là 90%. Với USDC/USDT, hệ số token 90% và hệ số rủi ro pool 88.89% cho ra hệ số tài sản thế chấp 80%, nên tỷ lệ cho vay trên giá trị ban đầu ở hệ số sức khỏe 1.10 của Lens tối đa khoảng 72.7%.\n\nKhoảng cách giữa giá trị và khả năng vay khác nhau giữa các thị trường vì mỗi thị trường có hệ số rủi ro pool riêng."
+          "a": "The Collateral Factor leaves room for price moves, impermanent loss, range changes and liquidation costs. The pool risk factor is at most 90%. For USDC/USDT, token factors of 90% and a pool risk factor of 88.89% give a Collateral Factor of 80%, so the opening loan-to-value at the recommended health factor of 1.10 is at most about 72.7%.\n\nThe gap between value and capacity differs between markets because each market has its own pool risk factor."
         },
         {
           "id": "what-assets-can-i-borrow",
@@ -171,7 +171,7 @@
         {
           "id": "is-there-a-minimum-health-factor",
           "q": "Có hệ số sức khỏe tối thiểu để vay không?",
-          "a": "On-chain, giới hạn duy nhất là hệ số sức khỏe 1.00 của Aave. Lệnh gọi borrow nhận hệ số sức khỏe tối thiểu của riêng bạn và hoàn tác nếu dưới mức đó. Lens khuyến nghị giữ ở mức bằng hoặc cao hơn 1.10.\n\nKhông có mức nợ tối thiểu. Có một mức sàn sức khỏe cứng theo từng thị trường nhưng nó tắt khi ra mắt."
+          "a": "On-chain, the only limit is Aave's health factor of 1.00. The borrow call takes your own minimum health factor and reverts below it. The app recommends staying at or above 1.10.\n\nThere is no minimum debt. A per-market hard health floor exists but is off at launch."
         }
       ]
     },
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Người dùng theo dõi gì sau khi mở vị thế?",
-          "a": "Người vay theo dõi hệ số sức khỏe, khoản nợ, giá trị tài sản thế chấp, lãi suất vay, trạng thái khoảng giá, trạng thái giá của thị trường và khoảng cách đến mức thanh lý. Lens cung cấp các giá trị này, bao gồm số tiền vay khuyến nghị và tối đa cùng dư địa giới hạn.\n\nTrong quy trình Multiply của sandbox, người dùng cũng thấy mức đòn bẩy và các điều khiển gỡ vị thế."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
         }
       ]
     }

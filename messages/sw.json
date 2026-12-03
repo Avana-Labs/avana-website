@@ -14,7 +14,6 @@
       "themeToggle": "Mapendeleo ya mandhari"
     },
     "nav": {
-      "pricing": "Bei",
       "products": "Bidhaa",
       "resources": "Rasilimali",
       "developers": "Waendelezaji",
@@ -150,7 +149,6 @@
         "accessControls": "Udhibiti wa Ufikiaji",
         "securityVerification": "Usalama na Uthibitishaji",
         "audits": "Ukaguzi",
-        "lens": "Lens",
         "protocolOverview": "Muhtasari wa Itifaki"
       },
       "reference": {
@@ -201,10 +199,6 @@
     }
   },
   "meta": {
-    "pricing": {
-      "title": "Bei",
-      "description": "Kile Avana inatoza: ada ya kiolesura kwa kila kitendo, sehemu ya faida za ufilisi, na pointi."
-    },
     "siteTitle": "Avana - Kopa Kinyume na Nafasi LP kwenye Aave v4",
     "siteDescription": "Fungua mtiririko wa fedha kutoka kwa tokeni zako LP. Kopa hadi 80% dhidi ya Uniswap, Curve, na Balancer nafasi huku ukiendelea kupata ada za biashara kwenye Aave v4.",
     "ogDescription": "Fungua uhalisi kutoka kwenye tokeni zako LP huku unaendelea kupata ada za biashara.",
@@ -325,74 +319,6 @@
     "brand": {
       "title": "Kifurushi cha chapa",
       "subtitle": "Alama, rangi, na mwongozo kwa uso unaokabiliwa na mshirika"
-    }
-  },
-  "pricing": {
-    "title": "Bei",
-    "subtitleLine1": "Ada ya programu kwa kila kitendo na sehemu ya faida za ufilisi.",
-    "subtitleLine2": "Viwango vya kukopa na malipo ya ziada ya hatari ni viwango vya Aave V4, vinavyowekwa na Aave DAO na kulipwa kwa wakopeshaji. Avana haichukui sehemu yoyote kutoka kwavyo.",
-    "interfaceRate": "Ada ya kiolesura: 10 bps (0.10%)",
-    "includes": "Maelezo:",
-    "frontEnd": {
-      "title": "Ada ya kiolesura",
-      "subtitle": "Hutozwa na programu ya Avana",
-      "value": "10",
-      "unit": "bps kwa kila kitendo",
-      "description": "Huongezwa kwenye kitendo chako kama uhamisho mmoja wa tokeni ndani ya kundi lilelile la miamala: kubadilisha (swap), kukopa, kulipa deni, kuweka dhamana na kukopesha. Hakuna mkataba unaoitoza, na kiwango chake cha juu ni 25 bps.",
-      "items": {
-        "one": "9 bps baada ya siku 30 za uanachama",
-        "two": "8 bps baada ya siku 90, 7 bps baada ya siku 180",
-        "three": "Uanachama huhesabiwa tangu mwingiliano wa kwanza wa pochi yako"
-      }
-    },
-    "liquidation": {
-      "title": "Ada ya ufilisi",
-      "subtitle": "Pale tu nafasi inapofilisiwa",
-      "value": "20%",
-      "unit": "ya faida ya oracle",
-      "description": "Faida ya oracle ni thamani ya oracle ya dhamana iliyokamatwa ukiondoa deni lililolipwa. Sehemu ya Avana imewekewa kikomo na ziada ambayo ufilisi unapata kwa kweli, kwa hiyo deni hulipwa kwanza kila wakati.",
-      "items": {
-        "one": "Mfilisi hubaki na faida iliyosalia kama zawadi yake",
-        "two": "Kiasi kinachopatikana juu ya thamani ya oracle huenda kwa mkopaji, au kwa First-Loss Reserve ikiwa deni limebaki",
-        "three": "Hulipwa kwa mali ya deni kwa mpokeaji wa ada wa Avana aliye na timelock"
-      }
-    },
-    "points": {
-      "title": "Pointi",
-      "subtitle": "Zawadi za kutumia Avana",
-      "value": "1",
-      "unit": "pointi kwa kila $1 ya ada",
-      "description": "Pointi hufuatiliwa ndani ya programu ya Avana. Hakuna tokeni na hakuna kitu kwenye mnyororo. Tumia pointi kupata punguzo la muda kwenye ada ya kiolesura.",
-      "items": {
-        "one": "Pointi 1 kwa kila $1 ya ada ya kiolesura uliyolipa",
-        "two": "Pointi 100 kwa kila siku 30 za uanachama",
-        "three": "Majukumu: amana ya kwanza, kukopa, kulipa deni, kuweka dhamana, rufaa na mengineyo"
-      }
-    },
-    "faq": {
-      "title": "Maswali yanayoulizwa mara kwa mara",
-      "items": {
-        "frontEndFee": {
-          "question": "Programu ya Avana hutoza nini?",
-          "answer": "Ada ya kiolesura ya 10 bps ya kiasi cha kitendo (kwa kuweka dhamana au kutoa dhamana, ya thamani ya nafasi), inayoongezwa kama uhamisho mmoja ndani ya kundi lilelile la miamala na kitendo hicho. Hushuka hadi 9, 8 na 7 bps baada ya siku 30, 90 na 180 za uanachama. Haizidi kamwe 25 bps, kikomo kilichowekwa kwenye ARFC ya kuorodhesha Avana, na huonyeshwa kabla ya kusaini."
-        },
-        "borrowRate": {
-          "question": "Je, Avana huchukua sehemu ya riba?",
-          "answer": "Hapana. Viwango vya kukopa na malipo ya ziada ya hatari ni viwango vya Aave V4 vinavyowekwa na Aave DAO. Riba huenda kwa wakopeshaji wa Hub, baada ya ada yoyote ya ukwasi ambayo Aave DAO inaweka kwa hazina yake. Avana haichukui sehemu yoyote ya riba hiyo."
-        },
-        "liquidationFee": {
-          "question": "Ada ya ufilisi hufanyaje kazi?",
-          "answer": "Nafasi inapofilisiwa, Avana huchukua 20% ya faida ya oracle: thamani ya oracle ya dhamana iliyokamatwa ukiondoa deni lililolipwa. Ada imewekewa kikomo na ziada ambayo ufilisi unapata kwa kweli, kwa hiyo haizuii ufilisi kamwe. Mfilisi hubaki na faida iliyosalia, na kiasi chochote kinachopatikana juu ya thamani ya oracle huenda kwa mkopaji."
-        },
-        "points": {
-          "question": "Pointi hufanyaje kazi?",
-          "answer": "Unapata pointi 1 kwa kila $1 ya ada ya kiolesura uliyolipa, pointi 100 kwa kila siku 30 za uanachama, na pointi kwa majukumu kama amana yako ya kwanza, kukopa, kulipa deni, kuweka dhamana na rufaa. Tumia pointi kupata punguzo la muda kwenye ada ya kiolesura. Pointi si tokeni na hazirekodiwi kwenye mnyororo."
-        },
-        "separateCosts": {
-          "question": "Ni gharama gani zilizo tofauti na ada za Avana?",
-          "answer": "Gesi ya mtandao, ada za kubadilisha za DEX na riba ya Aave ni tofauti. Programu huonyesha ada, makadirio ya gesi na jumla kabla ya kusaini."
-        }
-      }
     }
   },
   "faq": {

@@ -65,7 +65,7 @@
         {
           "id": "what-are-the-main-protocol-modules",
           "q": "Jakie są główne części protokołu Avana?",
-          "a": "Kustodia: niezmienny LPVault na protokół AMM na łańcuch oraz rejestr księgowy Collateralization. Konta i tokeny: VaultToken i VaultTokenFactory, PositionProxy i ProxyManager. Polityka: AaveAdapter (punkt wejścia kredytobiorcy), RiskModule (kontrole), MarketRegistry (rynki, ścieżki, stan pauzy, bezpieczniki) i ParameterStore (parametry ryzyka).\n\nWyrocznie: LPOracle dla każdego rynku i DebtOracle dla każdego aktywa dłużnego innego niż GHO. Likwidacja: LPVaultSwap, kontrakty ścieżek wymiany i PayoutEscrow, a także publiczny pomocnik likwidacji flash Avana dla wywołujących, którzy nie posiadają aktywa dłużnego. Spłata zabezpieczeniem korzysta ze źródła flash opartego na Aave V3 Pool. Infrastruktura: AvanaTimelock, Lock i Lens tylko do odczytu. Sekcja dla deweloperów wymienia każdy kontrakt na stronie Kontrakty."
+          "a": "Custody: an immutable LPVault per AMM protocol per chain, and the Collateralization ledger. Accounts and tokens: VaultToken and VaultTokenFactory, PositionProxy and ProxyManager. Policy: the AaveAdapter (borrower entry point), RiskModule (checks), MarketRegistry (markets, routes, pause state, breakers) and ParameterStore (risk parameters).\n\nOracles: an LPOracle per market and a DebtOracle per non-GHO debt asset. Liquidation: LPVaultSwap, swap-route contracts and the PayoutEscrow, plus Avana's public flash liquidation helper for callers that hold none of the debt asset. Repay with collateral uses a flash source over the Aave V3 Pool. Infrastructure: AvanaTimelock and Lock. The Developers section lists every contract on its Contracts page."
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "id": "how-is-borrowing-capacity-calculated",
           "q": "Jak oblicza się zdolność kredytową?",
-          "a": "Zdolność pożyczkowa = wartość pozycji LP × LP Collateral Factor, a LP Collateral Factor = najniższy współczynnik zabezpieczenia tokenów × współczynnik ryzyka puli. Zdolność zależy również od istniejącego zadłużenia, limitów, dostępnej płynności linii kredytowej i kontroli wyroczni.\n\nPrzykładowe wartości: pozycja USDC/USDT Uniswap v3 o wartości $20,000 ze współczynnikiem zabezpieczenia 80.00% daje $16,000 ważonego zabezpieczenia. Lens zaleca pożyczanie do współczynnika zdrowia 1.10 (tutaj 14,546.91 USDC) i pokazuje maksimum przy 1.00 (15,921.97 USDC)."
+          "a": "Borrowing capacity = LP position value × LP Collateral Factor, and LP Collateral Factor = lowest token Collateral Factor × pool risk factor. Capacity also depends on existing debt, caps, the credit line's available liquidity and oracle checks.\n\nExample values: a USDC/USDT Uniswap v3 position worth $20,000 with a Collateral Factor of 80.00% gives $16,000 of weighted collateral. The app recommends borrowing up to a health factor of 1.10 (14,546.91 USDC here) and shows the maximum at 1.00 (15,921.97 USDC)."
         },
         {
           "id": "why-is-borrow-power-lower-than-lp-value",
           "q": "Dlaczego moc pożyczkowa jest niższa niż moja wartość LP?",
-          "a": "Współczynnik zabezpieczenia pozostawia margines na ruchy cen, stratę nietrwałą, zmiany zakresu i koszty likwidacji. Współczynnik ryzyka puli wynosi najwyżej 90%. Dla USDC/USDT współczynniki tokenów 90% i współczynnik ryzyka puli 88.89% dają współczynnik zabezpieczenia 80%, więc początkowy wskaźnik loan-to-value przy współczynniku zdrowia Lens 1.10 wynosi najwyżej około 72.7%.\n\nRóżnica między wartością a zdolnością jest inna na każdym rynku, ponieważ każdy rynek ma własny współczynnik ryzyka puli."
+          "a": "The Collateral Factor leaves room for price moves, impermanent loss, range changes and liquidation costs. The pool risk factor is at most 90%. For USDC/USDT, token factors of 90% and a pool risk factor of 88.89% give a Collateral Factor of 80%, so the opening loan-to-value at the recommended health factor of 1.10 is at most about 72.7%.\n\nThe gap between value and capacity differs between markets because each market has its own pool risk factor."
         },
         {
           "id": "what-assets-can-i-borrow",
@@ -171,7 +171,7 @@
         {
           "id": "is-there-a-minimum-health-factor",
           "q": "Czy istnieje minimalny współczynnik zdrowia przy pożyczaniu?",
-          "a": "W łańcuchu jedynym limitem jest współczynnik zdrowia Aave 1.00. Wywołanie borrow przyjmuje twój własny minimalny współczynnik zdrowia i jest cofane poniżej niego. Lens zaleca utrzymywanie go na poziomie 1.10 lub wyższym.\n\nNie ma minimalnego zadłużenia. Istnieje twardy próg kondycji dla każdego rynku, ale przy uruchomieniu jest wyłączony."
+          "a": "On-chain, the only limit is Aave's health factor of 1.00. The borrow call takes your own minimum health factor and reverts below it. The app recommends staying at or above 1.10.\n\nThere is no minimum debt. A per-market hard health floor exists but is off at launch."
         }
       ]
     },
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Co użytkownicy monitorują po otwarciu pozycji?",
-          "a": "Kredytobiorcy monitorują współczynnik zdrowia, zadłużenie, wartość zabezpieczenia, oprocentowanie pożyczki, status zakresu, stan ceny rynku i odległość od likwidacji. Lens udostępnia te wartości, w tym zalecane i maksymalne kwoty pożyczek oraz zapas limitów.\n\nW przepływie Multiply w sandboksie użytkownicy widzą też poziom dźwigni i kontrolki zamykania pozycji."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
         }
       ]
     }

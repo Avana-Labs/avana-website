@@ -248,7 +248,7 @@ export default async function CustodyPage({ params }: LocaleParamsProps) {
             Each pledge, withdrawal, partial removal, re-credit, repay with collateral and settlement leaves the gap (credited plus pending, minus supply) unchanged, and the AaveAdapter checks this after each call. Equality holds while every seizure is settled in the same call. The one-sided form keeps a market working if a faulty settlement path ever burned units it did not settle: the liquidity behind such a burn stays in custody, so circulating vault tokens stay more than fully backed.
           </p>
           <p className="mb-4 type-doc-body">
-            Each record also keeps its live units at or above its credited units. A pledge sets credited equal to live units, an addition by anyone raises live units only, and every removal lowers both by exactly the units debited. The Lens reports vault-token supply next to the liquidity held, so anyone can check the backing of each market.
+            Each record also keeps its live units at or above its credited units. A pledge sets credited equal to live units, an addition by anyone raises live units only, and every removal lowers both by exactly the units debited. Vault-token supply and the liquidity held are both readable on-chain, so anyone can check the backing of each market.
           </p>
         </section>
 

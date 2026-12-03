@@ -122,7 +122,7 @@ export default async function BorrowAssetsPage({ params }: LocaleParamsProps) {
             The borrowed asset is drawn from the reserve&apos;s funding Hub into the proxy, and the proxy forwards exactly that amount to the receiver in the same call. A borrow changes no vault token, record or cap counter. There is no combined pledge-and-borrow call, no batched borrow and no multicall: pledge and borrow are separate calls, and each borrow names one debt reserve and carries its own nonce.
           </p>
           <p className="mb-4 type-doc-body">
-            Avana enforces no opening health floor above Aave&apos;s 1.00. The Lens recommends borrowing to a health factor of 1.10 and shows the protocol maximum at 1.00 beside it. Interest raises the debt over time, so the health factor can fall even when collateral value does not change.
+            Avana enforces no opening health floor above Aave&apos;s 1.00. The app recommends borrowing to a health factor of 1.10 and shows the protocol maximum at 1.00 beside it. Interest raises the debt over time, so the health factor can fall even when collateral value does not change.
           </p>
         </section>
 
@@ -249,7 +249,7 @@ export default async function BorrowAssetsPage({ params }: LocaleParamsProps) {
         <section id="recommended-vs-maximum" className="mb-10">
           <h2 className="mb-4 type-doc-section-title">Recommended and Maximum Borrow</h2>
           <p className="mb-4 type-doc-body">
-            The app shows two amounts from the Lens view previewBorrowRecommended, which takes the wallet, market, debt reserve and deadline and returns both:
+            The app shows two amounts for the wallet, market, debt reserve and deadline:
           </p>
           <ul className="list-disc space-y-2 ps-5 type-doc-body mb-4">
             <li>Recommended: the borrow that leaves the rescue-excluded health factor at 1.10. It is a display value; no contract enforces it.</li>
@@ -369,7 +369,7 @@ export default async function BorrowAssetsPage({ params }: LocaleParamsProps) {
           </ul>
           <h3 className="mb-2 type-doc-subsection-title">Rescue units and the maximum</h3>
           <p className="mb-4 type-doc-body">
-            In market 3, wallet V owes 10,000 GHO against CF-weighted collateral of $12,000 (Aave HF 1.2000). $1,000 of the collateral is rescue units, worth $800 CF-weighted, so the rescue-excluded health factor is (12,000 − 800) / 10,000 = 1.1200. Borrowing 2,000 GHO would bring Aave&apos;s HF to 1.00 but the rescue-excluded HF to 0.9333, so it reverts with HealthFactorTooLow. 1,200 GHO is the largest borrow the check allows. At a 5.00% GHO rate the Lens returns a recommended 181.82 GHO and a maximum of about 1,144.27 GHO.
+            In market 3, wallet V owes 10,000 GHO against CF-weighted collateral of $12,000 (Aave HF 1.2000). $1,000 of the collateral is rescue units, worth $800 CF-weighted, so the rescue-excluded health factor is (12,000 − 800) / 10,000 = 1.1200. Borrowing 2,000 GHO would bring Aave&apos;s HF to 1.00 but the rescue-excluded HF to 0.9333, so it reverts with HealthFactorTooLow. 1,200 GHO is the largest borrow the check allows. At a 5.00% GHO rate the app shows a recommended 181.82 GHO and a maximum of about 1,144.27 GHO.
           </p>
           <p className="type-doc-body">
             To keep the loan healthy after borrowing, see <Link href="/developers/getting-started/manage-loans" className="text-type-accent hover:underline">Manage Loans</Link>.

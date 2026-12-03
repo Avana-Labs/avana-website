@@ -65,7 +65,7 @@
         {
           "id": "what-are-the-main-protocol-modules",
           "q": "ส่วนหลักของโปรโตคอล Avana มีอะไรบ้าง?",
-          "a": "การดูแลทรัพย์สิน: LPVault แบบ immutable หนึ่งตัวต่อโปรโตคอล AMM ต่อเชน และ ledger ของ Collateralization บัญชีและโทเคน: VaultToken และ VaultTokenFactory, PositionProxy และ ProxyManager นโยบาย: AaveAdapter (entry point ของผู้กู้), RiskModule (การตรวจสอบ), MarketRegistry (ตลาด เส้นทาง สถานะ pause, breaker) และ ParameterStore (พารามิเตอร์ความเสี่ยง)\n\nOracle: LPOracle หนึ่งตัวต่อตลาด และ DebtOracle หนึ่งตัวต่อสินทรัพย์หนี้ที่ไม่ใช่ GHO การลิควิเดต: LPVaultSwap, สัญญาเส้นทาง swap และ PayoutEscrow รวมถึง helper การลิควิเดตแบบ flash สาธารณะของ Avana สำหรับผู้เรียกที่ไม่ได้ถือสินทรัพย์หนี้เลย การชำระคืนด้วยหลักประกันใช้ flash source บน Aave V3 Pool โครงสร้างพื้นฐาน: AvanaTimelock, Lock และ Lens แบบอ่านอย่างเดียว ส่วน Developers แสดงทุกสัญญาในหน้า Contracts"
+          "a": "Custody: an immutable LPVault per AMM protocol per chain, and the Collateralization ledger. Accounts and tokens: VaultToken and VaultTokenFactory, PositionProxy and ProxyManager. Policy: the AaveAdapter (borrower entry point), RiskModule (checks), MarketRegistry (markets, routes, pause state, breakers) and ParameterStore (risk parameters).\n\nOracles: an LPOracle per market and a DebtOracle per non-GHO debt asset. Liquidation: LPVaultSwap, swap-route contracts and the PayoutEscrow, plus Avana's public flash liquidation helper for callers that hold none of the debt asset. Repay with collateral uses a flash source over the Aave V3 Pool. Infrastructure: AvanaTimelock and Lock. The Developers section lists every contract on its Contracts page."
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "id": "how-is-borrowing-capacity-calculated",
           "q": "ความสามารถในการกู้ยืมถูกคำนวณอย่างไร?",
-          "a": "ความสามารถในการกู้ = มูลค่าโพซิชัน LP × LP Collateral Factor และ LP Collateral Factor = Collateral Factor ของโทเคนที่ต่ำที่สุด × ปัจจัยความเสี่ยงของพูล ความสามารถยังขึ้นอยู่กับหนี้ที่มีอยู่ เพดาน สภาพคล่องที่มีของวงเงินสินเชื่อ และการตรวจ oracle\n\nค่าตัวอย่าง: โพซิชัน Uniswap v3 USDC/USDT มูลค่า $20,000 ที่มี Collateral Factor 80.00% ให้หลักประกันถ่วงน้ำหนัก $16,000 Lens แนะนำให้กู้ได้ถึง health factor 1.10 (ในที่นี้ 14,546.91 USDC) และแสดงค่าสูงสุดที่ 1.00 (15,921.97 USDC)"
+          "a": "Borrowing capacity = LP position value × LP Collateral Factor, and LP Collateral Factor = lowest token Collateral Factor × pool risk factor. Capacity also depends on existing debt, caps, the credit line's available liquidity and oracle checks.\n\nExample values: a USDC/USDT Uniswap v3 position worth $20,000 with a Collateral Factor of 80.00% gives $16,000 of weighted collateral. The app recommends borrowing up to a health factor of 1.10 (14,546.91 USDC here) and shows the maximum at 1.00 (15,921.97 USDC)."
         },
         {
           "id": "why-is-borrow-power-lower-than-lp-value",
           "q": "ทําไมอํานาจยืมถึงต่ํากว่าค่า LP ของฉัน?",
-          "a": "Collateral Factor เผื่อพื้นที่สำหรับการเคลื่อนไหวของราคา impermanent loss การเปลี่ยนช่วงราคา และต้นทุนการลิควิเดต ปัจจัยความเสี่ยงของพูลไม่เกิน 90% สำหรับ USDC/USDT ปัจจัยของโทเคน 90% และปัจจัยความเสี่ยงของพูล 88.89% ให้ Collateral Factor 80% ดังนั้น loan-to-value ตอนเปิดที่ health factor 1.10 ของ Lensจะไม่เกินประมาณ 72.7%\n\nช่องว่างระหว่างมูลค่าและความสามารถในการกู้ต่างกันในแต่ละตลาด เพราะแต่ละตลาดมีปัจจัยความเสี่ยงของพูลของตนเอง"
+          "a": "The Collateral Factor leaves room for price moves, impermanent loss, range changes and liquidation costs. The pool risk factor is at most 90%. For USDC/USDT, token factors of 90% and a pool risk factor of 88.89% give a Collateral Factor of 80%, so the opening loan-to-value at the recommended health factor of 1.10 is at most about 72.7%.\n\nThe gap between value and capacity differs between markets because each market has its own pool risk factor."
         },
         {
           "id": "what-assets-can-i-borrow",
@@ -171,7 +171,7 @@
         {
           "id": "is-there-a-minimum-health-factor",
           "q": "มี health factor ขั้นต่ำสำหรับการกู้หรือไม่?",
-          "a": "บนเชน ขีดจำกัดเดียวคือ health factor 1.00 ของ Aave การเรียก borrow รับ health factor ขั้นต่ำของคุณเองและจะ revert หากต่ำกว่านั้น Lens แนะนำให้อยู่ที่ 1.10 หรือสูงกว่า\n\nไม่มีหนี้ขั้นต่ำ มีค่าขั้นต่ำ health แบบตายตัวต่อตลาด แต่ปิดไว้ตอนเปิดตัว"
+          "a": "On-chain, the only limit is Aave's health factor of 1.00. The borrow call takes your own minimum health factor and reverts below it. The app recommends staying at or above 1.10.\n\nThere is no minimum debt. A per-market hard health floor exists but is off at launch."
         }
       ]
     },
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "ผู้ใช้เฝ้าติดตามอะไรหลังจากเปิดสถานะ?",
-          "a": "ผู้กู้ติดตาม health factor หนี้ มูลค่าหลักประกัน อัตราการกู้ สถานะช่วงราคา สถานะราคาของตลาด และระยะห่างจากการลิควิเดต Lens แสดงค่าเหล่านี้ รวมถึงยอดกู้ที่แนะนำและสูงสุด และพื้นที่ว่างของเพดาน\n\nในขั้นตอน Multiply ของ sandbox ผู้ใช้ยังเห็นระดับ leverage และตัวควบคุมการถอนโพซิชัน"
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
         }
       ]
     }

@@ -14,7 +14,6 @@
       "themeToggle": "主题偏好"
     },
     "nav": {
-      "pricing": "定价",
       "products": "产品",
       "resources": "资源",
       "developers": "开发者",
@@ -150,7 +149,6 @@
         "accessControls": "访问控制",
         "securityVerification": "安全与验证",
         "audits": "审计",
-        "lens": "Lens",
         "protocolOverview": "协议概览"
       },
       "reference": {
@@ -201,10 +199,6 @@
     }
   },
   "meta": {
-    "pricing": {
-      "title": "定价",
-      "description": "Avana 的收费：每次操作的界面费、清算收益的一部分，以及积分。"
-    },
     "siteTitle": "Avana - 在 Aave v4 上借贷 LP 个头寸",
     "siteDescription": "从您的LP代币中释放流动性。对Uniswap、Curve和Balancer头寸借款最高可达80%，同时继续在Aave v4上赚取交易费用。",
     "ogDescription": "在继续赚取交易费用的同时，从您的LP个代币中释放流动性。",
@@ -325,74 +319,6 @@
     "brand": {
       "title": "品牌套件",
       "subtitle": "面向合作伙伴的表面的标记、颜色和指引"
-    }
-  },
-  "pricing": {
-    "title": "定价",
-    "subtitleLine1": "每次操作收取一笔应用费用，另收取清算收益的一部分。",
-    "subtitleLine2": "借款利率和风险溢价是 Aave V4 的利率，由 Aave DAO 设定并支付给出借人。Avana 不从中抽取任何份额。",
-    "interfaceRate": "界面手续费：10 bps（0.10%）",
-    "includes": "详情：",
-    "frontEnd": {
-      "title": "界面手续费",
-      "subtitle": "由 Avana 应用收取",
-      "value": "10",
-      "unit": "bps / 每次操作",
-      "description": "以同一交易批次中的一笔代币转账形式附加到你的操作上，适用于兑换、借款、还款、质押和出借操作。没有任何合约收取此费用，上限为 25 bps。",
-      "items": {
-        "one": "会员满 30 天后为 9 bps",
-        "two": "满 90 天后为 8 bps，满 180 天后为 7 bps",
-        "three": "会员时长从你的钱包首次交互时开始计算"
-      }
-    },
-    "liquidation": {
-      "title": "清算费",
-      "subtitle": "仅在仓位被清算时收取",
-      "value": "20%",
-      "unit": "按预言机收益计",
-      "description": "预言机收益是被扣押抵押品的预言机价值减去已偿还的债务。Avana 的份额以清算实际实现的盈余为上限，因此债务总是优先得到偿还。",
-      "items": {
-        "one": "清算人保留其余收益作为奖励",
-        "two": "超出预言机价值的回收部分归借款人；如仍有剩余债务，则归 First-Loss Reserve",
-        "three": "以债务资产支付给 Avana 设有时间锁的费用接收方"
-      }
-    },
-    "points": {
-      "title": "积分",
-      "subtitle": "使用 Avana 的奖励",
-      "value": "1",
-      "unit": "积分 / 每 $1 手续费",
-      "description": "积分在 Avana 应用内记录。没有代币，也不上链。可兑换积分，获得界面手续费的临时折扣。",
-      "items": {
-        "one": "每支付 $1 界面手续费获得 1 积分",
-        "two": "每 30 天会员时长获得 100 积分",
-        "three": "任务：首次存款、借款、还款、质押、邀请等"
-      }
-    },
-    "faq": {
-      "title": "常见问题",
-      "items": {
-        "frontEndFee": {
-          "question": "Avana 应用收取什么费用？",
-          "answer": "界面手续费为操作金额的 10 bps（质押或提取抵押品时，按仓位价值计算），以与该操作同一交易批次中的一笔转账形式附加。会员满 30、90 和 180 天后，费用分别降至 9、8 和 7 bps。费用绝不超过 25 bps，即 Avana 上架 ARFC 中规定的上限，并会在你签名前显示。"
-        },
-        "borrowRate": {
-          "question": "Avana 会从利息中抽成吗？",
-          "answer": "不会。借款利率和风险溢价是由 Aave DAO 设定的 Aave V4 利率。利息在扣除 Aave DAO 为其金库设定的流动性费用（如有）后，归 Hub 的出借人所有。Avana 不从中抽取任何份额。"
-        },
-        "liquidationFee": {
-          "question": "清算费如何运作？",
-          "answer": "仓位被清算时，Avana 收取预言机收益的 20%，即被扣押抵押品的预言机价值减去已偿还的债务。该费用以清算实际实现的盈余为上限，因此绝不会阻碍清算。其余收益归清算人所有，超出预言机价值的回收部分归借款人。"
-        },
-        "points": {
-          "question": "积分如何运作？",
-          "answer": "每支付 $1 界面手续费可获得 1 积分，每 30 天会员时长可获得 100 积分，完成首次存款、借款、还款、质押和邀请等任务也可获得积分。可兑换积分，获得界面手续费的临时折扣。积分不是代币，也不会记录在链上。"
-        },
-        "separateCosts": {
-          "question": "哪些费用与 Avana 的收费分开？",
-          "answer": "网络 Gas、DEX 兑换手续费和 Aave 利息均单独计算。应用会在你签名前显示手续费、Gas 估算和总额。"
-        }
-      }
     }
   },
   "faq": {

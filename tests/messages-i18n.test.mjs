@@ -11,7 +11,7 @@ const checker = path.resolve("scripts/check-messages-i18n.mjs");
 async function check(mutator = () => {}) {
   const root = await mkdtemp(path.join(tmpdir(), "avana-messages-"));
   const catalogs = Object.fromEntries(localeCodes.map(locale => [locale, {
-    pricing: { heading: "Pricing" }, common: { close: "Close" },
+    hero: { heading: "Hero" }, common: { close: "Close" },
   }]));
   mutator(catalogs);
   try {
@@ -32,9 +32,9 @@ test("complete UI message catalogs pass", async () => {
 
 for (const [name, corrupt] of [
   ["missing UI locale", c => { delete c.fr; }],
-  ["null UI message", c => { c.fr.pricing.heading = null; }],
-  ["blank UI message", c => { c.fr.pricing.heading = " "; }],
-  ["missing non-pricing namespace", c => { delete c.fr.common; }],
+  ["null UI message", c => { c.fr.hero.heading = null; }],
+  ["blank UI message", c => { c.fr.hero.heading = " "; }],
+  ["missing non-hero namespace", c => { delete c.fr.common; }],
 ]) {
   test(`rejects ${name}`, async () => {
     const result = await check(corrupt);

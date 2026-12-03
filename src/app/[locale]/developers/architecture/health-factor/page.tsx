@@ -70,12 +70,12 @@ export default async function HealthFactorPage({ params }: LocaleParamsProps) {
                 <tr><td className="px-4 py-2">Aave health-factor threshold</td><td className="px-4 py-2">1.00</td><td className="px-4 py-2">On-chain, in the CDP Spoke</td></tr>
                 <tr><td className="px-4 py-2"><code className="type-doc-inline-code">minHealthFactor</code></td><td className="px-4 py-2">Chosen by the caller</td><td className="px-4 py-2">On-chain argument, checked by the RiskModule after the Spoke call</td></tr>
                 <tr><td className="px-4 py-2"><code className="type-doc-inline-code">hardHealthFloor</code></td><td className="px-4 py-2">0 (off) on every launch market; bounds 1.00 – 1.25 when set</td><td className="px-4 py-2">Optional per-market floor, set only if stress tests justify it</td></tr>
-                <tr><td className="px-4 py-2">Recommended borrow</td><td className="px-4 py-2">1.10</td><td className="px-4 py-2">Shown by the Lens next to the maximum at 1.00; never enforced</td></tr>
+                <tr><td className="px-4 py-2">Recommended borrow</td><td className="px-4 py-2">1.10</td><td className="px-4 py-2">Shown by the app next to the maximum at 1.00; never enforced</td></tr>
               </tbody>
             </table>
           </div>
           <p className="mt-4 mb-4 type-doc-body">
-            After a borrow or a withdrawal with debt, the RiskModule requires the health factor, with rescue units valued at zero, to be at least the largest of 1.00, the market&apos;s hard floor and the caller&apos;s minimum. Example: with $100,000 of collateral at a 70% collateral factor, the Lens shows $63,636 recommended ($70,000 / 1.10, rounded down) and $70,000 maximum.
+            After a borrow or a withdrawal with debt, the RiskModule requires the health factor, with rescue units valued at zero, to be at least the largest of 1.00, the market&apos;s hard floor and the caller&apos;s minimum. Example: with $100,000 of collateral at a 70% collateral factor, the app shows $63,636 recommended ($70,000 / 1.10, rounded down) and $70,000 maximum.
           </p>
           <p className="mb-4 type-doc-body">
             A hard floor is raised or enabled at the short delay of 12 hours and lowered at the normal delay, by at most 0.03 per step; disabling it sets it to 0 in one step.
@@ -93,7 +93,7 @@ export default async function HealthFactorPage({ params }: LocaleParamsProps) {
               <thead className="bg-gray-50"><tr><th className="text-left px-4 py-2 type-doc-subsection-title">Step</th><th className="text-left px-4 py-2 type-doc-subsection-title">Result</th></tr></thead>
               <tbody className="divide-y divide-gray-200">
                 <tr><td className="px-4 py-2">Carol pledges $20,000 of collateral</td><td className="px-4 py-2">CF-weighted collateral $16,000</td></tr>
-                <tr><td className="px-4 py-2">Lens borrow preview</td><td className="px-4 py-2">Recommended 14,546.91 USDC (HF 1.10); maximum 15,921.97 USDC (HF 1.00)</td></tr>
+                <tr><td className="px-4 py-2">Borrow preview</td><td className="px-4 py-2">Recommended 14,546.91 USDC (HF 1.10); maximum 15,921.97 USDC (HF 1.00)</td></tr>
                 <tr><td className="px-4 py-2">Carol borrows 13,000 USDC with a minimum health factor of 1.20</td><td className="px-4 py-2">16,000 / 12,998.70 = 1.2309; accepted</td></tr>
                 <tr><td className="px-4 py-2">A borrow of 14,000 USDC instead</td><td className="px-4 py-2">HF 1.1430, below her 1.20; reverts with HealthFactorTooLow</td></tr>
               </tbody>

@@ -65,7 +65,7 @@
         {
           "id": "what-are-the-main-protocol-modules",
           "q": "Was sind die Hauptbestandteile des Avana-Protokolls?",
-          "a": "Verwahrung: ein unveränderlicher LPVault pro AMM-Protokoll pro Chain und das Collateralization-Ledger. Konten und Tokens: VaultToken und VaultTokenFactory, PositionProxy und ProxyManager. Richtlinien: der AaveAdapter (Einstiegspunkt für Kreditnehmer), RiskModule (Prüfungen), MarketRegistry (Märkte, Routen, Pause-Zustand, Breaker) und ParameterStore (Risikoparameter).\n\nOracles: ein LPOracle pro Markt und ein DebtOracle pro Schuldenasset außer GHO. Liquidation: LPVaultSwap, Swap-Routen-Verträge und der PayoutEscrow sowie der öffentliche Flash-Liquidationshelfer von Avana für Aufrufer, die nichts vom Schuldenasset halten. Die Rückzahlung mit Sicherheiten nutzt eine Flash-Quelle über den Aave V3 Pool. Infrastruktur: AvanaTimelock, Lock und die schreibgeschützte Lens. Der Entwicklerbereich listet jeden Vertrag auf seiner Seite Verträge auf."
+          "a": "Custody: an immutable LPVault per AMM protocol per chain, and the Collateralization ledger. Accounts and tokens: VaultToken and VaultTokenFactory, PositionProxy and ProxyManager. Policy: the AaveAdapter (borrower entry point), RiskModule (checks), MarketRegistry (markets, routes, pause state, breakers) and ParameterStore (risk parameters).\n\nOracles: an LPOracle per market and a DebtOracle per non-GHO debt asset. Liquidation: LPVaultSwap, swap-route contracts and the PayoutEscrow, plus Avana's public flash liquidation helper for callers that hold none of the debt asset. Repay with collateral uses a flash source over the Aave V3 Pool. Infrastructure: AvanaTimelock and Lock. The Developers section lists every contract on its Contracts page."
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "id": "how-is-borrowing-capacity-calculated",
           "q": "Wie wird die Kreditaufnahmefähigkeit berechnet?",
-          "a": "Kreditkapazität = LP-Positionswert × LP Collateral Factor, und LP Collateral Factor = niedrigster Token-Collateral-Factor × Pool-Risikofaktor. Die Kapazität hängt außerdem von bestehenden Schulden, Obergrenzen, der verfügbaren Liquidität der Kreditlinie und Oracle-Prüfungen ab.\n\nBeispielwerte: Eine USDC/USDT-Uniswap v3-Position im Wert von $20,000 mit einem Collateral Factor von 80.00% ergibt $16,000 gewichtete Sicherheiten. Die Lens empfiehlt eine Kreditaufnahme bis zu einem Health Factor von 1.10 (hier 14,546.91 USDC) und zeigt das Maximum bei 1.00 (15,921.97 USDC)."
+          "a": "Borrowing capacity = LP position value × LP Collateral Factor, and LP Collateral Factor = lowest token Collateral Factor × pool risk factor. Capacity also depends on existing debt, caps, the credit line's available liquidity and oracle checks.\n\nExample values: a USDC/USDT Uniswap v3 position worth $20,000 with a Collateral Factor of 80.00% gives $16,000 of weighted collateral. The app recommends borrowing up to a health factor of 1.10 (14,546.91 USDC here) and shows the maximum at 1.00 (15,921.97 USDC)."
         },
         {
           "id": "why-is-borrow-power-lower-than-lp-value",
           "q": "Warum ist die Ausleihkraft niedriger als mein LP Wert?",
-          "a": "Der Collateral Factor lässt Raum für Preisbewegungen, Impermanent Loss, Bereichsänderungen und Liquidationskosten. Der Pool-Risikofaktor beträgt höchstens 90%. Für USDC/USDT ergeben Token-Faktoren von 90% und ein Pool-Risikofaktor von 88.89% einen Collateral Factor von 80%, sodass der anfängliche Loan-to-Value beim Health Factor der Lens von 1.10 höchstens etwa 72.7% beträgt.\n\nDie Lücke zwischen Wert und Kapazität unterscheidet sich zwischen Märkten, weil jeder Markt seinen eigenen Pool-Risikofaktor hat."
+          "a": "The Collateral Factor leaves room for price moves, impermanent loss, range changes and liquidation costs. The pool risk factor is at most 90%. For USDC/USDT, token factors of 90% and a pool risk factor of 88.89% give a Collateral Factor of 80%, so the opening loan-to-value at the recommended health factor of 1.10 is at most about 72.7%.\n\nThe gap between value and capacity differs between markets because each market has its own pool risk factor."
         },
         {
           "id": "what-assets-can-i-borrow",
@@ -171,7 +171,7 @@
         {
           "id": "is-there-a-minimum-health-factor",
           "q": "Gibt es einen minimalen Health Factor für die Kreditaufnahme?",
-          "a": "On-chain ist die einzige Grenze der Health Factor 1.00 von Aave. Der borrow-Aufruf übernimmt Ihren eigenen minimalen Health Factor und revertiert darunter. Die Lens empfiehlt, auf oder über 1.10 zu bleiben.\n\nEs gibt keine Mindestschuld. Eine harte Health-Untergrenze pro Markt existiert, ist beim Launch aber deaktiviert."
+          "a": "On-chain, the only limit is Aave's health factor of 1.00. The borrow call takes your own minimum health factor and reverts below it. The app recommends staying at or above 1.10.\n\nThere is no minimum debt. A per-market hard health floor exists but is off at launch."
         }
       ]
     },
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Was überwachen Benutzer nach der Eröffnung einer Position?",
-          "a": "Kreditnehmer überwachen Health Factor, Schulden, Sicherheitenwert, Kreditzinssatz, Bereichsstatus, den Preiszustand des Marktes und den Abstand zur Liquidation. Die Lens stellt diese Werte bereit, einschließlich empfohlener und maximaler Kreditbeträge und des Spielraums bis zu den Obergrenzen.\n\nIm Multiply-Ablauf der Sandbox sehen Nutzer außerdem den Hebel und Steuerelemente zur Abwicklung."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
         }
       ]
     }
