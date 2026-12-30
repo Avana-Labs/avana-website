@@ -70,7 +70,7 @@ export default function HeaderMobileNavigation() {
 
       <button
         type="button"
-        className="inline-flex h-11 w-11 items-center justify-center text-brand transition hover:text-brand/80 disabled:cursor-wait disabled:opacity-60"
+        className="inline-flex h-11 w-11 items-center justify-center text-foreground transition hover:text-foreground/70 disabled:cursor-wait disabled:opacity-60"
         aria-label={mobileMenuOpen ? t("a11y.closeMenu") : t("a11y.openMenu")}
         aria-expanded={mobileMenuOpen}
         aria-controls="mobile-site-nav"
