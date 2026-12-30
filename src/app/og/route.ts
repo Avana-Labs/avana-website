@@ -7,7 +7,7 @@ export const dynamic = "force-static"
 
 // A shared, language-neutral preview, rendered once at build time. Query strings
 // never become image content or trigger remote image/font requests.
-const logo = readFile(join(process.cwd(), "public/Avana PNG/Avana Full (Black) PNG.png"))
+const logo = readFile(join(process.cwd(), "public/Avana PNG/Avana Full (Purple) PNG.png"))
 
 export async function GET() {
   const image = await logo
@@ -19,7 +19,7 @@ export async function GET() {
         height: "100%",
         alignItems: "center",
         justifyContent: "center",
-        background: "linear-gradient(135deg, #ffffff 30%, #daf6fc 100%)",
+        background: "linear-gradient(135deg, #ffffff 30%, #e3e2ff 100%)",
       },
     }, createElement("img", {
       src: `data:image/png;base64,${image.toString("base64")}`,
