@@ -1,10 +1,10 @@
 "use client"
 
 import { useTranslations } from "next-intl"
-import { ArrowRight } from "lucide-react"
 import HeaderDesktopNavigation from "@/components/header-desktop-navigation"
 import HeaderLanguageDropdown from "@/components/header-language-dropdown"
 import HeaderMobileNavigation from "@/components/header-mobile-navigation"
+import HeaderUseAvanaMenu from "@/components/header-use-avana-menu"
 import { Link } from "@/i18n/navigation"
 import { AvanaWordmark } from "@/components/avana-wordmark"
 import { SITE_NAME, siteRoutes } from "@/lib/site"
@@ -26,15 +26,7 @@ export default function Header(): React.JSX.Element {
           <HeaderDesktopNavigation />
           <div className="flex items-center gap-1.5 xl:gap-2">
           <HeaderLanguageDropdown />
-          <Link
-            href="https://app.avana.cc"
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-[#0F1518] px-3 py-1.5 text-xs font-semibold leading-none text-white [font-variation-settings:'wght'_600] transition-colors hover:bg-[#0F1518]/85"
-          >
-            {t("cta.useAvana")}
-            <ArrowRight className="size-3 shrink-0 rtl:rotate-180" aria-hidden />
-          </Link>
+          <HeaderUseAvanaMenu />
           </div>
         </div>
 

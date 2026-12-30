@@ -5,6 +5,7 @@ import { useLocale, useTranslations } from "next-intl"
 import { useEffect, useRef, useState, useTransition } from "react"
 import { usePathname, useRouter } from "@/i18n/navigation"
 import { locales, type AppLocale } from "@/i18n/locales"
+import { LanguageFlag } from "@/components/language-flag"
 
 export default function HeaderLanguageDropdown({
   variant = "desktop",
@@ -143,7 +144,10 @@ export default function HeaderLanguageDropdown({
                   onClick={() => selectLocale(language.code)}
                   className="flex w-full items-center justify-between gap-2.5 rounded-md px-2.5 py-2 text-start text-[14px] text-foreground outline-none transition-colors duration-150 ease-out hover:bg-black/[0.045] focus:bg-black/[0.045]"
                 >
-                  <span lang={language.code}>{language.label}</span>
+                  <span className="flex items-center gap-2.5">
+                    <LanguageFlag code={language.code} className="size-4 shrink-0" />
+                    <span lang={language.code}>{language.label}</span>
+                  </span>
                   {isSelected ? <Check aria-hidden="true" className="size-4 shrink-0 text-brand" strokeWidth={2.2} /> : null}
                 </button>
               )
