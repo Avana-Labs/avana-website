@@ -4259,7 +4259,7 @@
       "None",
       "Một điểm vào mở cho bất kỳ địa chỉ nào, được bên gọi cấp vốn trực tiếp hoặc qua trình hỗ trợ thanh lý flash công khai, chi trả bằng tài sản nợ được hoàn trả; keeper của Avana là nhà vận hành cam kết trên mỗi chuỗi",
       "Không bao gồm",
-      "Không có Invest Spoke, Multiply hay vòng lặp LP đòn bẩy.",
+      "Không có Invest Spoke hay Loop (vòng lặp LP đòn bẩy).",
       "Không có danh sách cho phép người vay, không có khoản nợ tối thiểu và không có giới hạn vay hằng ngày; mức rủi ro được giới hạn bởi các giới hạn trần.",
       "Không có hàm chuyển tài khoản sang proxy mới, không có luồng chữ ký hoặc permit ngoài chuỗi, và không chi trả bằng ETH gốc.",
       "Avana không sở hữu hay cấu hình bất kỳ Hub hoặc Spoke Aave nào, và không phải là bên cho vay.",

@@ -4259,7 +4259,7 @@
       "Yok",
       "Herhangi bir adrese açık tek bir giriş noktası; çağıran tarafından doğrudan veya herkese açık flash likidasyon yardımcısı üzerinden fonlanır, geri ödenen borç varlığı cinsinden ödenir; Avana'nın keeper'ı her zincirdeki taahhütlü operatördür",
       "Dahil olmayanlar",
-      "Invest Spoke, Multiply veya kaldıraçlı LP döngüsü yok.",
+      "Invest Spoke ve Loop (kaldıraçlı LP döngüsü) yok.",
       "Borçlu izin listesi yok, minimum borç yok ve günlük borçlanma limiti yok; maruziyet üst sınırlarla sınırlanır.",
       "Bir hesabı yeni bir proxy'ye taşıyan fonksiyon yok, zincir dışı imza veya permit akışları yok ve yerel ETH ödemeleri yok.",
       "Avana hiçbir Aave Hub'ına veya Spoke'una sahip değildir veya onları yapılandırmaz ve bir borç veren değildir.",

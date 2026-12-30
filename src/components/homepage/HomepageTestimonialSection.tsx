@@ -12,7 +12,7 @@ const featureHighlights = [
   {
     label: "Leverage you control",
     description:
-      "Set how aggressive each loop runs and stop where the risk still feels right. Every multiply market caps leverage to what its LP collateral, oracle pricing, and liquidation route can safely support, so a position cannot fold beyond its limits.",
+      "Set how aggressive each loop runs and stop where the risk still feels right. Every loop market caps leverage to what its LP collateral, oracle pricing, and liquidation route can safely support, so a position cannot fold beyond its limits.",
   },
   {
     label: "Live health on every loop",

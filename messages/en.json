@@ -20,8 +20,8 @@
       "helpCenter": "Help Center",
       "aaveArfc": "Aave ARFC",
       "borrow": "Borrow",
-      "lend": "Lend",
-      "multiply": "Multiply",
+      "lend": "Earn",
+      "multiply": "Loop",
       "about": "About",
       "newsroom": "Newsroom",
       "brand": "Brand",
@@ -46,9 +46,9 @@
       "highlights": "Highlights",
       "borrowAgainstLp": "Borrow against LP",
       "borrowAgainstLpDesc": "Unlock liquidity from LP exposure without leaving the strategy.",
-      "openMultiply": "Open LP multiply",
+      "openMultiply": "Open an LP loop",
       "openMultiplyDesc": "Use AMM positions as collateral for managed exposure in-pool.",
-      "lendThroughHub": "Lend via the Hub",
+      "lendThroughHub": "Earn via the Hub",
       "lendThroughHubDesc": "Allocate capital with clearer execution context.",
       "aboutDesc": "Company and product thesis behind Avana.",
       "followNotes": "Follow product notes",
@@ -222,12 +222,12 @@
       "description": "Borrow against live LP positions without exiting the pool. Keep earning fees while unlocking liquidity on Aave v4."
     },
     "lend": {
-      "title": "Lend",
+      "title": "Earn",
       "description": "Supply capital to Avana's Lend Spoke and earn yield from LP-backed borrowers on Aave v4."
     },
     "multiply": {
-      "title": "Multiply",
-      "description": "Amplify LP exposure with managed multiply strategies backed by supported AMM positions."
+      "title": "Loop",
+      "description": "Amplify LP exposure with managed loop strategies backed by supported AMM positions."
     },
     "brand": {
       "title": "Brand",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "FAQ",
-      "description": "Answers about Avana LP collateral, borrowing, lending, multiply, liquidation, and Aave v4 architecture."
+      "description": "Answers about Avana LP collateral, borrowing, lending, looping, liquidation, and Aave v4 architecture."
     },
     "newsroom": {
       "title": "Newsroom",
@@ -304,12 +304,12 @@
       "cta": "Launch Testnet"
     },
     "lend": {
-      "title": "Lend to LP markets",
+      "title": "Earn from LP markets",
       "subtitle": "Earn yield from borrowers using live LP collateral on Aave v4.",
       "cta": "Launch Testnet"
     },
     "multiply": {
-      "title": "Multiply LP exposure",
+      "title": "Loop LP exposure",
       "subtitle": "Use supported positions as collateral to add managed directional exposure.",
       "cta": "Launch Testnet"
     },

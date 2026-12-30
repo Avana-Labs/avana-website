@@ -19,9 +19,9 @@
       "developers": "Geliştiriciler",
       "helpCenter": "Yardım Merkezi",
       "aaveArfc": "Aave ARFC",
-      "borrow": "Ödünç almak",
-      "lend": "Ödünç vermek",
-      "multiply": "Çarpmak",
+      "borrow": "Borçlan",
+      "lend": "Kazan",
+      "multiply": "Loop",
       "about": "Hakkında",
       "newsroom": "Haber Odası",
       "brand": "Marka",
@@ -46,9 +46,9 @@
       "highlights": "Öne Çıkanlar",
       "borrowAgainstLp": "LP karşılığında borç almak",
       "borrowAgainstLpDesc": "Stratejiden ayrılmadan LP maruziyetinden likiditeyi açın.",
-      "openMultiply": "Aç LP çarp",
+      "openMultiply": "LP loop'u aç",
       "openMultiplyDesc": "Havuz içindeki yönetilen maruziyet için teminat olarak AMM pozisyonu kullanın.",
-      "lendThroughHub": "Merkez üzerinden ödünç ver",
+      "lendThroughHub": "Hub üzerinden kazan",
       "lendThroughHubDesc": "Sermayeyi daha net yürütme bağlamıyla tahsis edin.",
       "aboutDesc": "Avana'in arkasındaki şirket ve ürün tezi.",
       "followNotes": "Ürün notlarını takip edin",
@@ -209,16 +209,16 @@
       "description": "Avana Labs, Aave V4 için LP teminatı geliştirir. LP Vault, değerleme sözleşmeleri ve tasfiye sözleşmeleri Uniswap pozisyonlarını Avana Hub'a bağlar."
     },
     "borrow": {
-      "title": "Ödünç almak",
+      "title": "Borçlan",
       "description": "Havuzdan çıkmadan mevcut LP pozisyonlara karşı borç alın. Aave v4 üzerinde likiditeyi açarken ücret kazanmaya devam edin."
     },
     "lend": {
-      "title": "Ödünç vermek",
+      "title": "Kazan",
       "description": "Avana'in Borç Verme Dairesi'ne sermaye sağlayın ve Aave v4 üzerinde LP destekli borçlulardan getiri kazanın."
     },
     "multiply": {
-      "title": "Çarpmak",
-      "description": "Desteklenen AMM pozisyonlarla desteklenen yönetilen çarpan stratejileriyle LP maruziyeti artırın."
+      "title": "Loop",
+      "description": "Desteklenen AMM pozisyonlarıyla desteklenen yönetilen loop stratejileriyle LP maruziyetini artırın."
     },
     "brand": {
       "title": "Marka",
@@ -226,7 +226,7 @@
     },
     "faq": {
       "title": "Sıkça sorulan sorular",
-      "description": "Avana LP teminat, borç alma, ödünç verme, çarpma, tasfiye ve Aave v4 mimari hakkında cevaplar."
+      "description": "Avana LP teminatı, borçlanma, borç verme, Loop, tasfiye ve Aave v4 mimarisi hakkında yanıtlar."
     },
     "newsroom": {
       "title": "Haber Odası",
@@ -295,12 +295,12 @@
       "cta": "Test Ağını Aç"
     },
     "lend": {
-      "title": "LP pazara ödünç ver",
+      "title": "LP piyasalarından kazanın",
       "subtitle": "Aave v4 üzerinde canlı LP teminat kullanan borçlulardan getiri kazanın.",
       "cta": "Test Ağını Aç"
     },
     "multiply": {
-      "title": "LP pozlamayı çarp",
+      "title": "Loop ile LP maruziyeti",
       "subtitle": "Yönetilen yönlü pozisyon eklemek için desteklenen pozisyonları teminat olarak kullanın.",
       "cta": "Test Ağını Aç"
     },

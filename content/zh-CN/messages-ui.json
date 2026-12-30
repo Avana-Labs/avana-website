@@ -19,9 +19,9 @@
       "developers": "开发者",
       "helpCenter": "帮助中心",
       "aaveArfc": "Aave ARFC",
-      "borrow": "借",
-      "lend": "借出",
-      "multiply": "乘",
+      "borrow": "借款",
+      "lend": "赚取",
+      "multiply": "Loop",
       "about": "关于",
       "newsroom": "新闻编辑室",
       "brand": "品牌",
@@ -46,9 +46,9 @@
       "highlights": "亮点",
       "borrowAgainstLp": "以LP作为抵押借款",
       "borrowAgainstLpDesc": "在不离开策略的情况下，从LP风险敞口中解锁流动性。",
-      "openMultiply": "打开 LP 乘",
+      "openMultiply": "开启 LP Loop",
       "openMultiplyDesc": "使用AMM个头寸作为池内管理敞口的抵押品。",
-      "lendThroughHub": "通过中心借出",
+      "lendThroughHub": "通过 Hub 赚取",
       "lendThroughHubDesc": "在更清晰的执行背景下分配资本。",
       "aboutDesc": "Avana背后的公司和产品论点。",
       "followNotes": "遵循产品说明",
@@ -209,16 +209,16 @@
       "description": "Avana Labs 为 Aave V4 构建 LP 抵押品。LP Vault、估值合约和结算合约将 Uniswap 仓位连接到 Avana Hub。"
     },
     "borrow": {
-      "title": "借",
+      "title": "借款",
       "description": "在不退出资金池的情况下，对活跃的LP个头寸进行借款。在解锁Aave v4上的流动性的同时继续赚取费用。"
     },
     "lend": {
-      "title": "借出",
+      "title": "赚取",
       "description": "向Avana的借贷分支提供资金，并从在Aave v4上的LP支持的借款人那里获得收益。"
     },
     "multiply": {
-      "title": "乘",
-      "description": "通过受支持的AMM头寸，利用管理的倍增策略来放大LP曝光。"
+      "title": "Loop",
+      "description": "借助由受支持 AMM 头寸支撑的托管 Loop 策略，放大 LP 敞口。"
     },
     "brand": {
       "title": "品牌",
@@ -226,7 +226,7 @@
     },
     "faq": {
       "title": "常见问题",
-      "description": "关于Avana LP 抵押品、借贷、放贷、乘法、清算以及Aave v4 架构的答案。"
+      "description": "关于 Avana LP 抵押品、借款、出借、Loop、清算和 Aave v4 架构的解答。"
     },
     "newsroom": {
       "title": "新闻编辑室",
@@ -295,12 +295,12 @@
       "cta": "启动测试网"
     },
     "lend": {
-      "title": "向LP个市场借出",
+      "title": "从 LP 市场赚取收益",
       "subtitle": "通过在 Aave v4 上使用实时 LP 抵押品向借款人赚取收益。",
       "cta": "启动测试网"
     },
     "multiply": {
-      "title": "倍增LP曝光",
+      "title": "用 Loop 放大 LP 敞口",
       "subtitle": "使用支持的头寸作为抵押品以增加受管理的方向性敞口。",
       "cta": "启动测试网"
     },

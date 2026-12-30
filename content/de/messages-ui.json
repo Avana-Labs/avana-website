@@ -20,8 +20,8 @@
       "helpCenter": "Hilfezentrum",
       "aaveArfc": "Aave ARFC",
       "borrow": "Leihen",
-      "lend": "Leihen",
-      "multiply": "Multiplizieren",
+      "lend": "Erträge",
+      "multiply": "Loop",
       "about": "Über",
       "newsroom": "Nachrichtenredaktion",
       "brand": "Marke",
@@ -46,9 +46,9 @@
       "highlights": "Höhepunkte",
       "borrowAgainstLp": "Gegen LP leihen",
       "borrowAgainstLpDesc": "Schalte Liquidität aus LP-Exposition frei, ohne die Strategie zu verlassen.",
-      "openMultiply": "Öffnen LP multiplizieren",
+      "openMultiply": "LP-Loop eröffnen",
       "openMultiplyDesc": "Verwenden Sie AMM Positionen als Sicherheiten für verwaltete Exposition im Pool.",
-      "lendThroughHub": "Verleihen über den Hub",
+      "lendThroughHub": "Erträge über den Hub",
       "lendThroughHubDesc": "Kapital mit klarerem Ausführungskontext zuweisen.",
       "aboutDesc": "Unternehmens- und Produktthesen hinter Avana.",
       "followNotes": "Produktanmerkungen beachten",
@@ -213,12 +213,12 @@
       "description": "Leihen Sie gegen Live-LP-Positionen, ohne den Pool zu verlassen. Verdienen Sie weiterhin Gebühren, während Sie Liquidität auf Aave v4 freischalten."
     },
     "lend": {
-      "title": "Leihen",
+      "title": "Erträge",
       "description": "Stellen Sie Kapital für Avana's Lend Spoke bereit und erzielen Sie Erträge von LP-gestützten Kreditnehmern auf Aave v4."
     },
     "multiply": {
-      "title": "Multiplizieren",
-      "description": "Steigern Sie LP-Exposition mit verwalteten Multiplikator-Strategien, unterstützt durch gesicherte AMM-Positionen."
+      "title": "Loop",
+      "description": "Erhöhen Sie Ihr LP-Exposure mit verwalteten Loop-Strategien, gedeckt durch unterstützte AMM-Positionen."
     },
     "brand": {
       "title": "Marke",
@@ -226,7 +226,7 @@
     },
     "faq": {
       "title": "Häufig gestellte Fragen",
-      "description": "Antworten über Avana LP Sicherheiten, Ausleihen, Verleihen, Multiplizieren, Liquidation und Aave v4 Architektur."
+      "description": "Antworten zu Avana LP-Sicherheiten, Kreditaufnahme, Kreditvergabe, Loops, Liquidation und der Aave v4-Architektur."
     },
     "newsroom": {
       "title": "Nachrichtenredaktion",
@@ -295,12 +295,12 @@
       "cta": "Testnet öffnen"
     },
     "lend": {
-      "title": "An LP Märkte verleihen",
+      "title": "Erträge aus LP-Märkten",
       "subtitle": "Erzielen Sie Rendite von Kreditnehmern unter Verwendung von live LP Sicherheiten auf Aave v4.",
       "cta": "Testnet öffnen"
     },
     "multiply": {
-      "title": "Multipliziere LP Belichtung",
+      "title": "LP-Exposure per Loop steigern",
       "subtitle": "Verwenden Sie unterstützte Positionen als Sicherheiten, um ein verwaltetes Richtungsengagement hinzuzufügen.",
       "cta": "Testnet öffnen"
     },

@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Multiply 市场",
+      "name": "Loop 市场",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "什么是 Avana Multiply？",
-          "a": "Multiply 是 Avana 公共沙盒 app.avana.cc 中的一个流程。在一个工作流中，它以 LP 抵押品借款，并将借入的资金再投资以增加敞口。沙盒使用模拟资产，不进行任何链上交易。\n\nMultiply 不属于 Avana 的 Aave V4 市场，后者涵盖以 Ethereum 上的 Uniswap v3 仓位和 Base 上的 Aerodrome Slipstream 仓位借款。"
+          "q": "什么是 Avana Loop？",
+          "a": "Loop 是 Avana 公共沙盒 app.avana.cc 中的一个流程。在一个工作流中，它以 LP 抵押品借款，并将借入的资金再投资以增加敞口。沙盒使用模拟资产，不进行任何链上交易。\n\nLoop 不属于 Avana 的 Aave V4 市场，后者涵盖以 Ethereum 上的 Uniswap v3 仓位和 Base 上的 Aerodrome Slipstream 仓位借款。"
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "Multiply 与借款有何不同？",
-          "a": "借款为您提供可直接使用的资产，前提是账户保持健康。Multiply 在托管策略中使用以 LP 为支撑的借款能力。借入的资金投入经批准的敞口，并作为一个仓位进行跟踪。\n\nMultiply 会增加杠杆。杠杆可提高资本效率和潜在收益，但也会放大下行风险、清算风险以及对价格波动的敏感度。仓位进行循环杠杆时，健康状况视图只会更加重要。"
+          "q": "Loop 与借款有何不同？",
+          "a": "借款为您提供可直接使用的资产，前提是账户保持健康。Loop 在托管策略中使用以 LP 为支撑的借款能力。借入的资金投入经批准的敞口，并作为一个仓位进行跟踪。\n\nLoop 会增加杠杆。杠杆可提高资本效率和潜在收益，但也会放大下行风险、清算风险以及对价格波动的敏感度。仓位进行循环杠杆时，健康状况视图只会更加重要。"
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "使用 Multiply 时还能保留 LP 吗？",
-          "a": "是的。Multiply 仓位存续期间，LP 仓位始终是抵押基础。您无需退出 AMM 仓位即可建立杠杆敞口。\n\nLP 仓位仍为债务提供支持，因此抵押规则适用；如果账户变得不健康，它也可能被清算。只要循环杠杆仍在进行，用户就需要监控抵押品价值、债务、杠杆和清算缓冲。"
+          "q": "使用 Loop 时还能保留 LP 吗？",
+          "a": "是的。Loop 仓位存续期间，LP 仓位始终是抵押基础。您无需退出 AMM 仓位即可建立杠杆敞口。\n\nLP 仓位仍为债务提供支持，因此抵押规则适用；如果账户变得不健康，它也可能被清算。只要循环杠杆仍在进行，用户就需要监控抵押品价值、债务、杠杆和清算缓冲。"
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "开仓后用户监控什么？",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Loop flow, users also see leverage level and unwind controls."
         }
       ]
     }

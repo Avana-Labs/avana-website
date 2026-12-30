@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "أسواق Multiply",
+      "name": "أسواق Loop",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "ما هو Avana Multiply؟",
-          "a": "Multiply تدفق في بيئة الاختبار العامة الخاصة بـAvana على app.avana.cc. وفي سير عمل واحد، يقترض مقابل ضمان LP ويعيد استثمار الأموال المقترضة لزيادة الانكشاف. وتستخدم بيئة الاختبار أصولًا محاكاة ولا تجري أي معاملات على السلسلة.\n\nMultiply ليس جزءًا من أسواق Avana على Aave V4، التي تغطي الاقتراض مقابل مراكز Uniswap v3 على Ethereum ومراكز Aerodrome Slipstream على Base."
+          "q": "ما هو Avana Loop؟",
+          "a": "Loop تدفق في بيئة الاختبار العامة الخاصة بـAvana على app.avana.cc. وفي سير عمل واحد، يقترض مقابل ضمان LP ويعيد استثمار الأموال المقترضة لزيادة الانكشاف. وتستخدم بيئة الاختبار أصولًا محاكاة ولا تجري أي معاملات على السلسلة.\n\nLoop ليس جزءًا من أسواق Avana على Aave V4، التي تغطي الاقتراض مقابل مراكز Uniswap v3 على Ethereum ومراكز Aerodrome Slipstream على Base."
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "كيف يختلف Multiply عن الاقتراض؟",
-          "a": "يمنحك الاقتراض أصولًا يمكنك استخدامها مباشرة ما دام الحساب سليمًا. أما Multiply فيستخدم القوة الاقتراضية المدعومة بـLP داخل استراتيجية مُدارة. يُوجَّه رأس المال المقترض إلى انكشاف معتمد ويُتتبَّع كمركز واحد.\n\nيضيف Multiply رافعة مالية. وتزيد الرافعة من كفاءة رأس المال والعوائد المحتملة، لكنها تزيد أيضًا من الخسائر المحتملة ومخاطر التصفية والحساسية لتحركات الأسعار. وتزداد أهمية متابعة سلامة المركز، لا تقلّ، عندما يكون المركز في حلقة رافعة."
+          "q": "كيف يختلف Loop عن الاقتراض؟",
+          "a": "يمنحك الاقتراض أصولًا يمكنك استخدامها مباشرة ما دام الحساب سليمًا. أما Loop فيستخدم القوة الاقتراضية المدعومة بـLP داخل استراتيجية مُدارة. يُوجَّه رأس المال المقترض إلى انكشاف معتمد ويُتتبَّع كمركز واحد.\n\nيضيف Loop رافعة مالية. وتزيد الرافعة من كفاءة رأس المال والعوائد المحتملة، لكنها تزيد أيضًا من الخسائر المحتملة ومخاطر التصفية والحساسية لتحركات الأسعار. وتزداد أهمية متابعة سلامة المركز، لا تقلّ، عندما يكون المركز في حلقة رافعة."
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "هل أحتفظ بـ LP أثناء استخدام Multiply؟",
-          "a": "نعم. يظل مركز LP قاعدة الضمان ما دام مركز Multiply مفتوحًا. ولا تحتاج إلى الخروج من مركز الـAMM لإنشاء انكشاف بالرافعة المالية.\n\nلا يزال مركز LP يدعم الدين، لذا تنطبق قواعد الضمان، ويمكن تصفيته إذا أصبح الحساب غير سليم. ويراقب المستخدمون قيمة الضمان، والدين، والرافعة، وهامش الأمان قبل التصفية طوال مدة بقاء الحلقة مفتوحة."
+          "q": "هل أحتفظ بـ LP أثناء استخدام Loop؟",
+          "a": "نعم. يظل مركز LP قاعدة الضمان ما دام مركز Loop مفتوحًا. ولا تحتاج إلى الخروج من مركز الـAMM لإنشاء انكشاف بالرافعة المالية.\n\nلا يزال مركز LP يدعم الدين، لذا تنطبق قواعد الضمان، ويمكن تصفيته إذا أصبح الحساب غير سليم. ويراقب المستخدمون قيمة الضمان، والدين، والرافعة، وهامش الأمان قبل التصفية طوال مدة بقاء الحلقة مفتوحة."
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "ما الذي يراقبه المستخدمون بعد فتح مركزية؟",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Loop flow, users also see leverage level and unwind controls."
         }
       ]
     }

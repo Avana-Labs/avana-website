@@ -19,9 +19,9 @@
       "developers": "מפתחים",
       "helpCenter": "מרכז העזרה",
       "aaveArfc": "8 28/1",
-      "borrow": "להשאיל",
-      "lend": "להלוות",
-      "multiply": "להכפיל",
+      "borrow": "הלוואה",
+      "lend": "תשואה",
+      "multiply": "Loop",
       "about": "אודות",
       "newsroom": "חדר חדשות",
       "brand": "מותג",
@@ -46,9 +46,9 @@
       "highlights": "דגשים",
       "borrowAgainstLp": "להלוות נגד LP",
       "borrowAgainstLpDesc": "שחרר נזילות מחשיפה של LP מבלי לעזוב את האסטרטגיה.",
-      "openMultiply": "פתח LP כפל",
+      "openMultiply": "פתחו Loop על LP",
       "openMultiplyDesc": "השתמש ב-AMM עמדות כבטוחה לחשיפה מנוהלת בתוך הבריכה.",
-      "lendThroughHub": "הַלְוָה דרך המרכז",
+      "lendThroughHub": "תשואה דרך ה-Hub",
       "lendThroughHubDesc": "הקצה הון עם הקשר ביצוע ברור יותר.",
       "aboutDesc": "התזה של החברה והמוצר מאחורי Avana.",
       "followNotes": "עקוב אחר ההערות למוצר",
@@ -209,16 +209,16 @@
       "description": "Avana Labs בונה ביטחונות LP עבור Aave V4. ה-LP Vault, חוזי הערכת השווי וחוזי הסילוק מחברים פוזיציות Uniswap ל-Avana Hub."
     },
     "borrow": {
-      "title": "להשאיל",
+      "title": "הלוואה",
       "description": "ללוות נגד עמדות חיות LP מבלי לצאת מהבריכה. המשיך להרוויח עמלות תוך כדי שחרור נזילות על Aave v4."
     },
     "lend": {
-      "title": "להלוות",
+      "title": "תשואה",
       "description": "ספק הון ל-Lend Spoke של Avana והרוויח תשואה מהלווים המגובהים על ידי LP בAave v4."
     },
     "multiply": {
-      "title": "להכפיל",
-      "description": "הגבר את החשיפה LP עם אסטרטגיות מוכפלות מנוהלות בגיבוי עמדות AMM נתמכות."
+      "title": "Loop",
+      "description": "הגבירו את החשיפה ל-LP עם אסטרטגיות Loop מנוהלות המגובות בפוזיציות AMM נתמכות."
     },
     "brand": {
       "title": "מותג",
@@ -226,7 +226,7 @@
     },
     "faq": {
       "title": "שאלות נפוצות",
-      "description": "תשובות על Avana LP בטחונות, הלוואה, הלוואה, כפל, חיסול, ו-Aave v4 ארכיטקטורה."
+      "description": "תשובות על בטוחות LP ב-Avana, לקיחת הלוואות, מתן הלוואות, Loop, חיסול וארכיטקטורת Aave v4."
     },
     "newsroom": {
       "title": "חדר חדשות",
@@ -295,12 +295,12 @@
       "cta": "פתיחת רשת הבדיקה"
     },
     "lend": {
-      "title": "להלוות ל-LP שווקים",
+      "title": "תשואה משווקי LP",
       "subtitle": "הרוויח תשואה מלוים באמצעות ביטחונות חיים LP ב-Aave v4.",
       "cta": "פתיחת רשת הבדיקה"
     },
     "multiply": {
-      "title": "להכפיל LP חשיפה",
+      "title": "הגדילו חשיפת LP עם Loop",
       "subtitle": "השתמש בעמדות נתמכות כבטוחה כדי להוסיף חשיפה כיוונית מנוהלת.",
       "cta": "פתיחת רשת הבדיקה"
     },

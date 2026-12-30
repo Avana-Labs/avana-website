@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Multiply piyasaları",
+      "name": "Loop piyasaları",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "Avana Çarpma nedir?",
-          "a": "Multiply, Avana'nın app.avana.cc adresindeki herkese açık sandbox'ında bulunan bir akıştır. Tek bir iş akışında LP teminatına karşı borç alır ve maruziyeti artırmak için borç alınan fonları yeniden yatırır. Sandbox simüle edilmiş varlıklar kullanır ve zincir üstü işlem yapmaz.\n\nMultiply, Ethereum'da Uniswap v3 pozisyonlarına ve Base'de Aerodrome Slipstream pozisyonlarına karşı borçlanmayı kapsayan Avana'nın Aave V4 piyasalarının bir parçası değildir."
+          "q": "Avana Loop nedir?",
+          "a": "Loop, Avana'nın app.avana.cc adresindeki herkese açık sandbox'ında bulunan bir akıştır. Tek bir iş akışında LP teminatına karşı borç alır ve maruziyeti artırmak için borç alınan fonları yeniden yatırır. Sandbox simüle edilmiş varlıklar kullanır ve zincir üstü işlem yapmaz.\n\nLoop, Ethereum'da Uniswap v3 pozisyonlarına ve Base'de Aerodrome Slipstream pozisyonlarına karşı borçlanmayı kapsayan Avana'nın Aave V4 piyasalarının bir parçası değildir."
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "Çarpma ödünç almadan nasıl farklıdır?",
-          "a": "Borç almak, hesap sağlıklı kaldığı sürece doğrudan kullanabileceğiniz varlıklar sağlar. Multiply ise LP destekli borçlanma gücünü yönetilen bir strateji içinde kullanır. Borç alınan sermaye onaylı maruziyete yönlendirilir ve tek bir pozisyon olarak izlenir.\n\nMultiply kaldıraç ekler. Kaldıraç sermaye verimliliğini ve potansiyel getirileri artırır, ancak aşağı yönlü riski, likidasyon riskini ve fiyat hareketlerine duyarlılığı da artırır. Bir pozisyon döngüye alındığında sağlık görünümü daha az değil, daha çok önem kazanır."
+          "q": "Loop borçlanmadan nasıl farklıdır?",
+          "a": "Borç almak, hesap sağlıklı kaldığı sürece doğrudan kullanabileceğiniz varlıklar sağlar. Loop ise LP destekli borçlanma gücünü yönetilen bir strateji içinde kullanır. Borç alınan sermaye onaylı maruziyete yönlendirilir ve tek bir pozisyon olarak izlenir.\n\nLoop kaldıraç ekler. Kaldıraç sermaye verimliliğini ve potansiyel getirileri artırır, ancak aşağı yönlü riski, likidasyon riskini ve fiyat hareketlerine duyarlılığı da artırır. Bir pozisyon döngüye alındığında sağlık görünümü daha az değil, daha çok önem kazanır."
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "Çarpmayı kullanırken LP'imi koruyor muyum?",
-          "a": "Evet. Multiply pozisyonu açık olduğu sürece LP pozisyonu teminat tabanı olarak kalır. Kaldıraçlı maruziyet oluşturmak için AMM pozisyonundan çıkmanız gerekmez.\n\nLP pozisyonu borcu desteklemeye devam ettiğinden teminat kuralları geçerlidir ve hesap sağlıksız hale gelirse likide edilebilir. Kullanıcılar, döngü açık olduğu sürece teminat değerini, borcu, kaldıracı ve likidasyon tamponunu izler."
+          "q": "Loop kullanırken LP'mi koruyor muyum?",
+          "a": "Evet. Loop pozisyonu açık olduğu sürece LP pozisyonu teminat tabanı olarak kalır. Kaldıraçlı maruziyet oluşturmak için AMM pozisyonundan çıkmanız gerekmez.\n\nLP pozisyonu borcu desteklemeye devam ettiğinden teminat kuralları geçerlidir ve hesap sağlıksız hale gelirse likide edilebilir. Kullanıcılar, döngü açık olduğu sürece teminat değerini, borcu, kaldıracı ve likidasyon tamponunu izler."
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Kullanıcılar bir pozisyon açtıktan sonra neyi izler?",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Loop flow, users also see leverage level and unwind controls."
         }
       ]
     }

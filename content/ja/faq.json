@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Multiply 市場",
+      "name": "Loop 市場",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "Avana かけるとは何ですか？",
-          "a": "Multiplyは、app.avana.ccにあるAvanaの公開サンドボックスのフローです。1つのワークフローで、LP担保に対して借り入れ、借り入れた資金を再投資してエクスポージャーを増やします。サンドボックスはシミュレーション資産を使用し、オンチェーントランザクションは行いません。\n\nMultiplyはAvanaのAave V4マーケットの一部ではありません。Aave V4マーケットが対象とするのは、Ethereum上のUniswap v3ポジションとBase上のAerodrome Slipstreamポジションを担保にした借入です。"
+          "q": "Avana Loop とは何ですか？",
+          "a": "Loopは、app.avana.ccにあるAvanaの公開サンドボックスのフローです。1つのワークフローで、LP担保に対して借り入れ、借り入れた資金を再投資してエクスポージャーを増やします。サンドボックスはシミュレーション資産を使用し、オンチェーントランザクションは行いません。\n\nLoopはAvanaのAave V4マーケットの一部ではありません。Aave V4マーケットが対象とするのは、Ethereum上のUniswap v3ポジションとBase上のAerodrome Slipstreamポジションを担保にした借入です。"
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "掛け算は借りることとどう違いますか？",
-          "a": "借入では、アカウントが健全である間、直接使える資産を得られます。Multiplyは、LPを裏付けとする借入力を管理型戦略の中で使います。借り入れた資本は承認されたエクスポージャーに投じられ、1つのポジションとして追跡されます。\n\nMultiplyはレバレッジを加えます。レバレッジは資本効率と潜在的なリターンを高めますが、下振れ、清算リスク、価格変動への感応度も高めます。ポジションをループさせる場合、健全性の確認はより重要になります。"
+          "q": "Loop は借入とどう違いますか？",
+          "a": "借入では、アカウントが健全である間、直接使える資産を得られます。Loopは、LPを裏付けとする借入力を管理型戦略の中で使います。借り入れた資本は承認されたエクスポージャーに投じられ、1つのポジションとして追跡されます。\n\nLoopはレバレッジを加えます。レバレッジは資本効率と潜在的なリターンを高めますが、下振れ、清算リスク、価格変動への感応度も高めます。ポジションをループさせる場合、健全性の確認はより重要になります。"
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "Multiplyを使用している間、LPを保持しますか？",
-          "a": "はい。Multiplyポジションが開いている間、LPポジションは担保の基盤であり続けます。レバレッジをかけたエクスポージャーを作るために、AMMポジションから退出する必要はありません。\n\nLPポジションは引き続き債務を裏付けるため、担保ルールが適用され、アカウントが不健全になると清算される可能性があります。ループが開いている間、ユーザーは担保価値、債務、レバレッジ、清算までのバッファーを監視します。"
+          "q": "Loop を使っている間も LP は保持されますか？",
+          "a": "はい。Loopポジションが開いている間、LPポジションは担保の基盤であり続けます。レバレッジをかけたエクスポージャーを作るために、AMMポジションから退出する必要はありません。\n\nLPポジションは引き続き債務を裏付けるため、担保ルールが適用され、アカウントが不健全になると清算される可能性があります。ループが開いている間、ユーザーは担保価値、債務、レバレッジ、清算までのバッファーを監視します。"
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "ポジションを開いた後、ユーザーは何を監視しますか？",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Loop flow, users also see leverage level and unwind controls."
         }
       ]
     }

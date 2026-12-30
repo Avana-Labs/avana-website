@@ -19,9 +19,9 @@
       "developers": "Waendelezaji",
       "helpCenter": "Kituo cha Msaada",
       "aaveArfc": "Aave ARFC",
-      "borrow": "Kokotoa",
-      "lend": "Kopa",
-      "multiply": "Zidisha",
+      "borrow": "Kopa",
+      "lend": "Pata faida",
+      "multiply": "Loop",
       "about": "Kuhusu",
       "newsroom": "Chumba cha Habari",
       "brand": "Chapa",
@@ -46,9 +46,9 @@
       "highlights": "Vitu vya Kipekee",
       "borrowAgainstLp": "Kopa dhidi ya LP",
       "borrowAgainstLpDesc": "Fungua unywaji wa fedha kutoka kwa mfichiko wa LP bila kuacha mkakati.",
-      "openMultiply": "Fungua LP zidisha",
+      "openMultiply": "Fungua loop ya LP",
       "openMultiplyDesc": "Tumia nafasi AMM kama dhamana kwa kufichua kudhibitiwa katika bwawa.",
-      "lendThroughHub": "Kopa kupitia Kituo",
+      "lendThroughHub": "Pata faida kupitia Hub",
       "lendThroughHubDesc": "Gawa mtaji kwa muktadha wa utekelezaji ulio wazi zaidi.",
       "aboutDesc": "Nadharia ya kampuni na bidhaa nyuma ya Avana.",
       "followNotes": "Fuata maelezo ya bidhaa",
@@ -218,16 +218,16 @@
       "description": "Avana Labs hujenga dhamana ya LP kwa Aave V4. LP Vault, mikataba ya uthamini na mikataba ya usuluhishi huunganisha nafasi za Uniswap na Avana Hub."
     },
     "borrow": {
-      "title": "Kokotoa",
+      "title": "Kopa",
       "description": "Kopa dhidi ya nafasi za moja kwa moja LP bila kutoka kwenye zaidi. Endelea kupokea ada huku ukifungua uraia kwenye Aave v4."
     },
     "lend": {
-      "title": "Kopa",
+      "title": "Pata faida",
       "description": "Toa mtaji kwa Avana Lend Spoke na upate faida kutoka kwa wakopaji waliofadhiliwa na LP kwenye Aave v4."
     },
     "multiply": {
-      "title": "Zidisha",
-      "description": "Ongeza kwa nguvu kuonyeshwa kwa LP kwa mikakati iliyosimamiwa zaidi ikihakikiwa na nafasi zilizothibitishwa za AMM."
+      "title": "Loop",
+      "description": "Ongeza mfiduo wa LP kwa mikakati ya Loop inayosimamiwa, inayoungwa mkono na nafasi za AMM zinazotumika."
     },
     "brand": {
       "title": "Chapa",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "Maswali yanayoulizwa mara kwa mara",
-      "description": "Majibu kuhusu Avana LP dhamana, mkopo, ukopeshaji, kuzidisha, ufumbuzi wa mali, na Aave v4 usanifu."
+      "description": "Majibu kuhusu dhamana ya LP ya Avana, kukopa, kukopesha, Loop, ufilisi, na usanifu wa Aave v4."
     },
     "newsroom": {
       "title": "Chumba cha Habari",
@@ -304,12 +304,12 @@
       "cta": "Fungua mtandao wa majaribio"
     },
     "lend": {
-      "title": "Kopa kwa masoko LP",
+      "title": "Pata faida kutoka masoko ya LP",
       "subtitle": "Pata faida kutoka kwa wakopaji wakitumia dhamana ya moja kwa moja LP kwenye Aave v4.",
       "cta": "Fungua mtandao wa majaribio"
     },
     "multiply": {
-      "title": "Zidisha LP mfichiko",
+      "title": "Ongeza mfiduo wa LP kwa Loop",
       "subtitle": "Tumia nafasi zinazoungwa mkono kama dhamana kuongeza mfiduo wa mwelekeo uliosimamiwa.",
       "cta": "Fungua mtandao wa majaribio"
     },

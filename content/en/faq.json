@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Multiply Markets",
+      "name": "Loop Markets",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "What is Avana Multiply?",
-          "a": "Multiply is a flow in Avana's public sandbox at app.avana.cc. In one workflow, it borrows against LP collateral and reinvests the borrowed funds to increase exposure. The sandbox uses simulated assets and makes no onchain transactions.\n\nMultiply is not part of Avana's Aave V4 markets, which cover borrowing against Uniswap v3 positions on Ethereum and Aerodrome Slipstream positions on Base."
+          "q": "What is Avana Loop?",
+          "a": "Loop is a flow in Avana's public sandbox at app.avana.cc. In one workflow, it borrows against LP collateral and reinvests the borrowed funds to increase exposure. The sandbox uses simulated assets and makes no onchain transactions.\n\nLoop is not part of Avana's Aave V4 markets, which cover borrowing against Uniswap v3 positions on Ethereum and Aerodrome Slipstream positions on Base."
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "How is Multiply different from borrowing?",
-          "a": "Borrowing gives you assets you can use directly while the account stays healthy. Multiply uses LP-backed borrowing power inside a managed strategy. The borrowed capital goes into approved exposure and is tracked as one position.\n\nMultiply adds leverage. Leverage increases capital efficiency and potential returns, but it also increases downside, liquidation risk, and sensitivity to price movement. The health view matters more, not less, when a position is looped."
+          "q": "How is Loop different from borrowing?",
+          "a": "Borrowing gives you assets you can use directly while the account stays healthy. Loop uses LP-backed borrowing power inside a managed strategy. The borrowed capital goes into approved exposure and is tracked as one position.\n\nLoop adds leverage. Leverage increases capital efficiency and potential returns, but it also increases downside, liquidation risk, and sensitivity to price movement. The health view matters more, not less, when a position is looped."
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "Do I keep my LP while using Multiply?",
-          "a": "Yes. The LP position remains the collateral base while the Multiply position is open. You do not need to exit the AMM position to create leveraged exposure.\n\nThe LP position still backs debt, so collateral rules apply, and it can be liquidated if the account becomes unhealthy. Users monitor collateral value, debt, leverage, and liquidation buffer for as long as the loop is open."
+          "q": "Do I keep my LP while using Loop?",
+          "a": "Yes. The LP position remains the collateral base while the Loop position is open. You do not need to exit the AMM position to create leveraged exposure.\n\nThe LP position still backs debt, so collateral rules apply, and it can be liquidated if the account becomes unhealthy. Users monitor collateral value, debt, leverage, and liquidation buffer for as long as the loop is open."
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "What do users monitor after opening a position?",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Loop flow, users also see leverage level and unwind controls."
         }
       ]
     }

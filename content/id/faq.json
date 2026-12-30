@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Pasar Multiply",
+      "name": "Pasar Loop",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "Apa itu Avana Multiply?",
-          "a": "Multiply adalah alur dalam sandbox publik Avana di app.avana.cc. Dalam satu alur kerja, Multiply meminjam dengan jaminan kolateral LP dan menginvestasikan kembali dana yang dipinjam untuk meningkatkan eksposur. Sandbox menggunakan aset simulasi dan tidak melakukan transaksi onchain.\n\nMultiply bukan bagian dari pasar Aave V4 Avana, yang mencakup pinjaman dengan jaminan posisi Uniswap v3 di Ethereum dan posisi Aerodrome Slipstream di Base."
+          "q": "Apa itu Avana Loop?",
+          "a": "Loop adalah alur dalam sandbox publik Avana di app.avana.cc. Dalam satu alur kerja, Loop meminjam dengan jaminan kolateral LP dan menginvestasikan kembali dana yang dipinjam untuk meningkatkan eksposur. Sandbox menggunakan aset simulasi dan tidak melakukan transaksi onchain.\n\nLoop bukan bagian dari pasar Aave V4 Avana, yang mencakup pinjaman dengan jaminan posisi Uniswap v3 di Ethereum dan posisi Aerodrome Slipstream di Base."
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "Bagaimana Multiply berbeda dari meminjam?",
-          "a": "Pinjaman memberi Anda aset yang dapat langsung digunakan selama akun tetap sehat. Multiply menggunakan daya pinjam berbasis LP di dalam strategi terkelola. Modal yang dipinjam dialokasikan ke eksposur yang disetujui dan dilacak sebagai satu posisi.\n\nMultiply menambahkan leverage. Leverage meningkatkan efisiensi modal dan potensi imbal hasil, tetapi juga meningkatkan risiko penurunan, risiko likuidasi, dan sensitivitas terhadap pergerakan harga. Tampilan kesehatan menjadi lebih penting, bukan kurang penting, ketika sebuah posisi di-loop."
+          "q": "Apa bedanya Loop dengan meminjam?",
+          "a": "Pinjaman memberi Anda aset yang dapat langsung digunakan selama akun tetap sehat. Loop menggunakan daya pinjam berbasis LP di dalam strategi terkelola. Modal yang dipinjam dialokasikan ke eksposur yang disetujui dan dilacak sebagai satu posisi.\n\nLoop menambahkan leverage. Leverage meningkatkan efisiensi modal dan potensi imbal hasil, tetapi juga meningkatkan risiko penurunan, risiko likuidasi, dan sensitivitas terhadap pergerakan harga. Tampilan kesehatan menjadi lebih penting, bukan kurang penting, ketika sebuah posisi di-loop."
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "Apakah saya tetap mempertahankan LP saya saat menggunakan Multiply?",
-          "a": "Ya. Posisi LP tetap menjadi basis kolateral selama posisi Multiply terbuka. Anda tidak perlu keluar dari posisi AMM untuk menciptakan eksposur dengan leverage.\n\nPosisi LP tetap mendukung utang, sehingga aturan kolateral berlaku, dan posisi dapat dilikuidasi jika akun menjadi tidak sehat. Pengguna memantau nilai kolateral, utang, leverage, dan penyangga likuidasi selama loop masih terbuka."
+          "q": "Apakah saya tetap memegang LP saat menggunakan Loop?",
+          "a": "Ya. Posisi LP tetap menjadi basis kolateral selama posisi Loop terbuka. Anda tidak perlu keluar dari posisi AMM untuk menciptakan eksposur dengan leverage.\n\nPosisi LP tetap mendukung utang, sehingga aturan kolateral berlaku, dan posisi dapat dilikuidasi jika akun menjadi tidak sehat. Pengguna memantau nilai kolateral, utang, leverage, dan penyangga likuidasi selama loop masih terbuka."
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Apa yang dipantau pengguna setelah membuka posisi?",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Loop flow, users also see leverage level and unwind controls."
         }
       ]
     }

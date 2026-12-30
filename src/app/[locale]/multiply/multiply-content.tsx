@@ -66,7 +66,7 @@ const leverageWorkflowSteps = [
   {
     title: "Pick a market",
     description:
-      "Choose your multiply market while watching loop APY and the liquidation threshold for that setup.",
+      "Choose your loop market while watching its APY and the liquidation threshold for that setup.",
   },
   {
     title: "Set leverage",

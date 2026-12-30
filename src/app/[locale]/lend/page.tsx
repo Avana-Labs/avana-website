@@ -129,7 +129,7 @@ export default async function LendPage({ params }: LocaleParamsProps) {
         title="Earn interest on your assets"
         description="Supply single assets and earn yields where LP collateral creates real borrow utilization."
         imageSrc="/images/Avana Lend Hero.png"
-        imageAlt="Avana Lend product interface"
+        imageAlt="Avana Earn product interface"
         imageWidth={1254}
         imageHeight={1254}
       >

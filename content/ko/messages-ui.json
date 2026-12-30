@@ -19,9 +19,9 @@
       "developers": "개발자",
       "helpCenter": "도움말 센터",
       "aaveArfc": "Aave ARFC",
-      "borrow": "빌리다",
-      "lend": "빌려주다",
-      "multiply": "곱하다",
+      "borrow": "대출",
+      "lend": "수익",
+      "multiply": "Loop",
       "about": "소개",
       "newsroom": "뉴스룸",
       "brand": "브랜드",
@@ -46,9 +46,9 @@
       "highlights": "하이라이트",
       "borrowAgainstLp": "LP을 담보로 빌리기",
       "borrowAgainstLpDesc": "전략을 벗어나지 않고 LP 노출로부터 유동성을 확보하세요.",
-      "openMultiply": "열기 LP 곱하기",
+      "openMultiply": "LP 루프 열기",
       "openMultiplyDesc": "풀 내 관리되는 노출을 위해 AMM 위치를 담보로 사용하세요.",
-      "lendThroughHub": "허브를 통해 대출하기",
+      "lendThroughHub": "Hub를 통해 수익 얻기",
       "lendThroughHubDesc": "더 명확한 실행 맥락을 가지고 자본을 배분하십시오.",
       "aboutDesc": "Avana 뒤에 있는 회사 및 제품 논문.",
       "followNotes": "제품 설명을 따르세요",
@@ -209,16 +209,16 @@
       "description": "Avana Labs는 Aave V4를 위한 LP 담보를 구축합니다. LP Vault, 가치 평가 컨트랙트, 정산 컨트랙트가 Uniswap 포지션을 Avana Hub에 연결합니다."
     },
     "borrow": {
-      "title": "빌리다",
+      "title": "대출",
       "description": "풀에서 나가지 않고 라이브 LP 포지션을 담보로 대출하세요. Aave v4에서 유동성을 해제하는 동안 수수료를 계속 벌 수 있습니다."
     },
     "lend": {
-      "title": "빌려주다",
+      "title": "수익",
       "description": "Avana의 Lend Spoke에 자본을 공급하고 Aave v4에서 LP로 뒷받침되는 차용인으로부터 수익을 얻으세요."
     },
     "multiply": {
-      "title": "곱하다",
-      "description": "지원되는 AMM 포지션으로 뒷받침되는 관리형 다중 전략으로 LP 노출을 증폭하세요."
+      "title": "Loop",
+      "description": "지원되는 AMM 포지션을 기반으로 한 관리형 루프 전략으로 LP 익스포저를 확대하세요."
     },
     "brand": {
       "title": "브랜드",
@@ -226,7 +226,7 @@
     },
     "faq": {
       "title": "자주 묻는 질문",
-      "description": "Avana LP 담보, 차입, 대출, 곱하기, 청산 및 Aave v4 아키텍처에 대한 답변."
+      "description": "Avana LP 담보, 대출, 대여, Loop, 청산 및 Aave v4 아키텍처에 대한 답변."
     },
     "newsroom": {
       "title": "뉴스룸",
@@ -295,12 +295,12 @@
       "cta": "테스트넷 열기"
     },
     "lend": {
-      "title": "LP개 시장에 대출",
+      "title": "LP 시장에서 수익 얻기",
       "subtitle": "Aave v4에서 실시간 LP 담보를 사용하는 차입자에게서 수익을 얻으세요.",
       "cta": "테스트넷 열기"
     },
     "multiply": {
-      "title": "LP 노출 곱하기",
+      "title": "Loop로 LP 익스포저 확대",
       "subtitle": "지원되는 포지션을 담보로 사용하여 관리되는 방향성 익스포저를 추가하십시오.",
       "cta": "테스트넷 열기"
     },

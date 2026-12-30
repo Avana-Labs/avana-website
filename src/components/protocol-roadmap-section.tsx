@@ -30,7 +30,7 @@ const roadmapPhases: {
     ],
   },
   {
-    title: "Phase 2 - Lend Market",
+    title: "Phase 2 - Earn Market",
     summary: "Supply capital to back LP borrowing and earn yield from the market.",
     milestones: [
       { label: "Supply and withdraw flows", status: "Q4" },
@@ -38,25 +38,25 @@ const roadmapPhases: {
       { label: "Lender dashboard", status: "Q4" },
       { label: "Incentive distribution", status: "Q4" },
       { label: "Market reporting", status: "Q4" },
-      { label: "Lend market launch", status: "Q4" },
+      { label: "Earn market launch", status: "Q4" },
       { label: "Liquidity routing support", status: "Q4" },
       { label: "Internal audit: manual review and AI-assisted", status: "Q4" },
       { label: "Governance v1", status: "Q4" },
     ],
   },
   {
-    title: "Phase 3 - Multiply Market",
+    title: "Phase 3 - Loop Market",
     summary: "Open LP-backed leverage positions and manage them with a single workflow.",
     milestones: [
-      { label: "Multiply workflow design", status: "Q1 2027" },
+      { label: "Loop workflow design", status: "Q1 2027" },
       { label: "Position packaging", status: "Q1 2027" },
       { label: "Loop and leverage engine", status: "Q1 2027" },
       { label: "Auto-deleverage controls", status: "Q1 2027" },
       { label: "Cross-chain support", status: "Q1 2027" },
       { label: "LP pair coverage", status: "Q1 2027" },
-      { label: "Multiply risk controls", status: "Q1 2027" },
+      { label: "Loop risk controls", status: "Q1 2027" },
       { label: "External audit, open to the public", status: "Q1 2027" },
-      { label: "Multiply market launch", status: "Q1 2027" },
+      { label: "Loop market launch", status: "Q1 2027" },
     ],
   },
 ]
@@ -73,14 +73,14 @@ function getRoadmapDisplayLabel(label: string) {
     "Mainnet borrow launch": "Borrow launch",
     "Supply and withdraw flows": "Supply / withdraw flows",
     "Yield accrual engine": "Yield accrual engine",
-    "Lend market launch": "Lend launch",
+    "Earn market launch": "Earn launch",
     "Liquidity routing support": "Routing support",
-    "Multiply workflow design": "Workflow design",
+    "Loop workflow design": "Workflow design",
     "Loop and leverage engine": "Loop engine",
     "Auto-deleverage controls": "Auto-deleverage controls",
     "Cross-chain support": "Cross-chain support",
     "LP pair coverage": "LP pair coverage",
-    "Multiply market launch": "Multiply launch",
+    "Loop market launch": "Loop launch",
   }
 
   return shortLabels[label] ?? label
@@ -143,7 +143,7 @@ export default async function ProtocolRoadmapSection({ locale }: { locale: AppLo
     <section className="space-y-8" id="roadmap">
       <div className="space-y-3">
         <SectionEyebrow tone="purple">Roadmap</SectionEyebrow>
-        <SectionTitle>Borrow comes first, followed by Lend and Multiply.</SectionTitle>
+        <SectionTitle>Borrow comes first, followed by Earn and Loop.</SectionTitle>
       </div>
 
       <div className="flex flex-col gap-10">

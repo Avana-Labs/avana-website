@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Multiply مارکیٹس",
+      "name": "Loop مارکیٹس",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "Avana Multiply کیا ہے؟",
-          "a": "Multiply، app.avana.cc پر Avana کے عوامی sandbox میں ایک فلو ہے۔ ایک ہی workflow میں یہ LP کولیٹرل کے مقابل قرض لیتا ہے اور ایکسپوژر بڑھانے کے لیے قرض لیے گئے فنڈز دوبارہ لگاتا ہے۔ sandbox فرضی اثاثے استعمال کرتا ہے اور کوئی آن چین ٹرانزیکشنز نہیں کرتا۔\n\nMultiply، Avana کی Aave V4 مارکیٹس کا حصہ نہیں ہے، جو Ethereum پر Uniswap v3 پوزیشنز اور Base پر Aerodrome Slipstream پوزیشنز کے مقابل قرض کا احاطہ کرتی ہیں۔"
+          "q": "Avana Loop کیا ہے؟",
+          "a": "Loop، app.avana.cc پر Avana کے عوامی sandbox میں ایک فلو ہے۔ ایک ہی workflow میں یہ LP کولیٹرل کے مقابل قرض لیتا ہے اور ایکسپوژر بڑھانے کے لیے قرض لیے گئے فنڈز دوبارہ لگاتا ہے۔ sandbox فرضی اثاثے استعمال کرتا ہے اور کوئی آن چین ٹرانزیکشنز نہیں کرتا۔\n\nLoop، Avana کی Aave V4 مارکیٹس کا حصہ نہیں ہے، جو Ethereum پر Uniswap v3 پوزیشنز اور Base پر Aerodrome Slipstream پوزیشنز کے مقابل قرض کا احاطہ کرتی ہیں۔"
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "Multiply قرض سے کیسے مختلف ہے؟",
-          "a": "قرض لینے سے آپ کو ایسے اثاثے ملتے ہیں جنہیں آپ اکاؤنٹ صحت مند رہنے تک براہ راست استعمال کر سکتے ہیں۔ Multiply ایک منظم حکمتِ عملی کے اندر LP پر مبنی قرض کی طاقت استعمال کرتا ہے۔ قرض لیا گیا سرمایہ منظور شدہ ایکسپوژر میں جاتا ہے اور ایک پوزیشن کے طور پر ٹریک کیا جاتا ہے۔\n\nMultiply لیوریج شامل کرتا ہے۔ لیوریج سرمائے کی کارکردگی اور ممکنہ منافع بڑھاتا ہے، لیکن یہ نقصان کے امکان، لیکویڈیشن کے خطرے اور قیمت کی حرکت کے لیے حساسیت کو بھی بڑھاتا ہے۔ جب کوئی پوزیشن لوپ کی جاتی ہے تو ہیلتھ ویو کی اہمیت کم نہیں بلکہ مزید بڑھ جاتی ہے۔"
+          "q": "Loop قرض لینے سے کیسے مختلف ہے؟",
+          "a": "قرض لینے سے آپ کو ایسے اثاثے ملتے ہیں جنہیں آپ اکاؤنٹ صحت مند رہنے تک براہ راست استعمال کر سکتے ہیں۔ Loop ایک منظم حکمتِ عملی کے اندر LP پر مبنی قرض کی طاقت استعمال کرتا ہے۔ قرض لیا گیا سرمایہ منظور شدہ ایکسپوژر میں جاتا ہے اور ایک پوزیشن کے طور پر ٹریک کیا جاتا ہے۔\n\nLoop لیوریج شامل کرتا ہے۔ لیوریج سرمائے کی کارکردگی اور ممکنہ منافع بڑھاتا ہے، لیکن یہ نقصان کے امکان، لیکویڈیشن کے خطرے اور قیمت کی حرکت کے لیے حساسیت کو بھی بڑھاتا ہے۔ جب کوئی پوزیشن لوپ کی جاتی ہے تو ہیلتھ ویو کی اہمیت کم نہیں بلکہ مزید بڑھ جاتی ہے۔"
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "Multiply استعمال کرتے ہوئے کیا میں LP رکھتا ہوں؟",
-          "a": "جی ہاں۔ Multiply پوزیشن کھلی رہنے تک LP پوزیشن کولیٹرل کی بنیاد رہتی ہے۔ لیوریجڈ ایکسپوژر بنانے کے لیے آپ کو AMM پوزیشن سے باہر نکلنے کی ضرورت نہیں۔\n\nLP پوزیشن پھر بھی قرض کی پشت پناہی کرتی ہے، اس لیے کولیٹرل کے اصول لاگو ہوتے ہیں، اور اکاؤنٹ غیر صحت مند ہونے پر اسے لیکویڈیٹ کیا جا سکتا ہے۔ لوپ کھلا رہنے تک صارفین کولیٹرل کی قدر، قرض، لیوریج اور لیکویڈیشن بفر کی نگرانی کرتے ہیں۔"
+          "q": "کیا Loop استعمال کرتے ہوئے میرا LP میرے پاس رہتا ہے؟",
+          "a": "جی ہاں۔ Loop پوزیشن کھلی رہنے تک LP پوزیشن کولیٹرل کی بنیاد رہتی ہے۔ لیوریجڈ ایکسپوژر بنانے کے لیے آپ کو AMM پوزیشن سے باہر نکلنے کی ضرورت نہیں۔\n\nLP پوزیشن پھر بھی قرض کی پشت پناہی کرتی ہے، اس لیے کولیٹرل کے اصول لاگو ہوتے ہیں، اور اکاؤنٹ غیر صحت مند ہونے پر اسے لیکویڈیٹ کیا جا سکتا ہے۔ لوپ کھلا رہنے تک صارفین کولیٹرل کی قدر، قرض، لیوریج اور لیکویڈیشن بفر کی نگرانی کرتے ہیں۔"
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "پوزیشن کھولنے کے بعد صارفین کیا مانیٹر کرتے ہیں؟",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Loop flow, users also see leverage level and unwind controls."
         }
       ]
     }

@@ -53,12 +53,12 @@ export async function AvanaProductsSection({ locale }: { locale: AppLocale }) {
             </div>
           </div>
 
-          {/* Card 2: Lend */}
+          {/* Card 2: Earn */}
           <div className="h-full">
             <div className="card flex h-full grow-1 flex-col">
               <div className="type-base max-w-prose flex grow flex-col">
                 <div>
-                  <h2>Lend into Hub markets</h2>
+                  <h2>Earn from Hub markets</h2>
                   <div className="text-pretty">
                     Supply capital into Hub-connected lending markets and earn from LP-backed borrower demand.
                   </div>
@@ -87,12 +87,12 @@ export async function AvanaProductsSection({ locale }: { locale: AppLocale }) {
             </div>
           </div>
 
-          {/* Card 3: Multiply */}
+          {/* Card 3: Loop */}
           <div className="h-full">
             <div className="card flex h-full grow-1 flex-col">
               <div className="type-base max-w-prose flex grow flex-col">
                 <div>
-                  <h2>Multiply liquidity yields</h2>
+                  <h2>Loop liquidity yields</h2>
                   <div className="text-pretty">
                     Supply LP collateral, borrow against it, resupply the borrowed capital, and repeat until your risk limit.
                   </div>

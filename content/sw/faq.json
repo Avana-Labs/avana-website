@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Masoko ya Multiply",
+      "name": "Masoko ya Loop",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "Avana Multiply ni nini?",
-          "a": "Multiply ni mtiririko katika sandbox ya umma ya Avana kwenye app.avana.cc. Katika mtiririko mmoja wa kazi, hukopa dhidi ya dhamana ya LP na huwekeza upya fedha zilizokopwa ili kuongeza mfiduo. Sandbox hutumia mali zilizoigwa na haifanyi miamala kwenye mnyororo.\n\nMultiply si sehemu ya masoko ya Aave V4 ya Avana, ambayo yanashughulikia ukopaji dhidi ya nafasi za Uniswap v3 kwenye Ethereum na nafasi za Aerodrome Slipstream kwenye Base."
+          "q": "Avana Loop ni nini?",
+          "a": "Loop ni mtiririko katika sandbox ya umma ya Avana kwenye app.avana.cc. Katika mtiririko mmoja wa kazi, hukopa dhidi ya dhamana ya LP na huwekeza upya fedha zilizokopwa ili kuongeza mfiduo. Sandbox hutumia mali zilizoigwa na haifanyi miamala kwenye mnyororo.\n\nLoop si sehemu ya masoko ya Aave V4 ya Avana, ambayo yanashughulikia ukopaji dhidi ya nafasi za Uniswap v3 kwenye Ethereum na nafasi za Aerodrome Slipstream kwenye Base."
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "Je, Kuzidisha kunatofautiana vipi na kukopa?",
-          "a": "Kukopa hukupa mali unazoweza kutumia moja kwa moja wakati akaunti inabaki na afya. Multiply hutumia nguvu ya kukopa inayotokana na LP ndani ya mkakati unaosimamiwa. Mtaji uliokopwa huwekezwa katika mali zilizoidhinishwa na hufuatiliwa kama nafasi moja.\n\nMultiply huongeza leverage. Leverage huongeza ufanisi wa mtaji na faida zinazowezekana, lakini pia huongeza hasara inayowezekana, hatari ya ufilisishaji na unyeti kwa mabadiliko ya bei. Mwonekano wa afya huwa muhimu zaidi, si kidogo, nafasi inapozungushwa (looped)."
+          "q": "Loop inatofautianaje na kukopa?",
+          "a": "Kukopa hukupa mali unazoweza kutumia moja kwa moja wakati akaunti inabaki na afya. Loop hutumia nguvu ya kukopa inayotokana na LP ndani ya mkakati unaosimamiwa. Mtaji uliokopwa huwekezwa katika mali zilizoidhinishwa na hufuatiliwa kama nafasi moja.\n\nLoop huongeza leverage. Leverage huongeza ufanisi wa mtaji na faida zinazowezekana, lakini pia huongeza hasara inayowezekana, hatari ya ufilisishaji na unyeti kwa mabadiliko ya bei. Mwonekano wa afya huwa muhimu zaidi, si kidogo, nafasi inapozungushwa (looped)."
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "Je, ninaweka LP yangu wakati niki tumia Multiply?",
-          "a": "Ndiyo. Nafasi ya LP inabaki kuwa msingi wa dhamana wakati nafasi ya Multiply iko wazi. Huhitaji kutoka kwenye nafasi ya AMM ili kuunda uwekezaji wenye leverage.\n\nNafasi ya LP bado inaunga mkono deni, hivyo kanuni za dhamana zinatumika, na inaweza kufilisiwa ikiwa akaunti itakosa afya. Watumiaji hufuatilia thamani ya dhamana, deni, leverage na kinga dhidi ya ufilisishaji kwa muda wote ambao mzunguko (loop) uko wazi."
+          "q": "Je, ninabaki na LP yangu ninapotumia Loop?",
+          "a": "Ndiyo. Nafasi ya LP inabaki kuwa msingi wa dhamana wakati nafasi ya Loop iko wazi. Huhitaji kutoka kwenye nafasi ya AMM ili kuunda uwekezaji wenye leverage.\n\nNafasi ya LP bado inaunga mkono deni, hivyo kanuni za dhamana zinatumika, na inaweza kufilisiwa ikiwa akaunti itakosa afya. Watumiaji hufuatilia thamani ya dhamana, deni, leverage na kinga dhidi ya ufilisishaji kwa muda wote ambao mzunguko (loop) uko wazi."
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Watumiaji hufuatilia nini baada ya kufungua nafasi?",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Loop flow, users also see leverage level and unwind controls."
         }
       ]
     }

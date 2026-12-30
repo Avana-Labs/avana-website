@@ -19,9 +19,9 @@
       "developers": "Desenvolvedores",
       "helpCenter": "Central de Ajuda",
       "aaveArfc": "Aave ARFC",
-      "borrow": "Pegar emprestado",
-      "lend": "Emprestar",
-      "multiply": "Multiplicar",
+      "borrow": "Pedir emprestado",
+      "lend": "Ganhar",
+      "multiply": "Loop",
       "about": "Sobre",
       "newsroom": "Redação",
       "brand": "Marca",
@@ -46,9 +46,9 @@
       "highlights": "Destaques",
       "borrowAgainstLp": "Pegar emprestado contra LP",
       "borrowAgainstLpDesc": "Desbloqueie liquidez da exposição LP sem sair da estratégia.",
-      "openMultiply": "Abrir LP multiplicar",
+      "openMultiply": "Abrir um loop de LP",
       "openMultiplyDesc": "Use AMM posições como garantia para exposição gerenciada na piscina.",
-      "lendThroughHub": "Emprestar via o Hub",
+      "lendThroughHub": "Ganhar pelo Hub",
       "lendThroughHubDesc": "Alocar capital com um contexto de execução mais claro.",
       "aboutDesc": "Tese da empresa e do produto por trás de Avana.",
       "followNotes": "Siga as notas do produto",
@@ -209,16 +209,16 @@
       "description": "A Avana Labs cria colateral LP para o Aave V4. O LP Vault, os contratos de avaliação e os contratos de acerto conectam posições Uniswap ao Avana Hub."
     },
     "borrow": {
-      "title": "Pegar emprestado",
+      "title": "Pedir emprestado",
       "description": "Empréstimo contra posições ao vivo LP sem sair do pool. Continue ganhando taxas enquanto libera liquidez em Aave v4."
     },
     "lend": {
-      "title": "Emprestar",
+      "title": "Ganhar",
       "description": "Forneça capital ao Lend Spoke de Avana e ganhe rendimento de mutuários garantidos por LP em Aave v4."
     },
     "multiply": {
-      "title": "Multiplicar",
-      "description": "Amplifique LP a exposição com estratégias de multiplicação gerenciadas apoiadas por posições AMM suportadas."
+      "title": "Loop",
+      "description": "Amplie a exposição LP com estratégias de loop gerenciadas, apoiadas por posições AMM compatíveis."
     },
     "brand": {
       "title": "Marca",
@@ -226,7 +226,7 @@
     },
     "faq": {
       "title": "Perguntas frequentes",
-      "description": "Respostas sobre Avana LP garantias, empréstimos, financiamentos, multiplicação, liquidação e Aave v4 arquitetura."
+      "description": "Respostas sobre colateral LP da Avana, empréstimos tomados e concedidos, loops, liquidação e arquitetura Aave v4."
     },
     "newsroom": {
       "title": "Redação",
@@ -295,12 +295,12 @@
       "cta": "Abrir a rede de testes"
     },
     "lend": {
-      "title": "Emprestar para LP mercados",
+      "title": "Ganhe com mercados LP",
       "subtitle": "Ganhe rendimento de tomadores usando garantia ao vivo LP em Aave v4.",
       "cta": "Abrir a rede de testes"
     },
     "multiply": {
-      "title": "Multiplicar LP exposição",
+      "title": "Exposição LP em loop",
       "subtitle": "Use posições suportadas como garantia para adicionar exposição direcional gerenciada.",
       "cta": "Abrir a rede de testes"
     },

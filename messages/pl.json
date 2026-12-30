@@ -19,9 +19,9 @@
       "developers": "Deweloperzy",
       "helpCenter": "Centrum Pomocy",
       "aaveArfc": "Aave ARFC",
-      "borrow": "Pożyczyć",
-      "lend": "Pożyczyć",
-      "multiply": "Pomnóż",
+      "borrow": "Pożyczaj",
+      "lend": "Zarabiaj",
+      "multiply": "Loop",
       "about": "O",
       "newsroom": "Redakcja",
       "brand": "Marka",
@@ -46,9 +46,9 @@
       "highlights": "Najważniejsze",
       "borrowAgainstLp": "Pożycz przeciwko LP",
       "borrowAgainstLpDesc": "Odblokuj płynność z ekspozycji LP bez opuszczania strategii.",
-      "openMultiply": "Otwórz LP pomnóż",
+      "openMultiply": "Otwórz loop LP",
       "openMultiplyDesc": "Użyj AMM pozycji jako zabezpieczenia dla zarządzanej ekspozycji w puli.",
-      "lendThroughHub": "Pożycz przez Hub",
+      "lendThroughHub": "Zarabiaj przez Hub",
       "lendThroughHubDesc": "Alokuj kapitał z jaśniejszym kontekstem wykonawczym.",
       "aboutDesc": "Teza firmy i produktu stojąca za Avana.",
       "followNotes": "Postępuj zgodnie z uwagami dotyczącymi produktu",
@@ -218,16 +218,16 @@
       "description": "Avana Labs tworzy zabezpieczenie LP dla Aave V4. LP Vault, kontrakty wyceny i kontrakty rozliczeniowe łączą pozycje Uniswap z Avana Hub."
     },
     "borrow": {
-      "title": "Pożyczyć",
+      "title": "Pożyczaj",
       "description": "Pożyczaj w oparciu o aktywne LP pozycje bez wychodzenia z puli. Nadal zarabiaj opłaty, odblokowując płynność na Aave v4."
     },
     "lend": {
-      "title": "Pożyczyć",
+      "title": "Zarabiaj",
       "description": "Dostarcz kapitał do Lend Spoke Avana i zarabiaj zysk od pożyczkobiorców zabezpieczonych przez LP na Aave v4."
     },
     "multiply": {
-      "title": "Pomnóż",
-      "description": "Zwiększ LP ekspozycję przy użyciu zarządzanych strategii mnożenia wspieranych przez obsługiwane AMM pozycje."
+      "title": "Loop",
+      "description": "Zwiększ ekspozycję LP dzięki zarządzanym strategiom loop opartym na obsługiwanych pozycjach AMM."
     },
     "brand": {
       "title": "Marka",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "Najczęściej zadawane pytania",
-      "description": "Odpowiedzi dotyczące Avana LP zabezpieczenia, pożyczania, udzielania pożyczek, mnożenia, likwidacji i Aave v4 architektury."
+      "description": "Odpowiedzi na temat zabezpieczeń LP w Avana, pożyczania, udzielania pożyczek, loopów, likwidacji i architektury Aave v4."
     },
     "newsroom": {
       "title": "Redakcja",
@@ -304,12 +304,12 @@
       "cta": "Otwórz sieć testową"
     },
     "lend": {
-      "title": "Pożyczaj na LP rynków",
+      "title": "Zarabiaj na rynkach LP",
       "subtitle": "Zarabiaj odsetki od pożyczkobiorców wykorzystujących aktywne LP zabezpieczenie na Aave v4.",
       "cta": "Otwórz sieć testową"
     },
     "multiply": {
-      "title": "Pomnóż LP narażenie",
+      "title": "Zwiększ ekspozycję LP z Loop",
       "subtitle": "Użyj obsługiwanych pozycji jako zabezpieczenia, aby dodać zarządzaną ekspozycję kierunkową.",
       "cta": "Otwórz sieć testową"
     },

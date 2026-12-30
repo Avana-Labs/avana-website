@@ -19,9 +19,9 @@
       "developers": "Masu haɓakawa",
       "helpCenter": "Cibiyar Taimako",
       "aaveArfc": "Aave ARFC",
-      "borrow": "Arapa",
-      "lend": "Arziki",
-      "multiply": "Ninka",
+      "borrow": "Aro",
+      "lend": "Samu riba",
+      "multiply": "Loop",
       "about": "Game da",
       "newsroom": "Dakin labarai",
       "brand": "Alamar kasuwanci",
@@ -46,9 +46,9 @@
       "highlights": "Manyan abubuwa",
       "borrowAgainstLp": "A aro da LP",
       "borrowAgainstLpDesc": "Buɗe ruwa daga LP fallasa ba tare da barin dabarar ba.",
-      "openMultiply": "Bude LP ninka",
+      "openMultiply": "Buɗe Loop na LP",
       "openMultiplyDesc": "Yi amfani da AMM matsayi a matsayin jinginar don sarrafa fitowar haɗari a cikin tafki.",
-      "lendThroughHub": "Bada bashi ta hanyar cibiyar",
+      "lendThroughHub": "Samu riba ta Hub",
       "lendThroughHubDesc": "Raba babban jari tare da fahimtar aiwatarwa da ƙari.",
       "aboutDesc": "Ƙungiya da taken samfurin a bayan Avana.",
       "followNotes": "Bi bayanin samfur",
@@ -218,16 +218,16 @@
       "description": "Avana Labs yana gina jinginar LP don Aave V4. LP Vault, kwangilolin ƙimantawa, da kwangilolin sasantawa suna haɗa matsayin Uniswap da Avana Hub."
     },
     "borrow": {
-      "title": "Arapa",
+      "title": "Aro",
       "description": "A aro bisa matsayi na rayuwa LP ba tare da fita daga tafkin ruwa ba. Ci gaba da samun kudin shiga yayin bude ruwa a Aave v4."
     },
     "lend": {
-      "title": "Arziki",
+      "title": "Samu riba",
       "description": "Samar da babban jari ga Lend Spoke na Avana kuma sami riba daga masu bashi da ke goyan bayan LP a kan Aave v4."
     },
     "multiply": {
-      "title": "Ninka",
-      "description": "Kara haske LP da dabaru masu sarrafawa na ninka da ke goyan bayan matsayi AMM da aka tallafa."
+      "title": "Loop",
+      "description": "Ƙara fallasar LP da dabarun Loop masu sarrafuwa waɗanda matsayin AMM da ake tallafawa ke goyon baya."
     },
     "brand": {
       "title": "Alamar kasuwanci",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "Tambayoyin da ake yawan yi",
-      "description": "Amsoshi game da Avana LP jinginar kaya, aro, bayar da aron kudi, ninka, sallama bashin, da Aave v4 gine-gine."
+      "description": "Amsoshi game da jinginar LP ta Avana, aro, ba da rance, Loop, liquidation, da tsarin Aave v4."
     },
     "newsroom": {
       "title": "Dakin labarai",
@@ -304,12 +304,12 @@
       "cta": "Buɗe hanyar sadarwar gwaji"
     },
     "lend": {
-      "title": "Bada rance ga LP kasuwanni",
+      "title": "Samu riba daga kasuwannin LP",
       "subtitle": "Samu ribar daga masu aro ta amfani da jinginar rayuwa LP a Aave v4.",
       "cta": "Buɗe hanyar sadarwar gwaji"
     },
     "multiply": {
-      "title": "Ninka LP fallasa",
+      "title": "Ƙara fallasar LP da Loop",
       "subtitle": "Yi amfani da matsayin da ake tallafawa a matsayin jinginar kuɗi don ƙara tasirin shugabanci mai sarrafawa.",
       "cta": "Buɗe hanyar sadarwar gwaji"
     },

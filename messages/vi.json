@@ -19,9 +19,9 @@
       "developers": "Nhà phát triển",
       "helpCenter": "Trung tâm Trợ giúp",
       "aaveArfc": "Aave ARFC",
-      "borrow": "Mượn",
-      "lend": "Cho mượn",
-      "multiply": "Nhân",
+      "borrow": "Vay",
+      "lend": "Sinh lời",
+      "multiply": "Loop",
       "about": "Giới thiệu",
       "newsroom": "Phòng tin tức",
       "brand": "Thương hiệu",
@@ -46,9 +46,9 @@
       "highlights": "Điểm nổi bật",
       "borrowAgainstLp": "Vay dựa trên LP",
       "borrowAgainstLpDesc": "Mở khóa thanh khoản từ LP tiếp xúc mà không rời khỏi chiến lược.",
-      "openMultiply": "Mở LP nhân",
+      "openMultiply": "Mở loop LP",
       "openMultiplyDesc": "Sử dụng AMM vị trí làm tài sản đảm bảo cho việc tiếp xúc được quản lý trong bể.",
-      "lendThroughHub": "Cho vay qua Trung tâm",
+      "lendThroughHub": "Sinh lời qua Hub",
       "lendThroughHubDesc": "Phân bổ vốn với bối cảnh thực thi rõ ràng hơn.",
       "aboutDesc": "Luận điểm về công ty và sản phẩm đằng sau Avana.",
       "followNotes": "Theo dõi ghi chú sản phẩm",
@@ -218,16 +218,16 @@
       "description": "Avana Labs xây dựng tài sản thế chấp LP cho Aave V4. LP Vault, các hợp đồng định giá và các hợp đồng tất toán kết nối các vị thế Uniswap với Avana Hub."
     },
     "borrow": {
-      "title": "Mượn",
+      "title": "Vay",
       "description": "Vay dựa trên các vị trí LP đang hoạt động mà không rút khỏi quỹ. Tiếp tục kiếm phí trong khi mở khóa thanh khoản trên Aave v4."
     },
     "lend": {
-      "title": "Cho mượn",
+      "title": "Sinh lời",
       "description": "Cung cấp vốn cho Lend Spoke của Avana và kiếm lợi nhuận từ những người vay được đảm bảo bởi LP trên Aave v4."
     },
     "multiply": {
-      "title": "Nhân",
-      "description": "Khuếch đại LP tiếp xúc với các chiến lược nhân quản lý được hỗ trợ bởi các vị trí AMM được hỗ trợ."
+      "title": "Loop",
+      "description": "Khuếch đại mức tiếp xúc LP bằng các chiến lược loop được quản lý, dựa trên các vị thế AMM được hỗ trợ."
     },
     "brand": {
       "title": "Thương hiệu",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "Câu hỏi thường gặp",
-      "description": "Các câu trả lời về Avana LP tài sản đảm bảo, vay mượn, cho vay, nhân lên, thanh lý, và Aave v4 kiến trúc."
+      "description": "Giải đáp về tài sản thế chấp LP của Avana, vay, cho vay, Loop, thanh lý và kiến trúc Aave v4."
     },
     "newsroom": {
       "title": "Phòng tin tức",
@@ -304,12 +304,12 @@
       "cta": "Mở mạng thử nghiệm"
     },
     "lend": {
-      "title": "Cho vay đến LP thị trường",
+      "title": "Sinh lời từ thị trường LP",
       "subtitle": "Kiếm lợi suất từ người vay sử dụng tài sản thế chấp trực tiếp LP trên Aave v4.",
       "cta": "Mở mạng thử nghiệm"
     },
     "multiply": {
-      "title": "Nhân LP phơi sáng",
+      "title": "Loop mức tiếp xúc LP",
       "subtitle": "Sử dụng các vị thế được hỗ trợ làm tài sản đảm bảo để tăng cường tiếp xúc có hướng quản lý.",
       "cta": "Mở mạng thử nghiệm"
     },

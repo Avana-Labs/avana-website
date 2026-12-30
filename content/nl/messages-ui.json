@@ -20,8 +20,8 @@
       "helpCenter": "Helpcentrum",
       "aaveArfc": "Aave ARFC",
       "borrow": "Lenen",
-      "lend": "Lenen",
-      "multiply": "Vermenigvuldigen",
+      "lend": "Rendement",
+      "multiply": "Loop",
       "about": "Over",
       "newsroom": "Nieuwsredactie",
       "brand": "Merk",
@@ -46,9 +46,9 @@
       "highlights": "Hoogtepunten",
       "borrowAgainstLp": "Lenen tegen LP",
       "borrowAgainstLpDesc": "Ontgrendel liquiditeit van LP blootstelling zonder de strategie te verlaten.",
-      "openMultiply": "Open LP vermenigvuldigen",
+      "openMultiply": "Open een LP-loop",
       "openMultiplyDesc": "Gebruik AMM-posities als onderpand voor beheerde exposure in de pool.",
-      "lendThroughHub": "Uitlenen via de Hub",
+      "lendThroughHub": "Rendement via de Hub",
       "lendThroughHubDesc": "Wijs kapitaal toe met een duidelijkere uitvoeringscontext.",
       "aboutDesc": "Bedrijfs- en productthesis achter Avana.",
       "followNotes": "Volg de productnotities",
@@ -213,12 +213,12 @@
       "description": "Leen tegen live LP posities zonder het pool te verlaten. Blijf vergoedingen verdienen terwijl je liquiditeit ontgrendelt op Aave v4."
     },
     "lend": {
-      "title": "Lenen",
+      "title": "Rendement",
       "description": "Lever kapitaal aan Avana's Lend Spoke en verdien rendement van LP-ondersteunde leners op Aave v4."
     },
     "multiply": {
-      "title": "Vermenigvuldigen",
-      "description": "Vergroot LP blootstelling met beheerde vermenigvuldigingsstrategieën ondersteund door ondersteunde AMM posities."
+      "title": "Loop",
+      "description": "Vergroot je LP-exposure met beheerde loopstrategieën, gedekt door ondersteunde AMM-posities."
     },
     "brand": {
       "title": "Merk",
@@ -226,7 +226,7 @@
     },
     "faq": {
       "title": "Veelgestelde vragen",
-      "description": "Antwoorden over Avana LP onderpand, lenen, uitlenen, vermenigvuldigen, liquidatie en Aave v4 architectuur."
+      "description": "Antwoorden over Avana LP-onderpand, lenen, uitlenen, loops, liquidatie en de Aave v4-architectuur."
     },
     "newsroom": {
       "title": "Nieuwsredactie",
@@ -295,12 +295,12 @@
       "cta": "Testnet openen"
     },
     "lend": {
-      "title": "Uitlenen aan LP markten",
+      "title": "Rendement uit LP-markten",
       "subtitle": "Verdien rendement van leners met gebruik van live LP onderpand op Aave v4.",
       "cta": "Testnet openen"
     },
     "multiply": {
-      "title": "Vermenigvuldig LP belichting",
+      "title": "LP-exposure vergroten met Loop",
       "subtitle": "Gebruik ondersteunde posities als onderpand om beheerde directionele blootstelling toe te voegen.",
       "cta": "Testnet openen"
     },

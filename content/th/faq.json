@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "ตลาด Multiply",
+      "name": "ตลาด Loop",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "Avana Multiply คืออะไร?",
-          "a": "Multiply เป็นขั้นตอนใน sandbox สาธารณะของ Avana ที่ app.avana.cc ในขั้นตอนเดียว ระบบจะกู้โดยใช้หลักประกัน LP และนำเงินที่กู้ไปลงทุนซ้ำเพื่อเพิ่ม exposure sandbox ใช้สินทรัพย์จำลองและไม่ทำธุรกรรมบนเชน\n\nMultiply ไม่ได้เป็นส่วนหนึ่งของตลาด Aave V4 ของ Avana ซึ่งครอบคลุมการกู้โดยใช้โพซิชัน Uniswap v3 บน Ethereum และโพซิชัน Aerodrome Slipstream บน Base"
+          "q": "Avana Loop คืออะไร?",
+          "a": "Loop เป็นขั้นตอนใน sandbox สาธารณะของ Avana ที่ app.avana.cc ในขั้นตอนเดียว ระบบจะกู้โดยใช้หลักประกัน LP และนำเงินที่กู้ไปลงทุนซ้ำเพื่อเพิ่ม exposure sandbox ใช้สินทรัพย์จำลองและไม่ทำธุรกรรมบนเชน\n\nLoop ไม่ได้เป็นส่วนหนึ่งของตลาด Aave V4 ของ Avana ซึ่งครอบคลุมการกู้โดยใช้โพซิชัน Uniswap v3 บน Ethereum และโพซิชัน Aerodrome Slipstream บน Base"
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "การคูณแตกต่างจากการยืมอย่างไร?",
-          "a": "การกู้ยืมให้สินทรัพย์ที่คุณใช้ได้โดยตรงตราบที่บัญชียังมีสุขภาพดี Multiply ใช้กำลังการกู้ที่หนุนด้วย LP ภายในกลยุทธ์ที่มีการจัดการ เงินทุนที่กู้มาจะนำไปสร้างฐานะความเสี่ยงที่ได้รับอนุมัติและติดตามเป็นโพซิชันเดียว\n\nMultiply เพิ่มเลเวอเรจ เลเวอเรจเพิ่มประสิทธิภาพของเงินทุนและผลตอบแทนที่อาจได้รับ แต่ก็เพิ่มความเสี่ยงขาลง ความเสี่ยงการลิควิเดต และความอ่อนไหวต่อการเคลื่อนไหวของราคาด้วย เมื่อโพซิชันมีการวนกู้ (loop) การติดตามสุขภาพบัญชียิ่งมีความสำคัญมากขึ้น"
+          "q": "Loop แตกต่างจากการกู้ยืมอย่างไร?",
+          "a": "การกู้ยืมให้สินทรัพย์ที่คุณใช้ได้โดยตรงตราบที่บัญชียังมีสุขภาพดี Loop ใช้กำลังการกู้ที่หนุนด้วย LP ภายในกลยุทธ์ที่มีการจัดการ เงินทุนที่กู้มาจะนำไปสร้างฐานะความเสี่ยงที่ได้รับอนุมัติและติดตามเป็นโพซิชันเดียว\n\nLoop เพิ่มเลเวอเรจ เลเวอเรจเพิ่มประสิทธิภาพของเงินทุนและผลตอบแทนที่อาจได้รับ แต่ก็เพิ่มความเสี่ยงขาลง ความเสี่ยงการลิควิเดต และความอ่อนไหวต่อการเคลื่อนไหวของราคาด้วย เมื่อโพซิชันมีการวนกู้ (loop) การติดตามสุขภาพบัญชียิ่งมีความสำคัญมากขึ้น"
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "ฉันเก็บ LP ของฉันไว้ได้ไหมในขณะที่ใช้ Multiply?",
-          "a": "ใช่ โพซิชัน LP ยังคงเป็นฐานหลักประกันขณะที่โพซิชัน Multiply เปิดอยู่ คุณไม่จำเป็นต้องออกจากโพซิชัน AMM เพื่อสร้างฐานะความเสี่ยงแบบมีเลเวอเรจ\n\nโพซิชัน LP ยังคงหนุนหนี้ ดังนั้นกฎหลักประกันจึงมีผลบังคับ และโพซิชันอาจถูกลิควิเดตได้หากบัญชีไม่มีสุขภาพดี ผู้ใช้ต้องติดตามมูลค่าหลักประกัน หนี้ เลเวอเรจ และกันชนก่อนการลิควิเดตตลอดเวลาที่ loop ยังเปิดอยู่"
+          "q": "ฉันยังเก็บ LP ไว้ได้ไหมขณะใช้ Loop?",
+          "a": "ใช่ โพซิชัน LP ยังคงเป็นฐานหลักประกันขณะที่โพซิชัน Loop เปิดอยู่ คุณไม่จำเป็นต้องออกจากโพซิชัน AMM เพื่อสร้างฐานะความเสี่ยงแบบมีเลเวอเรจ\n\nโพซิชัน LP ยังคงหนุนหนี้ ดังนั้นกฎหลักประกันจึงมีผลบังคับ และโพซิชันอาจถูกลิควิเดตได้หากบัญชีไม่มีสุขภาพดี ผู้ใช้ต้องติดตามมูลค่าหลักประกัน หนี้ เลเวอเรจ และกันชนก่อนการลิควิเดตตลอดเวลาที่ loop ยังเปิดอยู่"
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "ผู้ใช้เฝ้าติดตามอะไรหลังจากเปิดสถานะ?",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Loop flow, users also see leverage level and unwind controls."
         }
       ]
     }

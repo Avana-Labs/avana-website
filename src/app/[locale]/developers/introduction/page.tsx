@@ -155,7 +155,7 @@ export default async function IntroductionPage({ params }: LocaleParamsProps) {
           </div>
           <h3 className="mt-6 mb-2 type-doc-subsection-title">Not included</h3>
           <ul className="list-disc space-y-2 ps-5 type-doc-body">
-            <li>No Invest Spoke, Multiply or leveraged-LP loop.</li>
+            <li>No Invest Spoke and no Loop (leveraged LP loops).</li>
             <li>No borrower allowlist, no minimum debt and no daily borrow limit; exposure is limited by caps.</li>
             <li>No function that moves an account to a new proxy, no off-chain signature or permit flows, and no native ETH payouts.</li>
             <li>No conversion of liquidation proceeds through a route that settles outside the liquidation transaction.</li>
