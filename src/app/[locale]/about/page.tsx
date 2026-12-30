@@ -70,14 +70,15 @@ export default async function AboutPage({ params }: LocaleParamsProps) {
             </h1>
           </div>
 
-          <div className="relative mt-10 aspect-[1630/965] w-full overflow-hidden lg:mt-14">
+          <div className="relative mt-10 aspect-[1524/949] w-full lg:mt-14">
             <Image
               src="/avana-pool-hero.webp"
               alt="Avana about hero image"
               fill
               priority
-              sizes="(min-width: 1024px) 1024px, 100vw"
-              className="object-cover"
+              quality={85}
+              sizes="(min-width: 1280px) 1216px, 100vw"
+              className="object-contain"
             />
           </div>
 
