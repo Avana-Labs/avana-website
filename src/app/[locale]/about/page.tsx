@@ -59,13 +59,13 @@ export default async function AboutPage({ params }: LocaleParamsProps) {
         <div className="site-content-shell">
           <div className="mx-auto text-center">
             <h1
-              aria-label={`Introducing ${SITE_NAME}: The lending market for AMM liquidity.`}
+              aria-label={`Introducing ${SITE_NAME}: The lending network for AMM liquidity.`}
               className="type-display-title text-foreground"
             >
               <span>{`Introducing ${SITE_NAME}:`}</span>
               <br />
               <span className="text-brand">
-                The lending market for AMM liquidity.
+                The lending network for AMM liquidity.
               </span>
             </h1>
           </div>
@@ -84,7 +84,7 @@ export default async function AboutPage({ params }: LocaleParamsProps) {
 
           <div className="mx-auto mt-10 max-w-3xl space-y-8 lg:mt-14">
             <SectionLead variant="body">
-              Avana is building the lending market for AMM liquidity on Aave V4. Our mission is to make AMM liquidity
+              Avana is building the lending network for AMM liquidity on Aave V4. Our mission is to make AMM liquidity
               positions usable as collateral across DeFi.
             </SectionLead>
             <p className="type-body-copy">
