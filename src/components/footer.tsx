@@ -102,7 +102,7 @@ export default async function Footer(): Promise<React.JSX.Element> {
   return (
     <footer className="w-full">
       <div className="h-px w-full bg-border" aria-hidden="true" />
-      <div className="site-content-shell pt-12 pb-6">
+      <div className="site-content-shell pt-12 pb-6 lg:max-w-[76rem]!">
         <div className="grid gap-x-8 gap-y-12 lg:grid-cols-[minmax(16rem,1.2fr)_minmax(0,1fr)] lg:gap-x-8 xl:gap-x-10">
           <div className="space-y-5 lg:max-w-sm lg:justify-self-start">
             <Link
