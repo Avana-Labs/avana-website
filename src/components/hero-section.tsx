@@ -426,7 +426,7 @@ function HeroSectionBody(locale: AppLocale, spokeLabel: (pool: HomepagePool) => 
                                     metrics: [
                                       { label: "Pool depth", value: "Deep", level: 90, color: "#10b981" },
                                       { label: "Volatility", value: "Low", level: 25, color: "#6ee7b7" },
-                                      { label: "Oracle quality", value: "98 / 100", level: 98, color: "#6366f1" },
+                                      { label: "Oracle quality", value: "98 / 100", level: 98, color: "#978EFF" },
                                     ],
                                   },
                                   {
@@ -438,7 +438,7 @@ function HeroSectionBody(locale: AppLocale, spokeLabel: (pool: HomepagePool) => 
                                     metrics: [
                                       { label: "Pool depth", value: "Medium", level: 60, color: "#f59e0b" },
                                       { label: "Volatility", value: "Med", level: 50, color: "#fb923c" },
-                                      { label: "Oracle quality", value: "95 / 100", level: 95, color: "#6366f1" },
+                                      { label: "Oracle quality", value: "95 / 100", level: 95, color: "#978EFF" },
                                     ],
                                   },
                                   {
@@ -450,7 +450,7 @@ function HeroSectionBody(locale: AppLocale, spokeLabel: (pool: HomepagePool) => 
                                     metrics: [
                                       { label: "Pool depth", value: "Shallow", level: 35, color: "#f43f5e" },
                                       { label: "Volatility", value: "High", level: 78, color: "#ef4444" },
-                                      { label: "Oracle quality", value: "88 / 100", level: 88, color: "#6366f1" },
+                                      { label: "Oracle quality", value: "88 / 100", level: 88, color: "#978EFF" },
                                     ],
                                   },
                                   {
@@ -462,7 +462,7 @@ function HeroSectionBody(locale: AppLocale, spokeLabel: (pool: HomepagePool) => 
                                     metrics: [
                                       { label: "Pool depth", value: "Deep", level: 90, color: "#10b981" },
                                       { label: "Volatility", value: "Low", level: 25, color: "#6ee7b7" },
-                                      { label: "Oracle quality", value: "98 / 100", level: 98, color: "#6366f1" },
+                                      { label: "Oracle quality", value: "98 / 100", level: 98, color: "#978EFF" },
                                     ],
                                   },
                                 ].map((item, i) => (

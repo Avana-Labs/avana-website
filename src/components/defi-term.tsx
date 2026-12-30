@@ -69,7 +69,7 @@ export function DeFiTerm({ term, children, className = "" }: DeFiTermProps) {
   return (
     <span
       title={definition}
-      className={`border-b border-dotted border-gray-400 cursor-help hover:border-blue-500 hover:text-blue-600 transition-colors ${className}`}
+      className={`border-b border-dotted border-gray-400 cursor-help hover:border-foreground hover:text-foreground transition-colors ${className}`}
     >
       {children}
     </span>
