@@ -9,7 +9,7 @@ const APP_URL = "https://app.avana.cc"
 
 /** The app's two networks; `?network=` opens the app straight into one. */
 export const APP_NETWORK_LINKS = [
-  { id: "sandbox", label: "Sandbox", href: `${APP_URL}/?network=sandbox` },
+  { id: "sandbox", label: "Practice Mode", href: `${APP_URL}/?network=sandbox` },
   { id: "ethereum-sepolia", label: "Ethereum Sepolia", href: `${APP_URL}/?network=ethereum-sepolia` },
 ] as const
 
