@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "Aro",
       "lend": "Samu riba",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "Game da",
       "newsroom": "Dakin labarai",
       "brand": "Alamar kasuwanci",
@@ -46,7 +46,7 @@
       "highlights": "Manyan abubuwa",
       "borrowAgainstLp": "A aro da LP",
       "borrowAgainstLpDesc": "Buɗe ruwa daga LP fallasa ba tare da barin dabarar ba.",
-      "openMultiply": "Buɗe Loop na LP",
+      "openMultiply": "Buɗe matsayin LP mai lefaris",
       "openMultiplyDesc": "Yi amfani da AMM matsayi a matsayin jinginar don sarrafa fitowar haɗari a cikin tafki.",
       "lendThroughHub": "Samu riba ta Hub",
       "lendThroughHubDesc": "Raba babban jari tare da fahimtar aiwatarwa da ƙari.",
@@ -226,8 +226,8 @@
       "description": "Samar da babban jari ga Lend Spoke na Avana kuma sami riba daga masu bashi da ke goyan bayan LP a kan Aave v4."
     },
     "multiply": {
-      "title": "Loop",
-      "description": "Ƙara fallasar LP da dabarun Loop masu sarrafuwa waɗanda matsayin AMM da ake tallafawa ke goyon baya."
+      "title": "Leverage",
+      "description": "Ƙara fallasar LP da dabarun lefaris masu sarrafuwa waɗanda matsayin AMM da ake tallafawa ke goyon baya."
     },
     "brand": {
       "title": "Alamar kasuwanci",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "Tambayoyin da ake yawan yi",
-      "description": "Amsoshi game da jinginar LP ta Avana, aro, ba da rance, Loop, liquidation, da tsarin Aave v4."
+      "description": "Amsoshi game da jinginar LP ta Avana, aro, ba da rance, lefaris, liquidation, da tsarin Aave v4."
     },
     "newsroom": {
       "title": "Dakin labarai",
@@ -309,7 +309,7 @@
       "cta": "Buɗe hanyar sadarwar gwaji"
     },
     "multiply": {
-      "title": "Ƙara fallasar LP da Loop",
+      "title": "Ƙara fallasar LP da Leverage",
       "subtitle": "Yi amfani da matsayin da ake tallafawa a matsayin jinginar kuɗi don ƙara tasirin shugabanci mai sarrafawa.",
       "cta": "Buɗe hanyar sadarwar gwaji"
     },

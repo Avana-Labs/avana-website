@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Thị trường Loop",
+      "name": "Thị trường Leverage",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "Avana Loop là gì?",
-          "a": "Loop là một quy trình trong sandbox công khai của Avana tại app.avana.cc. Trong một quy trình làm việc, nó vay dựa trên tài sản thế chấp LP và tái đầu tư số tiền vay để tăng mức độ rủi ro. Sandbox sử dụng tài sản mô phỏng và không thực hiện giao dịch onchain nào.\n\nLoop không phải là một phần của các thị trường Aave V4 của Avana, vốn chỉ bao gồm việc vay dựa trên các vị thế Uniswap v3 trên Ethereum và các vị thế Aerodrome Slipstream trên Base."
+          "q": "Avana Leverage là gì?",
+          "a": "Leverage là một quy trình trong sandbox công khai của Avana tại app.avana.cc. Trong một quy trình làm việc, nó vay dựa trên tài sản thế chấp LP và tái đầu tư số tiền vay để tăng mức độ rủi ro. Sandbox sử dụng tài sản mô phỏng và không thực hiện giao dịch onchain nào.\n\nLeverage không phải là một phần của các thị trường Aave V4 của Avana, vốn chỉ bao gồm việc vay dựa trên các vị thế Uniswap v3 trên Ethereum và các vị thế Aerodrome Slipstream trên Base."
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "Loop khác vay như thế nào?",
-          "a": "Việc vay mang lại cho bạn tài sản có thể sử dụng trực tiếp trong khi tài khoản vẫn khỏe mạnh. Loop sử dụng sức vay được bảo đảm bằng LP bên trong một chiến lược được quản lý. Vốn vay được đưa vào mức độ tiếp xúc đã được phê duyệt và được theo dõi như một vị thế duy nhất.\n\nLoop bổ sung đòn bẩy. Đòn bẩy làm tăng hiệu quả sử dụng vốn và lợi nhuận tiềm năng, nhưng cũng làm tăng rủi ro giảm giá, rủi ro thanh lý và độ nhạy với biến động giá. Khi một vị thế được lặp đòn bẩy, việc theo dõi tình trạng sức khỏe càng trở nên quan trọng hơn."
+          "q": "Leverage khác vay như thế nào?",
+          "a": "Việc vay mang lại cho bạn tài sản có thể sử dụng trực tiếp trong khi tài khoản vẫn khỏe mạnh. Leverage sử dụng sức vay được bảo đảm bằng LP bên trong một chiến lược được quản lý. Vốn vay được đưa vào mức độ tiếp xúc đã được phê duyệt và được theo dõi như một vị thế duy nhất.\n\nLeverage thêm nợ vào vị thế. Điều này làm tăng hiệu quả sử dụng vốn và lợi nhuận tiềm năng, nhưng cũng làm tăng rủi ro giảm giá, rủi ro thanh lý và độ nhạy với biến động giá. Khi một vị thế dùng đòn bẩy, việc theo dõi tình trạng sức khỏe càng trở nên quan trọng hơn."
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "Tôi có giữ được LP khi sử dụng Loop không?",
-          "a": "Có. Vị thế LP vẫn là nền tảng tài sản thế chấp trong khi vị thế Loop đang mở. Bạn không cần thoát vị thế AMM để tạo mức độ tiếp xúc có đòn bẩy.\n\nVị thế LP vẫn bảo đảm cho khoản nợ, nên các quy tắc tài sản thế chấp được áp dụng, và vị thế có thể bị thanh lý nếu tài khoản không còn khỏe mạnh. Người dùng theo dõi giá trị tài sản thế chấp, khoản nợ, đòn bẩy và vùng đệm thanh lý trong suốt thời gian vòng lặp còn mở."
+          "q": "Tôi có giữ được LP khi sử dụng Leverage không?",
+          "a": "Có. Vị thế LP vẫn là nền tảng tài sản thế chấp trong khi vị thế Leverage đang mở. Bạn không cần thoát vị thế AMM để tạo mức độ tiếp xúc có đòn bẩy.\n\nVị thế LP vẫn bảo đảm cho khoản nợ, nên các quy tắc tài sản thế chấp được áp dụng, và vị thế có thể bị thanh lý nếu tài khoản không còn khỏe mạnh. Người dùng theo dõi giá trị tài sản thế chấp, khoản nợ, đòn bẩy và vùng đệm thanh lý trong suốt thời gian vị thế còn mở."
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Người dùng theo dõi gì sau khi mở vị thế?",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Loop flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Leverage flow, users also see leverage level and unwind controls."
         }
       ]
     }

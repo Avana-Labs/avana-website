@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "Lenen",
       "lend": "Rendement",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "Over",
       "newsroom": "Nieuwsredactie",
       "brand": "Merk",
@@ -46,7 +46,7 @@
       "highlights": "Hoogtepunten",
       "borrowAgainstLp": "Lenen tegen LP",
       "borrowAgainstLpDesc": "Ontgrendel liquiditeit van LP blootstelling zonder de strategie te verlaten.",
-      "openMultiply": "Open een LP-loop",
+      "openMultiply": "Open een LP-positie met hefboom",
       "openMultiplyDesc": "Gebruik AMM-posities als onderpand voor beheerde exposure in de pool.",
       "lendThroughHub": "Rendement via de Hub",
       "lendThroughHubDesc": "Wijs kapitaal toe met een duidelijkere uitvoeringscontext.",
@@ -226,8 +226,8 @@
       "description": "Lever kapitaal aan Avana's Lend Spoke en verdien rendement van LP-ondersteunde leners op Aave v4."
     },
     "multiply": {
-      "title": "Loop",
-      "description": "Vergroot je LP-exposure met beheerde loopstrategieën, gedekt door ondersteunde AMM-posities."
+      "title": "Leverage",
+      "description": "Vergroot je LP-exposure met beheerde hefboomstrategieën, gedekt door ondersteunde AMM-posities."
     },
     "brand": {
       "title": "Merk",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "Veelgestelde vragen",
-      "description": "Antwoorden over Avana LP-onderpand, lenen, uitlenen, loops, liquidatie en de Aave v4-architectuur."
+      "description": "Antwoorden over Avana LP-onderpand, lenen, uitlenen, hefboom, liquidatie en de Aave v4-architectuur."
     },
     "newsroom": {
       "title": "Nieuwsredactie",
@@ -309,7 +309,7 @@
       "cta": "Testnet openen"
     },
     "multiply": {
-      "title": "LP-exposure vergroten met Loop",
+      "title": "LP-exposure vergroten met Leverage",
       "subtitle": "Gebruik ondersteunde posities als onderpand om beheerde directionele blootstelling toe te voegen.",
       "cta": "Testnet openen"
     },

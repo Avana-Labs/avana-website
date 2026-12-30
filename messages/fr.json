@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "Emprunter",
       "lend": "Rendement",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "À propos",
       "newsroom": "Salle de rédaction",
       "brand": "Marque",
@@ -46,7 +46,7 @@
       "highlights": "Points forts",
       "borrowAgainstLp": "Emprunter contre LP",
       "borrowAgainstLpDesc": "Débloquez la liquidité de l'exposition LP sans quitter la stratégie.",
-      "openMultiply": "Ouvrir un loop LP",
+      "openMultiply": "Ouvrir une position LP à effet de levier",
       "openMultiplyDesc": "Utilisez des positions AMM comme collatéral pour une exposition gérée dans le pool.",
       "lendThroughHub": "Rendement via le Hub",
       "lendThroughHubDesc": "Allouer le capital avec un contexte d'exécution plus clair.",
@@ -226,8 +226,8 @@
       "description": "Fournissez du capital à Lend Spoke de Avana et gagnez un rendement des emprunteurs soutenus par LP sur Aave v4."
     },
     "multiply": {
-      "title": "Loop",
-      "description": "Amplifiez votre exposition LP avec des stratégies de loop gérées, adossées à des positions AMM prises en charge."
+      "title": "Leverage",
+      "description": "Amplifiez votre exposition LP avec des stratégies de levier gérées, adossées à des positions AMM prises en charge."
     },
     "brand": {
       "title": "Marque",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "Questions fréquentes",
-      "description": "Réponses sur les garanties LP d'Avana, l'emprunt, le prêt, les loops, la liquidation et l'architecture Aave v4."
+      "description": "Réponses sur les garanties LP d'Avana, l'emprunt, le prêt, l'effet de levier, la liquidation et l'architecture Aave v4."
     },
     "newsroom": {
       "title": "Salle de rédaction",
@@ -309,7 +309,7 @@
       "cta": "Ouvrir le réseau de test"
     },
     "multiply": {
-      "title": "Exposition LP en loop",
+      "title": "Exposition LP avec Leverage",
       "subtitle": "Utilisez des positions prises en charge comme garantie pour ajouter une exposition directionnelle gérée.",
       "cta": "Ouvrir le réseau de test"
     },

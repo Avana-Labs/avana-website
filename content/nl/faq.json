@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Loop-markten",
+      "name": "Leverage-markten",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "Wat is Avana Loop?",
-          "a": "Loop is een flow in de openbare sandbox van Avana op app.avana.cc. In één workflow leent het tegen LP-onderpand en herinvesteert het de geleende middelen om de blootstelling te vergroten. De sandbox gebruikt gesimuleerde assets en voert geen onchain transacties uit.\n\nLoop maakt geen deel uit van de Aave V4-markten van Avana, die lenen tegen Uniswap v3-posities op Ethereum en Aerodrome Slipstream-posities op Base omvatten."
+          "q": "Wat is Avana Leverage?",
+          "a": "Leverage is een flow in de openbare sandbox van Avana op app.avana.cc. In één workflow leent het tegen LP-onderpand en herinvesteert het de geleende middelen om de blootstelling te vergroten. De sandbox gebruikt gesimuleerde assets en voert geen onchain transacties uit.\n\nLeverage maakt geen deel uit van de Aave V4-markten van Avana, die lenen tegen Uniswap v3-posities op Ethereum en Aerodrome Slipstream-posities op Base omvatten."
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "Hoe verschilt Loop van lenen?",
-          "a": "Lenen levert u assets op die u direct kunt gebruiken zolang het account gezond blijft. Loop gebruikt door LP gedekte leenkracht binnen een beheerde strategie. Het geleende kapitaal gaat naar goedgekeurde blootstelling en wordt als één positie gevolgd.\n\nLoop voegt hefboom toe. Hefboom verhoogt de kapitaalefficiëntie en het mogelijke rendement, maar ook het neerwaartse risico, het liquidatierisico en de gevoeligheid voor prijsbewegingen. Het gezondheidsoverzicht wordt belangrijker, niet minder belangrijk, wanneer een positie wordt geloopt."
+          "q": "Hoe verschilt Leverage van lenen?",
+          "a": "Lenen levert u assets op die u direct kunt gebruiken zolang het account gezond blijft. Leverage gebruikt door LP gedekte leenkracht binnen een beheerde strategie. Het geleende kapitaal gaat naar goedgekeurde blootstelling en wordt als één positie gevolgd.\n\nLeverage voegt schuld toe aan de positie. Dat verhoogt de kapitaalefficiëntie en het mogelijke rendement, maar ook het neerwaartse risico, het liquidatierisico en de gevoeligheid voor prijsbewegingen. Het gezondheidsoverzicht wordt belangrijker, niet minder belangrijk, wanneer een positie een hefboom heeft."
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "Behoud ik mijn LP terwijl ik Loop gebruik?",
-          "a": "Ja. De LP-positie blijft de onderpandbasis zolang de Loop-positie open is. U hoeft de AMM-positie niet te verlaten om blootstelling met hefboom op te bouwen.\n\nDe LP-positie dekt nog steeds schuld, dus de onderpandregels zijn van toepassing en de positie kan worden geliquideerd als het account ongezond wordt. Gebruikers monitoren onderpandwaarde, schuld, hefboom en liquidatiebuffer zolang de loop open is."
+          "q": "Behoud ik mijn LP terwijl ik Leverage gebruik?",
+          "a": "Ja. De LP-positie blijft de onderpandbasis zolang de Leverage-positie open is. U hoeft de AMM-positie niet te verlaten om blootstelling met hefboom op te bouwen.\n\nDe LP-positie dekt nog steeds schuld, dus de onderpandregels zijn van toepassing en de positie kan worden geliquideerd als het account ongezond wordt. Gebruikers monitoren onderpandwaarde, schuld, hefboom en liquidatiebuffer zolang de positie open is."
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Wat monitoren gebruikers nadat ze een positie hebben geopend?",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Loop flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Leverage flow, users also see leverage level and unwind controls."
         }
       ]
     }

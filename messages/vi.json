@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "Vay",
       "lend": "Sinh lời",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "Giới thiệu",
       "newsroom": "Phòng tin tức",
       "brand": "Thương hiệu",
@@ -46,7 +46,7 @@
       "highlights": "Điểm nổi bật",
       "borrowAgainstLp": "Vay dựa trên LP",
       "borrowAgainstLpDesc": "Mở khóa thanh khoản từ LP tiếp xúc mà không rời khỏi chiến lược.",
-      "openMultiply": "Mở loop LP",
+      "openMultiply": "Mở vị thế LP đòn bẩy",
       "openMultiplyDesc": "Sử dụng AMM vị trí làm tài sản đảm bảo cho việc tiếp xúc được quản lý trong bể.",
       "lendThroughHub": "Sinh lời qua Hub",
       "lendThroughHubDesc": "Phân bổ vốn với bối cảnh thực thi rõ ràng hơn.",
@@ -226,8 +226,8 @@
       "description": "Cung cấp vốn cho Lend Spoke của Avana và kiếm lợi nhuận từ những người vay được đảm bảo bởi LP trên Aave v4."
     },
     "multiply": {
-      "title": "Loop",
-      "description": "Khuếch đại mức tiếp xúc LP bằng các chiến lược loop được quản lý, dựa trên các vị thế AMM được hỗ trợ."
+      "title": "Leverage",
+      "description": "Khuếch đại mức tiếp xúc LP bằng các chiến lược đòn bẩy được quản lý, dựa trên các vị thế AMM được hỗ trợ."
     },
     "brand": {
       "title": "Thương hiệu",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "Câu hỏi thường gặp",
-      "description": "Giải đáp về tài sản thế chấp LP của Avana, vay, cho vay, Loop, thanh lý và kiến trúc Aave v4."
+      "description": "Giải đáp về tài sản thế chấp LP của Avana, vay, cho vay, đòn bẩy, thanh lý và kiến trúc Aave v4."
     },
     "newsroom": {
       "title": "Phòng tin tức",
@@ -309,7 +309,7 @@
       "cta": "Mở mạng thử nghiệm"
     },
     "multiply": {
-      "title": "Loop mức tiếp xúc LP",
+      "title": "Tăng mức tiếp xúc LP với Leverage",
       "subtitle": "Sử dụng các vị thế được hỗ trợ làm tài sản đảm bảo để tăng cường tiếp xúc có hướng quản lý.",
       "cta": "Mở mạng thử nghiệm"
     },

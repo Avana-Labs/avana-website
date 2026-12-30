@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "Préstamo",
       "lend": "Ganar",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "Acerca de",
       "newsroom": "Sala de prensa",
       "brand": "Marca",
@@ -46,7 +46,7 @@
       "highlights": "Destacados",
       "borrowAgainstLp": "Pedir prestado contra LP",
       "borrowAgainstLpDesc": "Desbloquea liquidez de la exposición LP sin salir de la estrategia.",
-      "openMultiply": "Abrir un loop de LP",
+      "openMultiply": "Abrir una posición LP apalancada",
       "openMultiplyDesc": "Utilice AMM posiciones como garantía para la exposición gestionada en la piscina.",
       "lendThroughHub": "Ganar a través del Hub",
       "lendThroughHubDesc": "Asignar capital con un contexto de ejecución más claro.",
@@ -226,8 +226,8 @@
       "description": "Proporciona capital al Lend Spoke de Avana y gana rendimiento de los prestatarios respaldados por LP en Aave v4."
     },
     "multiply": {
-      "title": "Loop",
-      "description": "Amplifica la exposición LP con estrategias de loop gestionadas, respaldadas por posiciones AMM compatibles."
+      "title": "Leverage",
+      "description": "Amplifica la exposición LP con estrategias de apalancamiento gestionadas, respaldadas por posiciones AMM compatibles."
     },
     "brand": {
       "title": "Marca",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "Preguntas frecuentes",
-      "description": "Respuestas sobre el colateral LP de Avana, préstamos, financiación, loops, liquidación y la arquitectura de Aave v4."
+      "description": "Respuestas sobre el colateral LP de Avana, préstamos, financiación, apalancamiento, liquidación y la arquitectura de Aave v4."
     },
     "newsroom": {
       "title": "Sala de prensa",
@@ -309,7 +309,7 @@
       "cta": "Abrir la red de pruebas"
     },
     "multiply": {
-      "title": "Haz loop de tu exposición LP",
+      "title": "Apalanca tu exposición LP",
       "subtitle": "Utilice posiciones respaldadas como garantía para agregar exposición direccional gestionada.",
       "cta": "Abrir la red de pruebas"
     },

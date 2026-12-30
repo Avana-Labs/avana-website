@@ -37,7 +37,7 @@ test("Avana purple controls keep white text", () => {
   const files = [
     "src/app/[locale]/brand/page.tsx",
     "src/app/[locale]/earn/page.tsx",
-    "src/app/[locale]/loop/multiply-content.tsx",
+    "src/app/[locale]/leverage/multiply-content.tsx",
     "src/app/[locale]/newsroom/blog-index.tsx",
     "src/app/[locale]/not-found.tsx",
     "src/app/[locale]/page.tsx",

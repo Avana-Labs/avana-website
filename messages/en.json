@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "Borrow",
       "lend": "Earn",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "About",
       "newsroom": "Newsroom",
       "brand": "Brand",
@@ -46,7 +46,7 @@
       "highlights": "Highlights",
       "borrowAgainstLp": "Borrow against LP",
       "borrowAgainstLpDesc": "Unlock liquidity from LP exposure without leaving the strategy.",
-      "openMultiply": "Open an LP loop",
+      "openMultiply": "Open a leveraged LP position",
       "openMultiplyDesc": "Use AMM positions as collateral for managed exposure in-pool.",
       "lendThroughHub": "Earn via the Hub",
       "lendThroughHubDesc": "Allocate capital with clearer execution context.",
@@ -226,8 +226,8 @@
       "description": "Supply capital to Avana's Lend Spoke and earn yield from LP-backed borrowers on Aave v4."
     },
     "multiply": {
-      "title": "Loop",
-      "description": "Amplify LP exposure with managed loop strategies backed by supported AMM positions."
+      "title": "Leverage",
+      "description": "Amplify LP exposure with managed leverage strategies backed by supported AMM positions."
     },
     "brand": {
       "title": "Brand",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "FAQ",
-      "description": "Answers about Avana LP collateral, borrowing, lending, looping, liquidation, and Aave v4 architecture."
+      "description": "Answers about Avana LP collateral, borrowing, lending, leverage, liquidation, and Aave v4 architecture."
     },
     "newsroom": {
       "title": "Newsroom",
@@ -309,7 +309,7 @@
       "cta": "Launch Testnet"
     },
     "multiply": {
-      "title": "Loop LP exposure",
+      "title": "Leverage LP exposure",
       "subtitle": "Use supported positions as collateral to add managed directional exposure.",
       "cta": "Launch Testnet"
     },

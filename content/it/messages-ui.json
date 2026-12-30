@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "Prestito",
       "lend": "Guadagna",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "Informazioni",
       "newsroom": "Redazione",
       "brand": "Marca",
@@ -46,7 +46,7 @@
       "highlights": "Punti salienti",
       "borrowAgainstLp": "Prendere in prestito contro LP",
       "borrowAgainstLpDesc": "Sblocca liquidità dall'esposizione LP senza abbandonare la strategia.",
-      "openMultiply": "Apri un loop LP",
+      "openMultiply": "Apri una posizione LP con leva",
       "openMultiplyDesc": "Usa AMM posizioni come garanzia per l'esposizione gestita nel pool.",
       "lendThroughHub": "Guadagna tramite l'Hub",
       "lendThroughHubDesc": "Allocare capitale con un contesto di esecuzione più chiaro.",
@@ -217,8 +217,8 @@
       "description": "Fornisci capitale al Lend Spoke di Avana e guadagna rendimento dai mutuatari garantiti da LP su Aave v4."
     },
     "multiply": {
-      "title": "Loop",
-      "description": "Amplifica l'esposizione LP con strategie loop gestite, supportate da posizioni AMM compatibili."
+      "title": "Leverage",
+      "description": "Amplifica l'esposizione LP con strategie di leva gestite, supportate da posizioni AMM compatibili."
     },
     "brand": {
       "title": "Marca",
@@ -226,7 +226,7 @@
     },
     "faq": {
       "title": "Domande frequenti",
-      "description": "Risposte su collaterale LP di Avana, prestiti, finanziamento, loop, liquidazione e architettura Aave v4."
+      "description": "Risposte su collaterale LP di Avana, prestiti, finanziamento, leva, liquidazione e architettura Aave v4."
     },
     "newsroom": {
       "title": "Redazione",
@@ -300,7 +300,7 @@
       "cta": "Apri la rete di test"
     },
     "multiply": {
-      "title": "Esposizione LP in loop",
+      "title": "Esposizione LP con Leverage",
       "subtitle": "Utilizzare posizioni supportate come garanzia per aggiungere esposizione direzionale gestita.",
       "cta": "Apri la rete di test"
     },

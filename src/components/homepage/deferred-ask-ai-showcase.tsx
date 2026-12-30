@@ -27,7 +27,7 @@ function AskAiShowcasePreview() {
       <div className="mb-8 flex max-w-[48rem] flex-col gap-3 md:mb-10">
         <h2 className="type-md-lg text-foreground">{t("Command your portfolio with Ask AI")}</h2>
         <p className="type-md-lg text-theme-text-sec mt-0.5">
-          {t("Simulate yield loops, automate borrow guards, and execute in plain English.")}
+          {t("Simulate leverage, automate borrow guards, and execute in plain English.")}
         </p>
       </div>
 
@@ -36,14 +36,14 @@ function AskAiShowcasePreview() {
           <p className="mb-4 text-sm text-muted-foreground">{t("Simulation preview")}</p>
           <p className="text-lg leading-7 text-foreground">
             {t(
-              "Here’s your 3x loop under a 15% ETH price drop. Review the downside before putting capital to work.",
+              "Here’s your 3x position under a 15% ETH price drop. Review the downside before putting capital to work.",
             )}
           </p>
         </div>
         <div className="grid grid-cols-[1fr_auto] gap-x-5 gap-y-4 text-sm">
           <span className="col-span-2 text-muted-foreground">
             {t(
-              "“Simulate a 3x ETH-USDC yield loop and show my liquidation price if ETH drops 15%”",
+              "“Simulate 3x ETH-USDC leverage and show my liquidation price if ETH drops 15%”",
             )}
           </span>
           <span>{t("Leverage")}</span>

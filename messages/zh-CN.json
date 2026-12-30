@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "借款",
       "lend": "赚取",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "关于",
       "newsroom": "新闻编辑室",
       "brand": "品牌",
@@ -46,7 +46,7 @@
       "highlights": "亮点",
       "borrowAgainstLp": "以LP作为抵押借款",
       "borrowAgainstLpDesc": "在不离开策略的情况下，从LP风险敞口中解锁流动性。",
-      "openMultiply": "开启 LP Loop",
+      "openMultiply": "开启杠杆 LP 仓位",
       "openMultiplyDesc": "使用AMM个头寸作为池内管理敞口的抵押品。",
       "lendThroughHub": "通过 Hub 赚取",
       "lendThroughHubDesc": "在更清晰的执行背景下分配资本。",
@@ -226,8 +226,8 @@
       "description": "向Avana的借贷分支提供资金，并从在Aave v4上的LP支持的借款人那里获得收益。"
     },
     "multiply": {
-      "title": "Loop",
-      "description": "借助由受支持 AMM 头寸支撑的托管 Loop 策略，放大 LP 敞口。"
+      "title": "Leverage",
+      "description": "借助由受支持 AMM 头寸支撑的托管杠杆策略，放大 LP 敞口。"
     },
     "brand": {
       "title": "品牌",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "常见问题",
-      "description": "关于 Avana LP 抵押品、借款、出借、Loop、清算和 Aave v4 架构的解答。"
+      "description": "关于 Avana LP 抵押品、借款、出借、杠杆、清算和 Aave v4 架构的解答。"
     },
     "newsroom": {
       "title": "新闻编辑室",
@@ -309,7 +309,7 @@
       "cta": "启动测试网"
     },
     "multiply": {
-      "title": "用 Loop 放大 LP 敞口",
+      "title": "用 Leverage 放大 LP 敞口",
       "subtitle": "使用支持的头寸作为抵押品以增加受管理的方向性敞口。",
       "cta": "启动测试网"
     },

@@ -34,7 +34,7 @@ const BUDGETS = {
 
 const DOM_BUDGETS = {
   default: 1_000,
-  "/loop": 1_500,
+  "/leverage": 1_500,
 };
 
 /**

@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "借りる",
       "lend": "稼ぐ",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "約",
       "newsroom": "ニュースルーム",
       "brand": "ブランド",
@@ -46,7 +46,7 @@
       "highlights": "ハイライト",
       "borrowAgainstLp": "LPに対して借りる",
       "borrowAgainstLpDesc": "戦略を離れずにLPのエクスポージャーから流動性を解放する。",
-      "openMultiply": "LP ループを開く",
+      "openMultiply": "レバレッジ LP ポジションを開く",
       "openMultiplyDesc": "プール内の管理されたエクスポージャの担保としてAMMポジションを使用します。",
       "lendThroughHub": "Hub 経由で稼ぐ",
       "lendThroughHubDesc": "より明確な実行コンテキストで資本を配分する。",
@@ -226,8 +226,8 @@
       "description": "Avana の Lend Spoke に資本を供給し、Aave v4 上の LP 支持の借り手から利回りを得る。"
     },
     "multiply": {
-      "title": "Loop",
-      "description": "サポート対象の AMM ポジションに裏付けられた管理型ループ戦略で、LP エクスポージャーを拡大します。"
+      "title": "Leverage",
+      "description": "サポート対象の AMM ポジションに裏付けられた管理型レバレッジ戦略で、LP エクスポージャーを拡大します。"
     },
     "brand": {
       "title": "ブランド",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "よくある質問",
-      "description": "Avana の LP 担保、借入、貸出、Loop、清算、Aave v4 アーキテクチャに関する回答。"
+      "description": "Avana の LP 担保、借入、貸出、レバレッジ、清算、Aave v4 アーキテクチャに関する回答。"
     },
     "newsroom": {
       "title": "ニュースルーム",
@@ -309,7 +309,7 @@
       "cta": "テストネットを開く"
     },
     "multiply": {
-      "title": "Loop で LP エクスポージャーを拡大",
+      "title": "Leverage で LP エクスポージャーを拡大",
       "subtitle": "サポートされているポジションを担保として使用し、管理された方向性のエクスポージャーを追加します。",
       "cta": "テストネットを開く"
     },

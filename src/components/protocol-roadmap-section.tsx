@@ -45,18 +45,18 @@ const roadmapPhases: {
     ],
   },
   {
-    title: "Phase 3 - Loop Market",
+    title: "Phase 3 - Leverage Market",
     summary: "Open LP-backed leverage positions and manage them with a single workflow.",
     milestones: [
-      { label: "Loop workflow design", status: "Q1 2027" },
+      { label: "Leverage workflow design", status: "Q1 2027" },
       { label: "Position packaging", status: "Q1 2027" },
-      { label: "Loop and leverage engine", status: "Q1 2027" },
+      { label: "Leverage engine", status: "Q1 2027" },
       { label: "Auto-deleverage controls", status: "Q1 2027" },
       { label: "Cross-chain support", status: "Q1 2027" },
       { label: "LP pair coverage", status: "Q1 2027" },
-      { label: "Loop risk controls", status: "Q1 2027" },
+      { label: "Leverage risk controls", status: "Q1 2027" },
       { label: "External audit, open to the public", status: "Q1 2027" },
-      { label: "Loop market launch", status: "Q1 2027" },
+      { label: "Leverage market launch", status: "Q1 2027" },
     ],
   },
 ]
@@ -75,12 +75,11 @@ function getRoadmapDisplayLabel(label: string) {
     "Yield accrual engine": "Yield accrual engine",
     "Earn market launch": "Earn launch",
     "Liquidity routing support": "Routing support",
-    "Loop workflow design": "Workflow design",
-    "Loop and leverage engine": "Loop engine",
+    "Leverage workflow design": "Workflow design",
     "Auto-deleverage controls": "Auto-deleverage controls",
     "Cross-chain support": "Cross-chain support",
     "LP pair coverage": "LP pair coverage",
-    "Loop market launch": "Loop launch",
+    "Leverage market launch": "Leverage launch",
   }
 
   return shortLabels[label] ?? label
@@ -143,7 +142,7 @@ export default async function ProtocolRoadmapSection({ locale }: { locale: AppLo
     <section className="space-y-8" id="roadmap">
       <div className="space-y-3">
         <SectionEyebrow tone="purple">Roadmap</SectionEyebrow>
-        <SectionTitle>Borrow comes first, followed by Earn and Loop.</SectionTitle>
+        <SectionTitle>Borrow comes first, followed by Earn and Leverage.</SectionTitle>
       </div>
 
       <div className="flex flex-col gap-10">

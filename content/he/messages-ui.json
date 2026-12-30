@@ -21,7 +21,7 @@
       "aaveArfc": "8 28/1",
       "borrow": "הלוואה",
       "lend": "תשואה",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "אודות",
       "newsroom": "חדר חדשות",
       "brand": "מותג",
@@ -46,7 +46,7 @@
       "highlights": "דגשים",
       "borrowAgainstLp": "להלוות נגד LP",
       "borrowAgainstLpDesc": "שחרר נזילות מחשיפה של LP מבלי לעזוב את האסטרטגיה.",
-      "openMultiply": "פתחו Loop על LP",
+      "openMultiply": "פתחו פוזיציית LP ממונפת",
       "openMultiplyDesc": "השתמש ב-AMM עמדות כבטוחה לחשיפה מנוהלת בתוך הבריכה.",
       "lendThroughHub": "תשואה דרך ה-Hub",
       "lendThroughHubDesc": "הקצה הון עם הקשר ביצוע ברור יותר.",
@@ -217,8 +217,8 @@
       "description": "ספק הון ל-Lend Spoke של Avana והרוויח תשואה מהלווים המגובהים על ידי LP בAave v4."
     },
     "multiply": {
-      "title": "Loop",
-      "description": "הגבירו את החשיפה ל-LP עם אסטרטגיות Loop מנוהלות המגובות בפוזיציות AMM נתמכות."
+      "title": "Leverage",
+      "description": "הגבירו את החשיפה ל-LP עם אסטרטגיות מינוף מנוהלות המגובות בפוזיציות AMM נתמכות."
     },
     "brand": {
       "title": "מותג",
@@ -226,7 +226,7 @@
     },
     "faq": {
       "title": "שאלות נפוצות",
-      "description": "תשובות על בטוחות LP ב-Avana, לקיחת הלוואות, מתן הלוואות, Loop, חיסול וארכיטקטורת Aave v4."
+      "description": "תשובות על בטוחות LP ב-Avana, לקיחת הלוואות, מתן הלוואות, מינוף, חיסול וארכיטקטורת Aave v4."
     },
     "newsroom": {
       "title": "חדר חדשות",
@@ -300,7 +300,7 @@
       "cta": "פתיחת רשת הבדיקה"
     },
     "multiply": {
-      "title": "הגדילו חשיפת LP עם Loop",
+      "title": "הגדילו חשיפת LP עם Leverage",
       "subtitle": "השתמש בעמדות נתמכות כבטוחה כדי להוסיף חשיפה כיוונית מנוהלת.",
       "cta": "פתיחת רשת הבדיקה"
     },

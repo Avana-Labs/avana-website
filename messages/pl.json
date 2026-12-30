@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "Pożyczaj",
       "lend": "Zarabiaj",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "O",
       "newsroom": "Redakcja",
       "brand": "Marka",
@@ -46,7 +46,7 @@
       "highlights": "Najważniejsze",
       "borrowAgainstLp": "Pożycz przeciwko LP",
       "borrowAgainstLpDesc": "Odblokuj płynność z ekspozycji LP bez opuszczania strategii.",
-      "openMultiply": "Otwórz loop LP",
+      "openMultiply": "Otwórz pozycję LP z dźwignią",
       "openMultiplyDesc": "Użyj AMM pozycji jako zabezpieczenia dla zarządzanej ekspozycji w puli.",
       "lendThroughHub": "Zarabiaj przez Hub",
       "lendThroughHubDesc": "Alokuj kapitał z jaśniejszym kontekstem wykonawczym.",
@@ -226,8 +226,8 @@
       "description": "Dostarcz kapitał do Lend Spoke Avana i zarabiaj zysk od pożyczkobiorców zabezpieczonych przez LP na Aave v4."
     },
     "multiply": {
-      "title": "Loop",
-      "description": "Zwiększ ekspozycję LP dzięki zarządzanym strategiom loop opartym na obsługiwanych pozycjach AMM."
+      "title": "Leverage",
+      "description": "Zwiększ ekspozycję LP dzięki zarządzanym strategiom dźwigni opartym na obsługiwanych pozycjach AMM."
     },
     "brand": {
       "title": "Marka",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "Najczęściej zadawane pytania",
-      "description": "Odpowiedzi na temat zabezpieczeń LP w Avana, pożyczania, udzielania pożyczek, loopów, likwidacji i architektury Aave v4."
+      "description": "Odpowiedzi na temat zabezpieczeń LP w Avana, pożyczania, udzielania pożyczek, dźwigni, likwidacji i architektury Aave v4."
     },
     "newsroom": {
       "title": "Redakcja",
@@ -309,7 +309,7 @@
       "cta": "Otwórz sieć testową"
     },
     "multiply": {
-      "title": "Zwiększ ekspozycję LP z Loop",
+      "title": "Zwiększ ekspozycję LP z Leverage",
       "subtitle": "Użyj obsługiwanych pozycji jako zabezpieczenia, aby dodać zarządzaną ekspozycję kierunkową.",
       "cta": "Otwórz sieć testową"
     },

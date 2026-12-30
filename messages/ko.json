@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "대출",
       "lend": "수익",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "소개",
       "newsroom": "뉴스룸",
       "brand": "브랜드",
@@ -46,7 +46,7 @@
       "highlights": "하이라이트",
       "borrowAgainstLp": "LP을 담보로 빌리기",
       "borrowAgainstLpDesc": "전략을 벗어나지 않고 LP 노출로부터 유동성을 확보하세요.",
-      "openMultiply": "LP 루프 열기",
+      "openMultiply": "레버리지 LP 포지션 열기",
       "openMultiplyDesc": "풀 내 관리되는 노출을 위해 AMM 위치를 담보로 사용하세요.",
       "lendThroughHub": "Hub를 통해 수익 얻기",
       "lendThroughHubDesc": "더 명확한 실행 맥락을 가지고 자본을 배분하십시오.",
@@ -226,8 +226,8 @@
       "description": "Avana의 Lend Spoke에 자본을 공급하고 Aave v4에서 LP로 뒷받침되는 차용인으로부터 수익을 얻으세요."
     },
     "multiply": {
-      "title": "Loop",
-      "description": "지원되는 AMM 포지션을 기반으로 한 관리형 루프 전략으로 LP 익스포저를 확대하세요."
+      "title": "Leverage",
+      "description": "지원되는 AMM 포지션을 기반으로 한 관리형 레버리지 전략으로 LP 익스포저를 확대하세요."
     },
     "brand": {
       "title": "브랜드",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "자주 묻는 질문",
-      "description": "Avana LP 담보, 대출, 대여, Loop, 청산 및 Aave v4 아키텍처에 대한 답변."
+      "description": "Avana LP 담보, 대출, 대여, 레버리지, 청산 및 Aave v4 아키텍처에 대한 답변."
     },
     "newsroom": {
       "title": "뉴스룸",
@@ -309,7 +309,7 @@
       "cta": "테스트넷 열기"
     },
     "multiply": {
-      "title": "Loop로 LP 익스포저 확대",
+      "title": "Leverage로 LP 익스포저 확대",
       "subtitle": "지원되는 포지션을 담보로 사용하여 관리되는 방향성 익스포저를 추가하십시오.",
       "cta": "테스트넷 열기"
     },

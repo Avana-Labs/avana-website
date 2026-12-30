@@ -4259,7 +4259,7 @@
       "None",
       "One entry point open to any address, funded by the caller directly or through the public flash liquidation helper, paid in the debt asset repaid; Avana's keeper is the committed operator on each chain",
       "Not included",
-      "No Invest Spoke and no Loop (leveraged LP loops).",
+      "No Invest Spoke and no Leverage (leveraged LP positions).",
       "No borrower allowlist, no minimum debt and no daily borrow limit; exposure is limited by caps.",
       "No function that moves an account to a new proxy, no off-chain signature or permit flows, and no native ETH payouts.",
       "Avana does not own or configure any Aave Hub or Spoke, and it is not a lender.",

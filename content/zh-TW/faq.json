@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Loop 市場",
+      "name": "Leverage 市場",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "什麼是 Avana Loop？",
-          "a": "Loop 是 Avana 公開沙盒 app.avana.cc 中的一個流程。它在一個工作流程中以 LP 抵押品借款，並將借入的資金再投入以增加曝險。沙盒使用模擬資產，不進行任何鏈上交易。\n\nLoop 不屬於 Avana 的 Aave V4 市場；這些市場涵蓋以 Ethereum 上的 Uniswap v3 部位與 Base 上的 Aerodrome Slipstream 部位借款。"
+          "q": "什麼是 Avana Leverage？",
+          "a": "Leverage 是 Avana 公開沙盒 app.avana.cc 中的一個流程。它在一個工作流程中以 LP 抵押品借款，並將借入的資金再投入以增加曝險。沙盒使用模擬資產，不進行任何鏈上交易。\n\nLeverage 不屬於 Avana 的 Aave V4 市場；這些市場涵蓋以 Ethereum 上的 Uniswap v3 部位與 Base 上的 Aerodrome Slipstream 部位借款。"
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "Loop 與借款有何不同？",
-          "a": "借款讓您取得可直接運用的資產，前提是帳戶維持健康。Loop 則在代管策略中運用以 LP 為擔保的借款能力。借入的資金會投入經核准的曝險，並以單一部位追蹤。\n\nLoop 會增加槓桿。槓桿可提升資金效率與潛在報酬，但也會擴大下行風險、清算風險，以及對價格波動的敏感度。部位進行循環槓桿時，健康狀態畫面只會更加重要。"
+          "q": "Leverage 與借款有何不同？",
+          "a": "借款讓您取得可直接運用的資產，前提是帳戶維持健康。Leverage 則在代管策略中運用以 LP 為擔保的借款能力。借入的資金會投入經核准的曝險，並以單一部位追蹤。\n\nLeverage 會為部位增加債務。這可提升資金效率與潛在報酬，但也會擴大下行風險、清算風險，以及對價格波動的敏感度。部位使用槓桿時，健康狀態畫面只會更加重要。"
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "使用 Loop 時還能保留 LP 嗎？",
-          "a": "是的。Loop 部位存續期間，LP 部位始終是抵押基礎。您無須退出 AMM 部位即可建立槓桿曝險。\n\nLP 部位仍為債務提供擔保，因此適用抵押規則；若帳戶變得不健康，它也可能被清算。只要循環槓桿仍在進行，使用者就應持續監控抵押品價值、債務、槓桿與清算緩衝。"
+          "q": "使用 Leverage 時還能保留 LP 嗎？",
+          "a": "是的。Leverage 部位存續期間，LP 部位始終是抵押基礎。您無須退出 AMM 部位即可建立槓桿曝險。\n\nLP 部位仍為債務提供擔保，因此適用抵押規則；若帳戶變得不健康，它也可能被清算。只要部位仍未關閉，使用者就應持續監控抵押品價值、債務、槓桿與清算緩衝。"
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "開倉後使用者監控什麼？",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Loop flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Leverage flow, users also see leverage level and unwind controls."
         }
       ]
     }

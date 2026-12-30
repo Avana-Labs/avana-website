@@ -87,12 +87,12 @@ export async function AvanaProductsSection({ locale }: { locale: AppLocale }) {
             </div>
           </div>
 
-          {/* Card 3: Loop */}
+          {/* Card 3: Leverage */}
           <div className="h-full">
             <div className="card flex h-full grow-1 flex-col">
               <div className="type-base max-w-prose flex grow flex-col">
                 <div>
-                  <h2>Loop liquidity yields</h2>
+                  <h2>Leverage liquidity yields</h2>
                   <div className="text-pretty">
                     Supply LP collateral, borrow against it, resupply the borrowed capital, and repeat until your risk limit.
                   </div>

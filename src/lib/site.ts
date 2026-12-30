@@ -20,7 +20,7 @@ export const siteRoutes = {
   about: "/about",
   borrow: "/borrow",
   lend: "/earn",
-  multiply: "/loop",
+  multiply: "/leverage",
   developers: "/developers",
   developersIntro: "/developers/introduction",
   newsroom: "/newsroom",

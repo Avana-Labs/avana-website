@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "Pedir emprestado",
       "lend": "Ganhar",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "Sobre",
       "newsroom": "Redação",
       "brand": "Marca",
@@ -46,7 +46,7 @@
       "highlights": "Destaques",
       "borrowAgainstLp": "Pegar emprestado contra LP",
       "borrowAgainstLpDesc": "Desbloqueie liquidez da exposição LP sem sair da estratégia.",
-      "openMultiply": "Abrir um loop de LP",
+      "openMultiply": "Abrir uma posição LP alavancada",
       "openMultiplyDesc": "Use AMM posições como garantia para exposição gerenciada na piscina.",
       "lendThroughHub": "Ganhar pelo Hub",
       "lendThroughHubDesc": "Alocar capital com um contexto de execução mais claro.",
@@ -226,8 +226,8 @@
       "description": "Forneça capital ao Lend Spoke de Avana e ganhe rendimento de mutuários garantidos por LP em Aave v4."
     },
     "multiply": {
-      "title": "Loop",
-      "description": "Amplie a exposição LP com estratégias de loop gerenciadas, apoiadas por posições AMM compatíveis."
+      "title": "Leverage",
+      "description": "Amplie a exposição LP com estratégias de alavancagem gerenciadas, apoiadas por posições AMM compatíveis."
     },
     "brand": {
       "title": "Marca",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "Perguntas frequentes",
-      "description": "Respostas sobre colateral LP da Avana, empréstimos tomados e concedidos, loops, liquidação e arquitetura Aave v4."
+      "description": "Respostas sobre colateral LP da Avana, empréstimos tomados e concedidos, alavancagem, liquidação e arquitetura Aave v4."
     },
     "newsroom": {
       "title": "Redação",
@@ -309,7 +309,7 @@
       "cta": "Abrir a rede de testes"
     },
     "multiply": {
-      "title": "Exposição LP em loop",
+      "title": "Exposição LP com Leverage",
       "subtitle": "Use posições suportadas como garantia para adicionar exposição direcional gerenciada.",
       "cta": "Abrir a rede de testes"
     },

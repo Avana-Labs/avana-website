@@ -4259,7 +4259,7 @@
       "Geen",
       "Eén entry point open voor elk adres, door de aanroeper rechtstreeks of via de openbare flashliquidatiehelper gefinancierd, uitbetaald in het terugbetaalde schuldasset; de keeper van Avana is de toegewijde operator op elke chain",
       "Niet inbegrepen",
-      "Geen Invest Spoke en geen Loop (leveraged-LP-loops).",
+      "Geen Invest Spoke en geen Leverage (LP-posities met hefboom).",
       "Geen allowlist voor leners, geen minimale schuld en geen daglimiet voor lenen; blootstelling wordt begrensd door plafonds.",
       "Geen functie die een account naar een nieuwe proxy verplaatst, geen flows met off-chain handtekeningen of permits, en geen uitbetalingen in native ETH.",
       "Avana bezit of configureert geen Aave Hub of Spoke, en is geen uitlener.",

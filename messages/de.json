@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "Leihen",
       "lend": "Erträge",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "Über",
       "newsroom": "Nachrichtenredaktion",
       "brand": "Marke",
@@ -46,7 +46,7 @@
       "highlights": "Höhepunkte",
       "borrowAgainstLp": "Gegen LP leihen",
       "borrowAgainstLpDesc": "Schalte Liquidität aus LP-Exposition frei, ohne die Strategie zu verlassen.",
-      "openMultiply": "LP-Loop eröffnen",
+      "openMultiply": "Gehebelte LP-Position eröffnen",
       "openMultiplyDesc": "Verwenden Sie AMM Positionen als Sicherheiten für verwaltete Exposition im Pool.",
       "lendThroughHub": "Erträge über den Hub",
       "lendThroughHubDesc": "Kapital mit klarerem Ausführungskontext zuweisen.",
@@ -226,8 +226,8 @@
       "description": "Stellen Sie Kapital für Avana's Lend Spoke bereit und erzielen Sie Erträge von LP-gestützten Kreditnehmern auf Aave v4."
     },
     "multiply": {
-      "title": "Loop",
-      "description": "Erhöhen Sie Ihr LP-Exposure mit verwalteten Loop-Strategien, gedeckt durch unterstützte AMM-Positionen."
+      "title": "Leverage",
+      "description": "Erhöhen Sie Ihr LP-Exposure mit verwalteten Leverage-Strategien, gedeckt durch unterstützte AMM-Positionen."
     },
     "brand": {
       "title": "Marke",
@@ -235,7 +235,7 @@
     },
     "faq": {
       "title": "Häufig gestellte Fragen",
-      "description": "Antworten zu Avana LP-Sicherheiten, Kreditaufnahme, Kreditvergabe, Loops, Liquidation und der Aave v4-Architektur."
+      "description": "Antworten zu Avana LP-Sicherheiten, Kreditaufnahme, Kreditvergabe, Hebel, Liquidation und der Aave v4-Architektur."
     },
     "newsroom": {
       "title": "Nachrichtenredaktion",
@@ -309,7 +309,7 @@
       "cta": "Testnet öffnen"
     },
     "multiply": {
-      "title": "LP-Exposure per Loop steigern",
+      "title": "LP-Exposure per Leverage steigern",
       "subtitle": "Verwenden Sie unterstützte Positionen als Sicherheiten, um ein verwaltetes Richtungsengagement hinzuzufügen.",
       "cta": "Testnet öffnen"
     },

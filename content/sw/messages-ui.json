@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "Kopa",
       "lend": "Pata faida",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "Kuhusu",
       "newsroom": "Chumba cha Habari",
       "brand": "Chapa",
@@ -46,7 +46,7 @@
       "highlights": "Vitu vya Kipekee",
       "borrowAgainstLp": "Kopa dhidi ya LP",
       "borrowAgainstLpDesc": "Fungua unywaji wa fedha kutoka kwa mfichiko wa LP bila kuacha mkakati.",
-      "openMultiply": "Fungua loop ya LP",
+      "openMultiply": "Fungua nafasi ya LP yenye leverage",
       "openMultiplyDesc": "Tumia nafasi AMM kama dhamana kwa kufichua kudhibitiwa katika bwawa.",
       "lendThroughHub": "Pata faida kupitia Hub",
       "lendThroughHubDesc": "Gawa mtaji kwa muktadha wa utekelezaji ulio wazi zaidi.",
@@ -217,8 +217,8 @@
       "description": "Toa mtaji kwa Avana Lend Spoke na upate faida kutoka kwa wakopaji waliofadhiliwa na LP kwenye Aave v4."
     },
     "multiply": {
-      "title": "Loop",
-      "description": "Ongeza mfiduo wa LP kwa mikakati ya Loop inayosimamiwa, inayoungwa mkono na nafasi za AMM zinazotumika."
+      "title": "Leverage",
+      "description": "Ongeza mfiduo wa LP kwa mikakati ya leverage inayosimamiwa, inayoungwa mkono na nafasi za AMM zinazotumika."
     },
     "brand": {
       "title": "Chapa",
@@ -226,7 +226,7 @@
     },
     "faq": {
       "title": "Maswali yanayoulizwa mara kwa mara",
-      "description": "Majibu kuhusu dhamana ya LP ya Avana, kukopa, kukopesha, Loop, ufilisi, na usanifu wa Aave v4."
+      "description": "Majibu kuhusu dhamana ya LP ya Avana, kukopa, kukopesha, leverage, ufilisi, na usanifu wa Aave v4."
     },
     "newsroom": {
       "title": "Chumba cha Habari",
@@ -300,7 +300,7 @@
       "cta": "Fungua mtandao wa majaribio"
     },
     "multiply": {
-      "title": "Ongeza mfiduo wa LP kwa Loop",
+      "title": "Ongeza mfiduo wa LP kwa Leverage",
       "subtitle": "Tumia nafasi zinazoungwa mkono kama dhamana kuongeza mfiduo wa mwelekeo uliosimamiwa.",
       "cta": "Fungua mtandao wa majaribio"
     },

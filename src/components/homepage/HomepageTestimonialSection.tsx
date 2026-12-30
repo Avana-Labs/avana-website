@@ -12,17 +12,17 @@ const featureHighlights = [
   {
     label: "Leverage you control",
     description:
-      "Set how aggressive each loop runs and stop where the risk still feels right. Every loop market caps leverage to what its LP collateral, oracle pricing, and liquidation route can safely support, so a position cannot fold beyond its limits.",
+      "Set how aggressive each position runs and stop where the risk still feels right. Every market caps leverage to what its LP collateral, oracle pricing, and liquidation route can safely support, so a position cannot fold beyond its limits.",
   },
   {
-    label: "Live health on every loop",
+    label: "Live health on every position",
     description:
-      "Each added loop updates your health factor, borrowing power, and liquidation threshold in real time, so you can see exactly how much buffer a leverage setting leaves before the position drifts toward the edge.",
+      "Each added layer of leverage updates your health factor, borrowing power, and liquidation threshold in real time, so you can see exactly how much buffer a leverage setting leaves before the position drifts toward the edge.",
   },
   {
     label: "Controlled unwind",
     description:
-      "If a leveraged position approaches its limit, Avana unwinds loops in steps, repaying debt and reducing exposure gradually instead of closing everything at once. Uncollected fees are applied first, and any surplus is returned to you.",
+      "If a leveraged position approaches its limit, Avana unwinds leverage in steps, repaying debt and reducing exposure gradually instead of closing everything at once. Uncollected fees are applied first, and any surplus is returned to you.",
   },
   {
     label: "Per-market leverage limits",

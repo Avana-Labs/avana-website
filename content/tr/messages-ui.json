@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "Borçlan",
       "lend": "Kazan",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "Hakkında",
       "newsroom": "Haber Odası",
       "brand": "Marka",
@@ -46,7 +46,7 @@
       "highlights": "Öne Çıkanlar",
       "borrowAgainstLp": "LP karşılığında borç almak",
       "borrowAgainstLpDesc": "Stratejiden ayrılmadan LP maruziyetinden likiditeyi açın.",
-      "openMultiply": "LP loop'u aç",
+      "openMultiply": "Kaldıraçlı LP pozisyonu aç",
       "openMultiplyDesc": "Havuz içindeki yönetilen maruziyet için teminat olarak AMM pozisyonu kullanın.",
       "lendThroughHub": "Hub üzerinden kazan",
       "lendThroughHubDesc": "Sermayeyi daha net yürütme bağlamıyla tahsis edin.",
@@ -217,8 +217,8 @@
       "description": "Avana'in Borç Verme Dairesi'ne sermaye sağlayın ve Aave v4 üzerinde LP destekli borçlulardan getiri kazanın."
     },
     "multiply": {
-      "title": "Loop",
-      "description": "Desteklenen AMM pozisyonlarıyla desteklenen yönetilen loop stratejileriyle LP maruziyetini artırın."
+      "title": "Leverage",
+      "description": "Desteklenen AMM pozisyonlarıyla desteklenen yönetilen kaldıraç stratejileriyle LP maruziyetini artırın."
     },
     "brand": {
       "title": "Marka",
@@ -226,7 +226,7 @@
     },
     "faq": {
       "title": "Sıkça sorulan sorular",
-      "description": "Avana LP teminatı, borçlanma, borç verme, Loop, tasfiye ve Aave v4 mimarisi hakkında yanıtlar."
+      "description": "Avana LP teminatı, borçlanma, borç verme, kaldıraç, tasfiye ve Aave v4 mimarisi hakkında yanıtlar."
     },
     "newsroom": {
       "title": "Haber Odası",
@@ -300,7 +300,7 @@
       "cta": "Test Ağını Aç"
     },
     "multiply": {
-      "title": "Loop ile LP maruziyeti",
+      "title": "Leverage ile LP maruziyeti",
       "subtitle": "Yönetilen yönlü pozisyon eklemek için desteklenen pozisyonları teminat olarak kullanın.",
       "cta": "Test Ağını Aç"
     },

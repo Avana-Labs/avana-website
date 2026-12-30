@@ -21,7 +21,7 @@
       "aaveArfc": "Aave ARFC",
       "borrow": "Pinjam",
       "lend": "Hasilkan",
-      "multiply": "Loop",
+      "multiply": "Leverage",
       "about": "Tentang",
       "newsroom": "Ruang Berita",
       "brand": "Merek",
@@ -46,7 +46,7 @@
       "highlights": "Sorotan",
       "borrowAgainstLp": "Meminjam dengan jaminan LP",
       "borrowAgainstLpDesc": "Buka likuiditas dari eksposur LP tanpa meninggalkan strategi.",
-      "openMultiply": "Buka loop LP",
+      "openMultiply": "Buka posisi LP dengan leverage",
       "openMultiplyDesc": "Gunakan AMM posisi sebagai jaminan untuk eksposur yang dikelola dalam kolam.",
       "lendThroughHub": "Hasilkan melalui Hub",
       "lendThroughHubDesc": "Alokasikan modal dengan konteks pelaksanaan yang lebih jelas.",
@@ -217,8 +217,8 @@
       "description": "Salurkan modal ke Lend Spoke Avana dan hasilkan keuntungan dari peminjam yang didukung LP di Aave v4."
     },
     "multiply": {
-      "title": "Loop",
-      "description": "Perbesar eksposur LP dengan strategi loop terkelola yang didukung posisi AMM yang didukung."
+      "title": "Leverage",
+      "description": "Perbesar eksposur LP dengan strategi leverage terkelola yang didukung posisi AMM yang didukung."
     },
     "brand": {
       "title": "Merek",
@@ -226,7 +226,7 @@
     },
     "faq": {
       "title": "Pertanyaan yang sering diajukan",
-      "description": "Jawaban tentang jaminan LP Avana, peminjaman, pemberian pinjaman, loop, likuidasi, dan arsitektur Aave v4."
+      "description": "Jawaban tentang jaminan LP Avana, peminjaman, pemberian pinjaman, leverage, likuidasi, dan arsitektur Aave v4."
     },
     "newsroom": {
       "title": "Ruang Berita",
@@ -300,7 +300,7 @@
       "cta": "Buka Testnet"
     },
     "multiply": {
-      "title": "Loop eksposur LP",
+      "title": "Leverage eksposur LP",
       "subtitle": "Gunakan posisi yang didukung sebagai agunan untuk menambah eksposur arah yang dikelola.",
       "cta": "Buka Testnet"
     },

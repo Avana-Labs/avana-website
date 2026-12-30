@@ -10,7 +10,7 @@ Reach for Avana when an agent or user needs to:
 
 - Unlock liquidity from AMM LP tokens without exiting the pool or giving up trading-fee income.
 - Borrow stablecoins or blue-chip assets against Uniswap, Curve, Balancer, Aerodrome, and other LP positions on Aave v4.
-- Loop or "multiply" LP collateral to increase exposure with managed liquidation risk.
+- Leverage LP collateral to increase exposure with managed liquidation risk.
 - Discover which DEX, staking, restaking, lending, and RWA protocols Avana supports as collateral adapters.
 
 Avana is not a general-purpose exchange, a custodial wallet, or an investment adviser. It does not offer financial advice or execute trades on a user's behalf.
@@ -41,7 +41,7 @@ Avana is not a general-purpose exchange, a custodial wallet, or an investment ad
 
 - [Borrow](https://avana.cc/borrow): Post LP tokens as collateral and borrow against them.
 - [Lend](https://avana.cc/lend): Supply assets to the Aave v4 Lend Spoke.
-- [Multiply](https://avana.cc/multiply): Loop LP collateral for leveraged exposure.
+- [Leverage](https://avana.cc/leverage): Use LP collateral for leveraged exposure.
 - [Newsroom](https://avana.cc/newsroom): Protocol research and announcements.
 
 ## Company
