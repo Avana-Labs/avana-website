@@ -3,9 +3,9 @@
 import { useEffect, useRef, useState } from "react"
 
 // Hashed names, so the files can be cached for a year (see next.config.ts).
-const WEBM = "/media/avana-cta.4af545c9.webm"
-const ANIMATED_WEBP = "/media/avana-cta.3aca2b96.webp"
-const POSTER = "/media/avana-cta-poster.9fa10edf.webp"
+const WEBM = "/media/avana-cta.ebf07678.webm"
+const ANIMATED_WEBP = "/media/avana-cta.088d69a4.webp"
+const POSTER = "/media/avana-cta-poster.12dac0cd.webp"
 
 const BOX = { width: "28rem", maxWidth: "100%", aspectRatio: "16 / 9" } as const
 
