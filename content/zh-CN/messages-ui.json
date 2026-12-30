@@ -63,7 +63,7 @@
       "understandLiquidationDesc": "如何监控和结算LP支持的头寸。"
     },
     "footer": {
-      "blurb": "Avana 是基于 Aave V4 构建的借贷协议，支持将 AMM 流动性池头寸用作抵押品。来自 Uniswap、Balancer、Curve 或 Aerodrome 的流动性提供者可以存入受支持的 LP 头寸，在特定市场的风险框架内进行评估，并在头寸继续在底层池中保持活跃的同时进行借贷。",
+      "blurb": "Avana 是基于 Aave v4 的 LP 抵押协议，让流动性提供者在仓位留在池中的同时，以活跃仓位为抵押进行借款。",
       "explore": "探索",
       "resources": "资源",
       "docs": "文档",

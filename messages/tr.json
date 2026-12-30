@@ -63,7 +63,7 @@
       "understandLiquidationDesc": "LP destekli pozisyonlar nasıl izlenir ve sonuçlandırılır."
     },
     "footer": {
-      "blurb": "Avana, AMM likidite havuzu pozisyonlarının teminat olarak kullanılmasını sağlayan, Aave V4 üzerine inşa edilmiş bir borç verme protokolüdür. Uniswap, Balancer, Curve veya Aerodrome likidite sağlayıcıları, desteklenen LP pozisyonlarını yatırabilir, piyasaya özgü risk çerçevelerinde değerlendirilmesini sağlayabilir ve pozisyonlar temel havuzlarda aktif kalmaya devam ederken bunlara karşı borç alabilirler.",
+      "blurb": "Avana, Aave v4 üzerinde çalışan bir LP teminat protokolüdür; likidite sağlayıcılarının havuzda kalırken aktif pozisyonlarına karşı borç almasını sağlar.",
       "explore": "Keşfet",
       "resources": "Kaynaklar",
       "docs": "Belgeler",

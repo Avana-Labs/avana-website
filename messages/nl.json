@@ -63,7 +63,7 @@
       "understandLiquidationDesc": "Hoe LP-ondersteunde posities worden gecontroleerd en afgehandeld."
     },
     "footer": {
-      "blurb": "Avana is een leenprotocol gebouwd op Aave V4 waarmee AMM-liquiditeitspoolposities als onderpand kunnen worden gebruikt. Liquiditeitsverschaffers van Uniswap, Balancer, Curve of Aerodrome kunnen ondersteunde LP-posities storten, deze laten beoordelen binnen marktspecifieke risicokaders en daartegen lenen terwijl de posities actief blijven in de onderliggende pools.",
+      "blurb": "Avana is een LP-onderpandprotocol op Aave v4 waarmee liquiditeitsverschaffers kunnen lenen tegen actieve posities terwijl die in de pool blijven.",
       "explore": "Verkennen",
       "resources": "Hulpbronnen",
       "docs": "Documenten",

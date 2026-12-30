@@ -63,7 +63,7 @@
       "understandLiquidationDesc": "Jinsi nafasi zinazotungwa na LP zinavyofuatiliwa na kuliwekwa sawa."
     },
     "footer": {
-      "blurb": "Avana ni itifaki ya mikopo iliyojengwa kwenye Aave V4 inayowezesha nafasi za bwawa la ukwasi wa AMM kutumika kama dhamana. Watoa ukwasi kutoka Uniswap, Balancer, Curve, au Aerodrome wanaweza kuweka nafasi za LP zinazoungwa mkono, zikatathminiwa ndani ya mifumo ya hatari mahususi ya soko, na kukopa dhidi yake huku nafasi hizo zikisalia kuwa hai katika mabwawa husika.",
+      "blurb": "Avana ni itifaki ya dhamana ya LP kwenye Aave v4 inayowasaidia watoa ukwasi kukopa dhidi ya nafasi zao hai huku wakibaki kwenye pool.",
       "explore": "Chunguza",
       "resources": "Rasilimali",
       "docs": "Nguvu",

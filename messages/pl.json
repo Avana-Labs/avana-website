@@ -63,7 +63,7 @@
       "understandLiquidationDesc": "Jak monitorowane i rozliczane są pozycje wspierane przez LP."
     },
     "footer": {
-      "blurb": "Avana to protokół pożyczkowy zbudowany na bazie Aave V4, który umożliwia wykorzystanie pozycji w pulach płynności AMM jako zabezpieczenia. Dostawcy płynności z Uniswap, Balancer, Curve lub Aerodrome mogą deponować obsługiwane pozycje LP, poddawać je ocenie w ramach modeli ryzyka dostosowanych do konkretnych rynków i zaciągać pod nie pożyczki, podczas gdy pozycje te pozostają aktywne w bazowych pulach.",
+      "blurb": "Avana to protokół zabezpieczeń LP na Aave v4, który pozwala dostawcom płynności pożyczać pod zastaw aktywnych pozycji, nie wychodząc z puli.",
       "explore": "Eksplorować",
       "resources": "Zasoby",
       "docs": "Dokumenty",

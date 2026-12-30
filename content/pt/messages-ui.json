@@ -63,7 +63,7 @@
       "understandLiquidationDesc": "Como as posições apoiadas por LP são monitoradas e liquidadas."
     },
     "footer": {
-      "blurb": "Avana é um protocolo de empréstimos desenvolvido sobre a Aave V4 que permite que posições de pools de liquidez AMM sejam usadas como garantia. Provedores de liquidez da Uniswap, Balancer, Curve ou Aerodrome podem depositar posições de LP compatíveis, tê-las avaliadas dentro de estruturas de risco específicas do mercado e tomar empréstimos contra elas enquanto as posições permanecem ativas nos pools subjacentes.",
+      "blurb": "A Avana é um protocolo de colateral LP no Aave v4 que permite aos provedores de liquidez tomar empréstimos com base em posições ativas sem sair do pool.",
       "explore": "Explorar",
       "resources": "Recursos",
       "docs": "Documentos",
