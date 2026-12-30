@@ -153,7 +153,7 @@ function FaqCategoryCard({
       aria-selected={active}
       aria-controls={`faq-panel-${category.id}`}
       className={`group flex h-full w-[14rem] shrink-0 snap-start flex-col rounded-[1.1rem] border border-black/8 border-t-2 bg-white p-4 text-start transition-all duration-300 sm:w-[14.5rem] md:w-[15rem] ${
-        active ? "border-t-brand" : "border-t-brand/30"
+        active ? "border-t-brand" : "border-t-brand-light"
       }`}
     >
       <Icon className="h-6 w-6 text-brand" strokeWidth={1.8} />

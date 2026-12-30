@@ -147,8 +147,8 @@ export default function HeaderLanguageDropdown({
                   role="menuitem"
                   tabIndex={-1}
                   onClick={() => selectLocale(language.code)}
-                  className={`flex h-12 w-full items-center justify-between gap-4 px-5 text-start text-[1rem] font-medium tracking-[-0.03em] transition-colors duration-150 ease-out hover:bg-foreground/5 ${
-                    isSelected ? "bg-foreground/[0.04] text-type-accent" : "text-foreground/80"
+                  className={`flex h-12 w-full items-center justify-between gap-4 px-5 text-start text-[1rem] font-medium tracking-[-0.03em] transition-colors duration-150 ease-out hover:bg-brand-light/15 ${
+                    isSelected ? "bg-brand-light/25 text-type-accent" : "text-foreground/80"
                   }`}
                 >
                   <span>{language.label}</span>

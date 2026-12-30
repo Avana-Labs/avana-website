@@ -40,8 +40,8 @@ const bookCoverThemes = [
     number: "text-white/90",
   },
   {
-    cover: "bg-brand",
-    coverColor: "#978EFF",
+    cover: "bg-brand-light",
+    coverColor: "#BAB7FF",
     spineColor: "#2F414B",
     text: "text-[#0F1518]",
     muted: "text-foreground",
@@ -197,7 +197,7 @@ export function BlogIndex({
                     className={`inline-flex shrink-0 items-center justify-center rounded-full px-4 py-2 text-xs font-semibold transition-colors ${
                       active
                         ? "bg-brand text-white hover:bg-brand/90"
-                        : "border border-gray-300 bg-white text-gray-900 hover:bg-gray-100"
+                        : "border border-gray-300 bg-white text-gray-900 hover:border-brand-light hover:bg-brand-light/20"
                     }`}
                   >
                     {tagLabel(tag)}

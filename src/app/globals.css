@@ -151,7 +151,7 @@
   --surface-muted: #eef3f5;
   --surface-elevated: #ffffff;
   --apy-band-inactive: #eef2f6;
-  --apy-band-base: #e3e2ff;
+  --apy-band-base: color-mix(in oklab, var(--avana-purple-light) 40%, #fff);
   --apy-band-premium: #BAB7FF;
   --apy-band-risk: var(--avana-purple);
 }
@@ -1608,9 +1608,9 @@ body:has([data-developer-doc-shell]) footer.site-content-shell {
   height: 52px;
   border-radius: 999px;
   color: var(--avana-purple);
-  background: linear-gradient(145deg, #f6f5ff, #fff);
-  border: 1px solid #e8e7ff;
-  box-shadow: 0 8px 24px -12px rgb(151 142 255 / 35%);
+  background: linear-gradient(145deg, color-mix(in oklab, var(--avana-purple-light) 22%, #fff), #fff);
+  border: 1px solid color-mix(in oklab, var(--avana-purple-light) 55%, #fff);
+  box-shadow: 0 8px 24px -12px rgb(186 183 255 / 55%);
 }
 .ask-suggestions {
   display: flex;
@@ -1651,8 +1651,8 @@ body:has([data-developer-doc-shell]) footer.site-content-shell {
   height: 26px;
   border-radius: 999px;
   color: var(--avana-purple);
-  background: linear-gradient(145deg, #f6f5ff, #fff);
-  border: 1px solid #e8e7ff;
+  background: linear-gradient(145deg, color-mix(in oklab, var(--avana-purple-light) 22%, #fff), #fff);
+  border: 1px solid color-mix(in oklab, var(--avana-purple-light) 55%, #fff);
 }
 .ask-response-body {
   flex: 1;
@@ -1776,7 +1776,7 @@ body:has([data-developer-doc-shell]) footer.site-content-shell {
 }
 .ask-composer:focus-within,
 .ask-conversation[data-step="1"] .ask-composer {
-  border-color: color-mix(in oklab, var(--avana-purple) 45%, transparent);
+  border-color: var(--avana-purple-light);
 }
 .ask-composer > svg {
   flex-shrink: 0;
@@ -1869,7 +1869,7 @@ body:has([data-developer-doc-shell]) footer.site-content-shell {
   width: 13px;
   height: 13px;
   flex-shrink: 0;
-  border: 1.5px solid #e3e2ff;
+  border: 1.5px solid color-mix(in oklab, var(--avana-purple-light) 45%, #fff);
   border-top-color: var(--avana-purple);
   border-radius: 50%;
   animation: ask-work-spin 900ms linear infinite;

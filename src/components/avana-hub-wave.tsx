@@ -163,7 +163,7 @@ export function AvanaHubWave({ variant }: { variant: HubWaveVariant }) {
           overflow: hidden;
           border-radius: 8px;
           background:
-            radial-gradient(120% 90% at 50% 0%, rgba(151, 142, 255, 0.05), transparent 70%),
+            radial-gradient(120% 90% at 50% 0%, rgba(186, 183, 255, 0.18), transparent 70%),
             #f8fafb;
         }
         .hw-svg { display: block; width: 100%; height: 100%; }

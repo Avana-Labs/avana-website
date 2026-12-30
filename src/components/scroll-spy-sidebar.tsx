@@ -67,7 +67,7 @@ const colorClasses = {
     text: "text-type-accent",
     labelText: "text-type-accent",
     summary: "text-type-accent",
-    glow: "shadow-[0_0_0_4px_rgba(151,142,255,0.14)]",
+    glow: "shadow-[0_0_0_4px_rgba(186,183,255,0.45)]",
   },
   emerald: {
     bar: "bg-brand",
@@ -75,7 +75,7 @@ const colorClasses = {
     text: "text-type-accent",
     labelText: "text-type-accent",
     summary: "text-type-accent",
-    glow: "shadow-[0_0_0_4px_rgba(151,142,255,0.14)]",
+    glow: "shadow-[0_0_0_4px_rgba(186,183,255,0.45)]",
   },
   violet: {
     bar: "bg-brand",
@@ -83,7 +83,7 @@ const colorClasses = {
     text: "text-type-accent",
     labelText: "text-type-accent",
     summary: "text-type-accent",
-    glow: "shadow-[0_0_0_4px_rgba(151,142,255,0.14)]",
+    glow: "shadow-[0_0_0_4px_rgba(186,183,255,0.45)]",
   },
   amber: {
     bar: "bg-brand",
@@ -91,7 +91,7 @@ const colorClasses = {
     text: "text-type-accent",
     labelText: "text-type-accent",
     summary: "text-type-accent",
-    glow: "shadow-[0_0_0_4px_rgba(151,142,255,0.14)]",
+    glow: "shadow-[0_0_0_4px_rgba(186,183,255,0.45)]",
   },
   purple: {
     bar: "bg-brand",
@@ -99,7 +99,7 @@ const colorClasses = {
     text: "text-type-accent",
     labelText: "text-type-accent",
     summary: "text-type-accent",
-    glow: "shadow-[0_0_0_4px_rgba(151,142,255,0.14)]",
+    glow: "shadow-[0_0_0_4px_rgba(186,183,255,0.45)]",
   },
   rose: {
     bar: "bg-brand",
@@ -107,7 +107,7 @@ const colorClasses = {
     text: "text-type-accent",
     labelText: "text-type-accent",
     summary: "text-type-accent",
-    glow: "shadow-[0_0_0_4px_rgba(151,142,255,0.14)]",
+    glow: "shadow-[0_0_0_4px_rgba(186,183,255,0.45)]",
   },
   slate: {
     bar: "bg-brand",
@@ -115,7 +115,7 @@ const colorClasses = {
     text: "text-type-accent",
     labelText: "text-type-accent",
     summary: "text-type-accent",
-    glow: "shadow-[0_0_0_4px_rgba(151,142,255,0.14)]",
+    glow: "shadow-[0_0_0_4px_rgba(186,183,255,0.45)]",
   },
 }
 

@@ -336,7 +336,7 @@ function HeroSectionBody(locale: AppLocale, spokeLabel: (pool: HomepagePool) => 
 
                             {/* Supply card */}
                             <div
-                              className="absolute rounded-2xl bg-card px-3 py-2.5 ring-1 ring-brand/30"
+                              className="absolute rounded-2xl bg-card px-3 py-2.5 ring-1 ring-brand-light"
                               style={{ left: "2%", top: "8%", width: "70%", height: "33%" }}
                             >
                               <span className="block text-[10px] font-medium text-muted-foreground">Supply</span>
@@ -358,7 +358,7 @@ function HeroSectionBody(locale: AppLocale, spokeLabel: (pool: HomepagePool) => 
 
                             {/* Borrower demand card */}
                             <div
-                              className="absolute rounded-2xl bg-card px-3 py-2.5 ring-1 ring-brand/30"
+                              className="absolute rounded-2xl bg-card px-3 py-2.5 ring-1 ring-brand-light"
                               style={{ left: "28%", top: "57%", width: "70%", height: "33%" }}
                             >
                               <span className="block text-[10px] font-medium text-muted-foreground">Borrowed</span>

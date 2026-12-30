@@ -100,7 +100,7 @@ export default function InvestGrowthCalculatorSection() {
               <p className="text-sm font-semibold tracking-[-0.03em] text-type-tertiary">
                 {t("Avana APY")}
               </p>
-              <div className="inline-flex items-center rounded-full bg-brand-light/30 px-4 py-2 text-type-accent ring-1 ring-brand/25">
+              <div className="inline-flex items-center rounded-full bg-brand-light/30 px-4 py-2 text-type-accent ring-1 ring-brand-light">
                 <span className="text-[1.15rem] font-semibold tracking-[-0.04em] md:text-[1.35rem]">
                   12.0%
                 </span>
