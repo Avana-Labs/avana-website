@@ -273,7 +273,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "קראו את הצעת ה-ARFC",
-      "secondaryCta": "פתיחת רשת הבדיקה"
+      "secondaryCta": "פתיחת רשת הבדיקה",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "רשת בדיקה"
     },
     "features": {
       "eyebrow": "תכונות מפתח",

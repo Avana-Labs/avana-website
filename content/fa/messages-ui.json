@@ -264,7 +264,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "خواندن پروپوزال ARFC",
-      "secondaryCta": "باز کردن شبکه آزمایشی"
+      "secondaryCta": "باز کردن شبکه آزمایشی",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "شبکه آزمایشی"
     },
     "features": {
       "eyebrow": "ویژگی‌های کلیدی",

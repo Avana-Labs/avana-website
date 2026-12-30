@@ -273,7 +273,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "ARFC 제안서 읽기",
-      "secondaryCta": "테스트넷 열기"
+      "secondaryCta": "테스트넷 열기",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "테스트넷"
     },
     "features": {
       "eyebrow": "주요 특징",

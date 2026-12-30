@@ -264,7 +264,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "阅读 ARFC 提案",
-      "secondaryCta": "启动测试网"
+      "secondaryCta": "启动测试网",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "测试网"
     },
     "features": {
       "eyebrow": "主要特点",

@@ -273,7 +273,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "Read the ARFC",
-      "secondaryCta": "Launch Testnet"
+      "secondaryCta": "Launch Testnet",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "Testnet"
     },
     "trustedBy": {
       "caption": "Trusted by teams that ship high-quality Web3 products"

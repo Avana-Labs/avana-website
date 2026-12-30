@@ -273,7 +273,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "Đọc đề xuất ARFC",
-      "secondaryCta": "Mở mạng thử nghiệm"
+      "secondaryCta": "Mở mạng thử nghiệm",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "Mạng thử nghiệm"
     },
     "features": {
       "eyebrow": "Các tính năng chính",

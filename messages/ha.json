@@ -273,7 +273,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "Karanta Shawarar ARFC",
-      "secondaryCta": "Buɗe hanyar sadarwar gwaji"
+      "secondaryCta": "Buɗe hanyar sadarwar gwaji",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "Testnet"
     },
     "features": {
       "eyebrow": "Manyan Fasali",

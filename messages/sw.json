@@ -273,7 +273,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "Soma Pendekezo la ARFC",
-      "secondaryCta": "Fungua mtandao wa majaribio"
+      "secondaryCta": "Fungua mtandao wa majaribio",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "Testnet"
     },
     "features": {
       "eyebrow": "Vipengele Muhimu",
