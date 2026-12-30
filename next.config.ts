@@ -17,7 +17,7 @@ const withBundleAnalyzer = bundleAnalyzer({
 
 const legacyMarketingRedirects = [
   { source: "/open-spoke", destination: "/borrow" },
-  { source: "/stable-spoke", destination: "/lend" },
+  { source: "/stable-spoke", destination: "/earn" },
   // /credit-lines no longer exists; send the legacy webapp URL home.
   { source: "/webapp", destination: "/" },
   { source: "/credit-lines", destination: "/" },

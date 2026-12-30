@@ -92,10 +92,10 @@ Answers to common questions about borrowing against LP positions, supported pool
   "/borrow": withFooter(`# Borrow on ${SITE_NAME}
 
 Post Uniswap, Curve, Balancer, and other LP tokens as collateral and borrow against them while continuing to earn trading fees. See ${SITE_URL}/borrow.`),
-  "/lend": withFooter(`# Earn on ${SITE_NAME}
+  "/earn": withFooter(`# Earn on ${SITE_NAME}
 
 Supply assets to the Aave v4 Lend Spoke that funds LP-collateralized markets. See ${SITE_URL}/lend.`),
-  "/multiply": withFooter(`# Loop on ${SITE_NAME}
+  "/loop": withFooter(`# Loop on ${SITE_NAME}
 
 Loop LP collateral to increase exposure with managed liquidation risk. See ${SITE_URL}/multiply.`),
 }

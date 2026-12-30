@@ -126,7 +126,7 @@ const leverageFaqItems: InlineFaqItem[] = [
 
 export async function generateMetadata({ params }: LocaleParamsProps) {
   const locale = await resolveLocaleParam(params)
-  return createPageMetadata(locale, "multiply", "/multiply", {
+  return createPageMetadata(locale, "multiply", "/loop", {
     keywords: ["LP leverage","AMM leverage","DeFi leverage","DeFi perps","LP perps","LP collateral","Aave v4"],
   })
 }

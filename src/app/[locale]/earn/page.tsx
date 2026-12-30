@@ -113,7 +113,7 @@ function KeyFeatureCard({
 
 export async function generateMetadata({ params }: LocaleParamsProps) {
   const locale = await resolveLocaleParam(params)
-  return createPageMetadata(locale, "lend", "/lend", {
+  return createPageMetadata(locale, "lend", "/earn", {
     keywords: [
       "LP-backed credit","DeFi lending","stablecoin yield","Aave v4","onchain yield","supply markets",
     ],
