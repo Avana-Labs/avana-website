@@ -17,8 +17,7 @@ export default function Header(): React.JSX.Element {
       <div className="site-content-shell flex h-16 items-center justify-between gap-4 md:h-[54px] md:gap-3 lg:h-[82px] lg:max-w-[76rem]! lg:gap-6">
         <div className="inline-flex shrink-0 items-center">
           <Link href={siteRoutes.home} aria-label={SITE_NAME} data-framer-name="Logo" className="avana-wordmark-link inline-flex items-center">
-            <AvanaWordmark title={t("a11y.logo", { site: SITE_NAME })} wingsOnly className="h-8 w-auto text-[#0F1518] md:hidden" />
-            <AvanaWordmark title={t("a11y.logo", { site: SITE_NAME })} className="hidden h-[42px] w-auto text-[#0F1518] md:block lg:h-[44px]" />
+            <AvanaWordmark title={t("a11y.logo", { site: SITE_NAME })} className="h-9 w-auto text-[#0F1518] md:h-[42px] lg:h-[44px]" />
           </Link>
         </div>
 

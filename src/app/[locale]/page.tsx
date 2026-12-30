@@ -75,7 +75,7 @@ export default async function Home({ params }: LocaleParamsProps) {
             headline over the line field. */}
         <div className="site-content-shell pt-14 sm:flex sm:min-h-[38rem] sm:flex-col sm:items-center sm:pb-[19rem] sm:text-center md:min-h-[44rem] md:pt-32 lg:min-h-[48rem] lg:pt-44">
           <div className="max-w-[40rem] sm:flex sm:max-w-none sm:flex-col sm:items-center">
-            <h1 className="text-[1.875rem] leading-[1.25] tracking-[-0.0125em] text-foreground max-sm:text-balance sm:text-[2.375rem] sm:leading-[1.1] sm:tracking-[-0.03em] sm:[font-variation-settings:'wght'_350] md:text-[2.75rem] lg:text-[3rem]">
+            <h1 className="text-[length:min(1.875rem,calc(7.5vw-3px))] leading-[1.25] tracking-[-0.0125em] text-foreground max-sm:text-balance sm:text-[2.375rem] sm:leading-[1.1] sm:tracking-[-0.03em] sm:[font-variation-settings:'wght'_350] md:text-[2.75rem] lg:text-[3rem]">
               <span className="sm:hidden">{t("hero.titleLine1Mobile")}</span>
               <span className="hidden sm:inline">{t("hero.titleLine1")}</span>
               <br />
