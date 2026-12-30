@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "راه‌اندازی Testnet"
+      "sandboxLong": "راه‌اندازی Testnet",
+      "useAvana": "استفاده از Avana"
     },
     "mega": {
       "exploreProducts": "محصولات را کاوش کنید",

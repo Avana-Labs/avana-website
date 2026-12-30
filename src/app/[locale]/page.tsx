@@ -77,7 +77,7 @@ export default async function Home({ params }: LocaleParamsProps) {
           <div className="max-w-[40rem] sm:flex sm:max-w-none sm:flex-col sm:items-center">
             <h1 className="text-[1.875rem] leading-[1.25] tracking-[-0.0125em] text-foreground max-sm:text-balance sm:text-[2.375rem] sm:leading-[1.1] sm:tracking-[-0.03em] sm:[font-variation-settings:'wght'_350] md:text-[2.75rem] lg:text-[3rem]">
               <span className="sm:hidden">{t("hero.titleLine1Mobile")}</span>
-              <span className="hidden text-brand sm:inline">{t("hero.titleLine1")}</span>
+              <span className="hidden font-semibold text-brand [font-variation-settings:'wght'_600] sm:inline">{t("hero.titleLine1")}</span>
               <br />
               <span className="text-type-secondary sm:hidden">{t("hero.titleLine2Mobile")}</span>
               <span className="hidden text-type-secondary sm:inline">{t("hero.titleLine2")}</span>

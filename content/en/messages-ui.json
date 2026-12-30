@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "Launch Testnet"
+      "sandboxLong": "Launch Testnet",
+      "useAvana": "Use Avana"
     },
     "mega": {
       "exploreProducts": "Explore Products",

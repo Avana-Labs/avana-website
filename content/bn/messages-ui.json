@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "Testnet চালু করুন"
+      "sandboxLong": "Testnet চালু করুন",
+      "useAvana": "Avana ব্যবহার করুন"
     },
     "mega": {
       "exploreProducts": "পণ্যগুলো অন্বেষণ করুন",

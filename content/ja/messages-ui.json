@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "テストネットを起動"
+      "sandboxLong": "テストネットを起動",
+      "useAvana": "Avanaを使う"
     },
     "mega": {
       "exploreProducts": "商品を探す",

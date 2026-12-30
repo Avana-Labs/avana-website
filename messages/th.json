@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "เปิดใช้งาน Testnet"
+      "sandboxLong": "เปิดใช้งาน Testnet",
+      "useAvana": "ใช้ Avana"
     },
     "mega": {
       "exploreProducts": "สำรวจสินค้า",

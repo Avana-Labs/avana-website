@@ -1968,3 +1968,48 @@ body:has([data-developer-doc-shell]) footer.site-content-shell {
     --fw-600: 560;
   }
 }
+
+/* Avana logo: the four wing feathers unfold once on load and sway on hover. CSS only. */
+.avana-wordmark__wing {
+  transform-box: fill-box;
+  transform-origin: 0% 100%;
+  animation: avana-wing-unfold 720ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--wing, 0) * 70ms + 120ms);
+}
+
+.avana-wordmark-link:hover .avana-wordmark__wing,
+.avana-wordmark-link:focus-visible .avana-wordmark__wing {
+  animation-name: avana-wing-unfold, avana-wing-sway;
+  animation-duration: 720ms, 560ms;
+  animation-delay: 0ms, calc(var(--wing, 0) * 45ms);
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1), ease-in-out;
+}
+
+@keyframes avana-wing-unfold {
+  from {
+    opacity: 0;
+    transform: rotate(-32deg) scale(0.55);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes avana-wing-sway {
+  0%,
+  100% {
+    transform: none;
+  }
+  45% {
+    transform: rotate(-9deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .avana-wordmark__wing,
+  .avana-wordmark-link:hover .avana-wordmark__wing,
+  .avana-wordmark-link:focus-visible .avana-wordmark__wing {
+    animation: none;
+  }
+}

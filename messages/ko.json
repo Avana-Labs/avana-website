@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "테스트넷 시작하기"
+      "sandboxLong": "테스트넷 시작하기",
+      "useAvana": "Avana 사용하기"
     },
     "mega": {
       "exploreProducts": "제품 탐색",

@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "启动测试网"
+      "sandboxLong": "启动测试网",
+      "useAvana": "使用 Avana"
     },
     "mega": {
       "exploreProducts": "探索产品",

@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "Запустить Testnet"
+      "sandboxLong": "Запустить Testnet",
+      "useAvana": "Открыть Avana"
     },
     "mega": {
       "exploreProducts": "Исследуйте продукты",

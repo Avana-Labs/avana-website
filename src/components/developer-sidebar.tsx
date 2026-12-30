@@ -282,7 +282,7 @@ export default function DeveloperSidebar() {
 
   return (
     <aside
-      className="sticky top-[73px] hidden h-[calc(100vh-73px)] w-64 shrink-0 border-r border-border xl:block"
+      className="sticky top-[73px] lg:top-[101px] hidden h-[calc(100vh-73px)] w-64 shrink-0 border-r border-border xl:block"
       style={sidebarTypeScale}
     >
       {/* Scrollable content */}

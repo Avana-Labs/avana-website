@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "Zindua Testnet"
+      "sandboxLong": "Zindua Testnet",
+      "useAvana": "Tumia Avana"
     },
     "mega": {
       "exploreProducts": "Chunguza Bidhaa",

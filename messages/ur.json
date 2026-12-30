@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "Testnet لانچ کریں"
+      "sandboxLong": "Testnet لانچ کریں",
+      "useAvana": "Avana استعمال کریں"
     },
     "mega": {
       "exploreProducts": "مصنوعات کو دریافت کریں",

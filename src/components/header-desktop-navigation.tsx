@@ -99,7 +99,7 @@ export default function HeaderDesktopNavigation() {
       <nav
         ref={navigationRef}
         aria-label={t("a11y.primaryNav")}
-        className="hidden min-w-0 items-center lg:flex lg:justify-self-center lg:gap-7 xl:gap-8"
+        className="hidden min-w-0 items-center lg:flex lg:gap-6 xl:gap-7"
         onMouseEnter={warmDesktopMenuPanel}
         onMouseLeave={scheduleDesktopMenuClose}
       >

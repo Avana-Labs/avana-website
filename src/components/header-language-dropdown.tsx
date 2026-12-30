@@ -1,6 +1,6 @@
 "use client"
 
-import { Check, ChevronDown, Globe2 } from "lucide-react"
+import { Check, Globe2 } from "lucide-react"
 import { useLocale, useTranslations } from "next-intl"
 import { useEffect, useRef, useState, useTransition } from "react"
 import { usePathname, useRouter } from "@/i18n/navigation"
@@ -111,30 +111,24 @@ export default function HeaderLanguageDropdown({
         onClick={() => { focusOnOpen.current = true; setIsOpen((current) => !current) }}
         aria-label={t("a11y.language", { language: selected.label })}
         disabled={isPending}
-        className={`site-header-nav-link group relative inline-flex items-center justify-center px-0 py-1 font-medium tracking-[-0.02em] transition-[color,opacity] duration-200 ease-out ${
+        className={`site-header-nav-link group relative inline-flex items-center justify-center font-medium tracking-[-0.02em] transition-[color,opacity] duration-200 ease-out ${
           isMobile
-            ? "h-10 gap-2 text-[1rem] text-type-accent"
-            : `h-9 gap-1.5 xl:gap-2 ${isOpen ? "text-type-accent" : "text-foreground hover:text-type-accent"}`
+            ? `size-10 rounded-md text-foreground/70 ${isOpen ? "text-foreground" : ""}`
+            : `size-8 rounded-md text-foreground/60 hover:text-foreground focus-visible:text-foreground ${isOpen ? "text-foreground" : ""}`
         }`}
       >
-        <Globe2 aria-hidden="true" className="h-[19px] w-[19px] shrink-0" strokeWidth={2.25} />
-        <span className={isMobile ? undefined : "hidden max-w-[9rem] truncate xl:inline"}>
-          {selected.label}
-        </span>
-        {isMobile ? (
-          <ChevronDown
-            aria-hidden="true"
-            className={`h-[17px] w-[17px] shrink-0 transition-transform duration-200 ease-out ${isOpen ? "rotate-180" : "rotate-0"}`}
-            strokeWidth={2.4}
-          />
-        ) : null}
+        <Globe2
+          aria-hidden="true"
+          className={isMobile ? "size-5 shrink-0" : "size-[19px] shrink-0 transition-transform duration-200 ease-out motion-safe:group-hover:scale-[1.08]"}
+          strokeWidth={isMobile ? 2 : 1.9}
+        />
       </button>
 
       {isOpen ? (
-        <div role="menu" className={`absolute z-50 pt-2 ${isMobile ? "end-[-3.25rem]" : "end-0"}`}>
+        <div role="menu" className={`absolute z-50 ${isMobile ? "end-[-3rem] pt-3" : "end-0 pt-[25px]"}`}>
           <div
-            className={`max-h-[28rem] overflow-y-auto rounded-[16px] border border-border bg-popover py-3 shadow-[0_18px_50px_rgba(15,23,42,0.12)] ${
-              isMobile ? "w-[min(20rem,calc(100vw-2rem))]" : "w-[23rem]"
+            className={`max-h-[min(520px,calc(100dvh-96px))] overflow-y-auto border border-border bg-background p-1 ${
+              isMobile ? "w-[min(20rem,calc(100vw-2rem))] rounded-lg" : "w-56 rounded-b-lg border-t-0"
             }`}
           >
             {locales.map((language) => {
@@ -147,14 +141,10 @@ export default function HeaderLanguageDropdown({
                   role="menuitem"
                   tabIndex={-1}
                   onClick={() => selectLocale(language.code)}
-                  className={`flex h-12 w-full items-center justify-between gap-4 px-5 text-start text-[1rem] font-medium tracking-[-0.03em] transition-colors duration-150 ease-out hover:bg-brand-light/15 ${
-                    isSelected ? "bg-brand-light/25 text-type-accent" : "text-foreground/80"
-                  }`}
+                  className="flex w-full items-center justify-between gap-2.5 rounded-md px-2.5 py-2 text-start text-[14px] text-foreground outline-none transition-colors duration-150 ease-out hover:bg-black/[0.045] focus:bg-black/[0.045]"
                 >
-                  <span>{language.label}</span>
-                  {isSelected ? (
-                    <Check aria-hidden="true" className="h-[18px] w-[18px] shrink-0" strokeWidth={2.4} />
-                  ) : null}
+                  <span lang={language.code}>{language.label}</span>
+                  {isSelected ? <Check aria-hidden="true" className="size-4 shrink-0 text-brand" strokeWidth={2.2} /> : null}
                 </button>
               )
             })}

@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "Testnet'i başlat"
+      "sandboxLong": "Testnet'i başlat",
+      "useAvana": "Avana'yı kullan"
     },
     "mega": {
       "exploreProducts": "Ürünleri Keşfet",

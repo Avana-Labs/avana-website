@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "أطلق Testnet"
+      "sandboxLong": "أطلق Testnet",
+      "useAvana": "استخدم Avana"
     },
     "mega": {
       "exploreProducts": "استكشاف المنتجات",

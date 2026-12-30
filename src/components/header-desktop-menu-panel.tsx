@@ -150,7 +150,7 @@ export default function HeaderDesktopMenuPanel({
           onExited()
         }
       }}
-      className={`fixed inset-x-0 top-16 z-40 hidden transform-gpu transition-[opacity,transform] duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] md:top-[54px] md:block ${
+      className={`fixed inset-x-0 top-16 z-40 hidden transform-gpu transition-[opacity,transform] duration-250 ease-[cubic-bezier(0.22,1,0.36,1)] md:top-[54px] md:block lg:top-[82px] ${
         isOpen ? "pointer-events-auto translate-y-0 opacity-100" : "pointer-events-none -translate-y-6 opacity-0"
       }`}
       aria-hidden={!isOpen}

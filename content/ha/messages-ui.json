@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "Kaddamar da Testnet"
+      "sandboxLong": "Kaddamar da Testnet",
+      "useAvana": "Yi amfani da Avana"
     },
     "mega": {
       "exploreProducts": "Binciki Kayayyaki",

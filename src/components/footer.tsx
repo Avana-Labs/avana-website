@@ -1,11 +1,11 @@
 /**
  * Footer - The site-wide footer component.
  */
-import { getImageProps } from "next/image"
 import { getLocale, getTranslations } from "next-intl/server"
+import { AvanaWordmark } from "@/components/avana-wordmark"
 import Link from "next/link"
 import { withLocale } from "@/lib/i18n/path"
-import { HEADER_WORDMARK_PATH, SITE_NAME, SOCIAL_URLS, siteRoutes } from "@/lib/site"
+import { SITE_NAME, SOCIAL_URLS, siteRoutes } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
 interface FooterLink {
@@ -58,7 +58,7 @@ export default async function Footer(): Promise<React.JSX.Element> {
       label: t("footer.socialAria", { network: t("footer.twitter") }),
       name: t("footer.twitter"),
       icon: socialIcons.twitter,
-      className: "bg-brand text-white hover:bg-brand/90",
+      className: "bg-[#0F1518] text-white hover:bg-[#0F1518]/85",
     },
     {
       href: SOCIAL_URLS.github,
@@ -108,22 +108,9 @@ export default async function Footer(): Promise<React.JSX.Element> {
             <Link
               prefetch={false}
               href={withLocale(locale, siteRoutes.home)}
-              className="inline-flex w-fit items-start justify-start"
+              className="avana-wordmark-link inline-flex w-fit items-start justify-start"
             >
-              {/* Keep this shared image in HTML instead of importing a page client chunk. */}
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                {...getImageProps({
-                  src: HEADER_WORDMARK_PATH,
-                  alt: t("a11y.logo", { site: SITE_NAME }),
-                  width: 480,
-                  height: 240,
-                  quality: 85,
-                  sizes: "121px",
-                  className: "h-[56px] w-auto origin-left scale-[1.08] -translate-x-[10%]",
-                }).props}
-                alt={t("a11y.logo", { site: SITE_NAME })}
-              />
+              <AvanaWordmark title={t("a11y.logo", { site: SITE_NAME })} className="h-10 w-auto text-[#0F1518]" />
             </Link>
             <p className="max-w-sm text-[1.02rem] font-normal leading-7 tracking-[-0.02em] text-type-secondary">
               {t("footer.blurb")}

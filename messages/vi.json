@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "Khởi chạy Testnet"
+      "sandboxLong": "Khởi chạy Testnet",
+      "useAvana": "Dùng Avana"
     },
     "mega": {
       "exploreProducts": "Khám phá Sản phẩm",

@@ -34,7 +34,7 @@ export default function HeaderMobileMenu({ open, onClose }: HeaderMobileMenuProp
     { href: siteRoutes.developers, label: t("nav.developers") },
     // Temporarily hidden — bring back later
     // { href: "https://governance.aave.com/", label: AAVE_ARFC_LABEL, external: true },
-    { href: "https://app.avana.cc", label: t("cta.sandboxLong"), external: true },
+    { href: "https://app.avana.cc", label: t("cta.useAvana"), external: true },
   ] as const
 
   useEffect(() => {

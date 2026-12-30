@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "Luncurkan Testnet"
+      "sandboxLong": "Luncurkan Testnet",
+      "useAvana": "Gunakan Avana"
     },
     "mega": {
       "exploreProducts": "Jelajahi Produk",
