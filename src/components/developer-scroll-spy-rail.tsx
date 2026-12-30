@@ -11,7 +11,7 @@ const DeferredScrollSpySidebar = dynamic(
 interface DeveloperScrollSpyRailProps {
   sections: Array<{ id: string; title: string }>
   pageSummary?: string
-  sectionColor?: "blue" | "emerald" | "violet" | "amber" | "cyan" | "rose" | "slate"
+  sectionColor?: "blue" | "emerald" | "violet" | "amber" | "purple" | "rose" | "slate"
 }
 
 export function DeveloperScrollSpyRail({
@@ -32,7 +32,7 @@ export function DeveloperScrollSpyRail({
       <DeferredScrollSpySidebar
         sections={sections}
         pageSummary={pageSummary}
-        sectionColor="cyan"
+        sectionColor="purple"
       />
     </aside>
   )

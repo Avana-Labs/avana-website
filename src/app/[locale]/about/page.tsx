@@ -59,31 +59,32 @@ export default async function AboutPage({ params }: LocaleParamsProps) {
         <div className="site-content-shell">
           <div className="mx-auto text-center">
             <h1
-              aria-label={`Introducing ${SITE_NAME}: The lending market for AMM liquidity.`}
+              aria-label={`Introducing ${SITE_NAME}: The lending network for AMM liquidity.`}
               className="type-display-title text-foreground"
             >
               <span>{`Introducing ${SITE_NAME}:`}</span>
               <br />
-              <span className="text-type-accent">
-                The lending market for AMM liquidity.
+              <span className="text-brand">
+                The lending network for AMM liquidity.
               </span>
             </h1>
           </div>
 
-          <div className="relative mt-10 aspect-[1630/965] w-full overflow-hidden lg:mt-14">
+          <div className="relative mt-10 aspect-[1524/949] w-full lg:mt-14">
             <Image
               src="/avana-pool-hero.webp"
               alt="Avana about hero image"
               fill
               priority
-              sizes="(min-width: 1024px) 1024px, 100vw"
-              className="object-cover"
+              quality={85}
+              sizes="(min-width: 1280px) 1216px, 100vw"
+              className="object-contain"
             />
           </div>
 
           <div className="mx-auto mt-10 max-w-3xl space-y-8 lg:mt-14">
             <SectionLead variant="body">
-              Avana is building the lending market for AMM liquidity on Aave V4. Our mission is to make AMM liquidity
+              Avana is building the lending network for AMM liquidity on Aave V4. Our mission is to make AMM liquidity
               positions usable as collateral across DeFi.
             </SectionLead>
             <p className="type-body-copy">
@@ -110,7 +111,7 @@ export default async function AboutPage({ params }: LocaleParamsProps) {
                       key={title}
                       className="flex h-full flex-col rounded-2xl border border-border bg-card p-5 md:min-h-[17rem] md:p-6"
                     >
-                      <Icon className="size-7 text-type-accent" strokeWidth={1.8} aria-hidden="true" />
+                      <Icon className="size-7 text-brand" strokeWidth={1.8} aria-hidden="true" />
                       <FeatureCardTitle as="h2" className="mt-7">
                         {number}. {title}
                       </FeatureCardTitle>

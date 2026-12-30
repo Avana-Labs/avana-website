@@ -285,7 +285,7 @@ export default async function PriceStatesPage({ params }: LocaleParamsProps) {
       <DeveloperScrollSpyRail
         sections={sections}
         pageSummary="The four price states, what each allows, grace, sequencer gate, standby switch and playbook P-02."
-        sectionColor="cyan"
+        sectionColor="purple"
       />
     </div>
   ))

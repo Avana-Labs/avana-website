@@ -20,8 +20,8 @@
       "helpCenter": "Hilfezentrum",
       "aaveArfc": "Aave ARFC",
       "borrow": "Leihen",
-      "lend": "Leihen",
-      "multiply": "Multiplizieren",
+      "lend": "Erträge",
+      "multiply": "Leverage",
       "about": "Über",
       "newsroom": "Nachrichtenredaktion",
       "brand": "Marke",
@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "Testnet starten"
+      "sandboxLong": "Testnet starten",
+      "useAvana": "Avana nutzen"
     },
     "mega": {
       "exploreProducts": "Produkte entdecken",
@@ -45,9 +46,9 @@
       "highlights": "Höhepunkte",
       "borrowAgainstLp": "Gegen LP leihen",
       "borrowAgainstLpDesc": "Schalte Liquidität aus LP-Exposition frei, ohne die Strategie zu verlassen.",
-      "openMultiply": "Öffnen LP multiplizieren",
+      "openMultiply": "Gehebelte LP-Position eröffnen",
       "openMultiplyDesc": "Verwenden Sie AMM Positionen als Sicherheiten für verwaltete Exposition im Pool.",
-      "lendThroughHub": "Verleihen über den Hub",
+      "lendThroughHub": "Erträge über den Hub",
       "lendThroughHubDesc": "Kapital mit klarerem Ausführungskontext zuweisen.",
       "aboutDesc": "Unternehmens- und Produktthesen hinter Avana.",
       "followNotes": "Produktanmerkungen beachten",
@@ -62,7 +63,7 @@
       "understandLiquidationDesc": "Wie LP-gestützte Positionen überwacht und abgewickelt werden."
     },
     "footer": {
-      "blurb": "Avana ist ein auf Aave V4 aufgebautes Kreditprotokoll, das es ermöglicht, AMM-Liquiditätspool-Positionen als Sicherheiten zu nutzen. Liquiditätsanbieter von Uniswap, Balancer, Curve oder Aerodrome können unterstützte LP-Positionen hinterlegen, diese innerhalb marktspezifischer Risikorahmen bewerten lassen und Kredite dagegen aufnehmen, während die Positionen in den zugrunde liegenden Pools aktiv bleiben.",
+      "blurb": "Avana ist ein LP-Sicherheiten-Protokoll auf Aave v4, mit dem Liquiditätsanbieter gegen aktive Positionen Kredite aufnehmen, während diese im Pool bleiben.",
       "explore": "Erkunden",
       "resources": "Ressourcen",
       "docs": "Dokumente",
@@ -212,12 +213,12 @@
       "description": "Leihen Sie gegen Live-LP-Positionen, ohne den Pool zu verlassen. Verdienen Sie weiterhin Gebühren, während Sie Liquidität auf Aave v4 freischalten."
     },
     "lend": {
-      "title": "Leihen",
+      "title": "Erträge",
       "description": "Stellen Sie Kapital für Avana's Lend Spoke bereit und erzielen Sie Erträge von LP-gestützten Kreditnehmern auf Aave v4."
     },
     "multiply": {
-      "title": "Multiplizieren",
-      "description": "Steigern Sie LP-Exposition mit verwalteten Multiplikator-Strategien, unterstützt durch gesicherte AMM-Positionen."
+      "title": "Leverage",
+      "description": "Erhöhen Sie Ihr LP-Exposure mit verwalteten Leverage-Strategien, gedeckt durch unterstützte AMM-Positionen."
     },
     "brand": {
       "title": "Marke",
@@ -225,7 +226,7 @@
     },
     "faq": {
       "title": "Häufig gestellte Fragen",
-      "description": "Antworten über Avana LP Sicherheiten, Ausleihen, Verleihen, Multiplizieren, Liquidation und Aave v4 Architektur."
+      "description": "Antworten zu Avana LP-Sicherheiten, Kreditaufnahme, Kreditvergabe, Hebel, Liquidation und der Aave v4-Architektur."
     },
     "newsroom": {
       "title": "Nachrichtenredaktion",
@@ -263,7 +264,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "ARFC lesen",
-      "secondaryCta": "Testnet öffnen"
+      "secondaryCta": "Testnet öffnen",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "Testnet"
     },
     "features": {
       "eyebrow": "Hauptmerkmale",
@@ -294,12 +297,12 @@
       "cta": "Testnet öffnen"
     },
     "lend": {
-      "title": "An LP Märkte verleihen",
+      "title": "Erträge aus LP-Märkten",
       "subtitle": "Erzielen Sie Rendite von Kreditnehmern unter Verwendung von live LP Sicherheiten auf Aave v4.",
       "cta": "Testnet öffnen"
     },
     "multiply": {
-      "title": "Multipliziere LP Belichtung",
+      "title": "LP-Exposure per Leverage steigern",
       "subtitle": "Verwenden Sie unterstützte Positionen als Sicherheiten, um ein verwaltetes Richtungsengagement hinzuzufügen.",
       "cta": "Testnet öffnen"
     },

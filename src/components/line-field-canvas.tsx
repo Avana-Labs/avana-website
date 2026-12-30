@@ -2,8 +2,8 @@
 
 import { useEffect, useRef } from "react"
 
-// Brand colors from globals.css (--avana-cyan, --type-color-secondary).
-const CYAN = "1, 170, 207"
+// Brand colors from globals.css (--avana-purple, --type-color-secondary).
+const BRAND = "151, 142, 255"
 const GREY = "115, 114, 108"
 
 const LINES_PER_SIDE = 56
@@ -61,14 +61,14 @@ export default function LineFieldCanvas({ className }: { className?: string }) {
 
       // Dark at the waist, fading to transparent at the edges.
       gradient = ctx.createLinearGradient(0, 0, width, 0)
-      gradient.addColorStop(0, `rgba(${CYAN}, 0)`)
-      gradient.addColorStop(0.16, `rgba(${CYAN}, 0.16)`)
-      gradient.addColorStop(0.36, `rgba(${CYAN}, 0.5)`)
+      gradient.addColorStop(0, `rgba(${BRAND}, 0)`)
+      gradient.addColorStop(0.16, `rgba(${BRAND}, 0.16)`)
+      gradient.addColorStop(0.36, `rgba(${BRAND}, 0.5)`)
       gradient.addColorStop(0.47, `rgba(${GREY}, 0.75)`)
       gradient.addColorStop(0.53, `rgba(${GREY}, 0.75)`)
-      gradient.addColorStop(0.64, `rgba(${CYAN}, 0.5)`)
-      gradient.addColorStop(0.84, `rgba(${CYAN}, 0.16)`)
-      gradient.addColorStop(1, `rgba(${CYAN}, 0)`)
+      gradient.addColorStop(0.64, `rgba(${BRAND}, 0.5)`)
+      gradient.addColorStop(0.84, `rgba(${BRAND}, 0.16)`)
+      gradient.addColorStop(1, `rgba(${BRAND}, 0)`)
     }
 
     const draw = (time: number) => {

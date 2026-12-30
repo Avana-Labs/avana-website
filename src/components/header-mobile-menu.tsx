@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent } from "react"
+import { APP_NETWORK_LINKS } from "@/components/header-use-avana-menu"
 import { createPortal } from "react-dom"
 import { useTranslations } from "next-intl"
 import { Link } from "@/i18n/navigation"
@@ -34,8 +35,8 @@ export default function HeaderMobileMenu({ open, onClose }: HeaderMobileMenuProp
     { href: siteRoutes.developers, label: t("nav.developers") },
     // Temporarily hidden — bring back later
     // { href: "https://governance.aave.com/", label: AAVE_ARFC_LABEL, external: true },
-    { href: "https://app.avana.cc", label: t("cta.sandboxLong"), external: true },
-  ] as const
+    ...APP_NETWORK_LINKS.map((network) => ({ href: network.href, label: `${t("cta.useAvana")} · ${network.label}`, external: true })),
+  ]
 
   useEffect(() => {
     let frame = 0

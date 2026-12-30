@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "שוקי Multiply",
+      "name": "שווקי Leverage",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "מהו Avana Multiply?",
-          "a": "Multiply הוא תהליך בארגז החול הציבורי של Avana בכתובת app.avana.cc. בתהליך עבודה אחד, הוא לווה כנגד ביטחונות LP ומשקיע מחדש את הכספים שנלוו כדי להגדיל את החשיפה. ארגז החול משתמש בנכסים מדומים ואינו מבצע עסקאות על השרשרת.\n\nMultiply אינו חלק משווקי Aave V4 של Avana, שמכסים הלוואה כנגד פוזיציות Uniswap v3 ב-Ethereum ופוזיציות Aerodrome Slipstream ב-Base."
+          "q": "מה זה Avana Leverage?",
+          "a": "Leverage הוא תהליך בארגז החול הציבורי של Avana בכתובת app.avana.cc. בתהליך עבודה אחד, הוא לווה כנגד ביטחונות LP ומשקיע מחדש את הכספים שנלוו כדי להגדיל את החשיפה. ארגז החול משתמש בנכסים מדומים ואינו מבצע עסקאות על השרשרת.\n\nLeverage אינו חלק משווקי Aave V4 של Avana, שמכסים הלוואה כנגד פוזיציות Uniswap v3 ב-Ethereum ופוזיציות Aerodrome Slipstream ב-Base."
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "במה Multiply שונה מהלוואה?",
-          "a": "הלוואה מעניקה לכם נכסים שניתן להשתמש בהם ישירות כל עוד החשבון נשאר בריא. Multiply משתמש בכוח הלוואה המגובה ב-LP בתוך אסטרטגיה מנוהלת. ההון שנלווה מושקע בחשיפה מאושרת ומנוהל כפוזיציה אחת.\n\nMultiply מוסיף מינוף. מינוף מגדיל את יעילות ההון ואת התשואה הפוטנציאלית, אך הוא גם מגדיל את הסיכון לירידה, את סיכון החיסול ואת הרגישות לתנודות מחיר. כאשר פוזיציה ממונפת בלולאה, תצוגת מצב הבריאות חשובה יותר, לא פחות."
+          "q": "במה Leverage שונה מלקיחת הלוואה?",
+          "a": "הלוואה מעניקה לכם נכסים שניתן להשתמש בהם ישירות כל עוד החשבון נשאר בריא. Leverage משתמש בכוח הלוואה המגובה ב-LP בתוך אסטרטגיה מנוהלת. ההון שנלווה מושקע בחשיפה מאושרת ומנוהל כפוזיציה אחת.\n\nLeverage מוסיף חוב לפוזיציה. הדבר מגדיל את יעילות ההון ואת התשואה הפוטנציאלית, אך הוא גם מגדיל את הסיכון לירידה, את סיכון החיסול ואת הרגישות לתנודות מחיר. כאשר פוזיציה ממונפת, תצוגת מצב הבריאות חשובה יותר, לא פחות."
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "האם שומרים על ה-LP בזמן שימוש ב-Multiply?",
-          "a": "כן. פוזיציית ה-LP נשארת בסיס הביטחונות כל עוד פוזיציית ה-Multiply פתוחה. אין צורך לצאת מפוזיציית ה-AMM כדי ליצור חשיפה ממונפת.\n\nפוזיציית ה-LP עדיין מגבה חוב, ולכן כללי הביטחונות חלים, וניתן לחסל אותה אם החשבון הופך ללא בריא. המשתמשים מנטרים את שווי הביטחונות, החוב, המינוף ומרווח הביטחון מפני חיסול כל עוד הלולאה פתוחה."
+          "q": "האם אני שומר על ה-LP שלי בזמן השימוש ב-Leverage?",
+          "a": "כן. פוזיציית ה-LP נשארת בסיס הביטחונות כל עוד פוזיציית ה-Leverage פתוחה. אין צורך לצאת מפוזיציית ה-AMM כדי ליצור חשיפה ממונפת.\n\nפוזיציית ה-LP עדיין מגבה חוב, ולכן כללי הביטחונות חלים, וניתן לחסל אותה אם החשבון הופך ללא בריא. המשתמשים מנטרים את שווי הביטחונות, החוב, המינוף ומרווח הביטחון מפני חיסול כל עוד הפוזיציה פתוחה."
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "מה משתמשים מנטרים אחרי פתיחת פוזיציה?",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Leverage flow, users also see leverage level and unwind controls."
         }
       ]
     }

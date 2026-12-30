@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Multiply 시장",
+      "name": "Leverage 시장",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "Avana 곱하기는 무엇입니까?",
-          "a": "Multiply는 app.avana.cc에 있는 Avana 공개 샌드박스의 흐름입니다. 하나의 워크플로에서 LP 담보로 차입하고 차입한 자금을 재투자해 익스포저를 늘립니다. 샌드박스는 시뮬레이션 자산을 사용하며 온체인 트랜잭션을 실행하지 않습니다.\n\nMultiply는 Avana의 Aave V4 마켓에 포함되지 않습니다. 이 마켓은 Ethereum의 Uniswap v3 포지션과 Base의 Aerodrome Slipstream 포지션을 담보로 한 차입을 다룹니다."
+          "q": "Avana Leverage란 무엇인가요?",
+          "a": "Leverage는 app.avana.cc에 있는 Avana 공개 샌드박스의 흐름입니다. 하나의 워크플로에서 LP 담보로 차입하고 차입한 자금을 재투자해 익스포저를 늘립니다. 샌드박스는 시뮬레이션 자산을 사용하며 온체인 트랜잭션을 실행하지 않습니다.\n\nLeverage는 Avana의 Aave V4 마켓에 포함되지 않습니다. 이 마켓은 Ethereum의 Uniswap v3 포지션과 Base의 Aerodrome Slipstream 포지션을 담보로 한 차입을 다룹니다."
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "곱셈은 빌리는 것과 어떻게 다른가요?",
-          "a": "차입을 통해 계정이 건전한 동안 바로 사용할 수 있는 자산을 얻습니다. Multiply는 LP 기반 차입력을 관리형 전략 안에서 사용합니다. 차입한 자본은 승인된 익스포저에 투입되며 하나의 포지션으로 추적됩니다.\n\nMultiply는 레버리지를 더합니다. 레버리지는 자본 효율성과 잠재 수익을 높이지만, 하방 리스크, 청산 리스크, 가격 변동에 대한 민감도도 높입니다. 포지션을 루핑할 때는 건전성 확인이 더 중요해집니다."
+          "q": "Leverage는 대출과 어떻게 다른가요?",
+          "a": "차입을 통해 계정이 건전한 동안 바로 사용할 수 있는 자산을 얻습니다. Leverage는 LP 기반 차입력을 관리형 전략 안에서 사용합니다. 차입한 자본은 승인된 익스포저에 투입되며 하나의 포지션으로 추적됩니다.\n\nLeverage는 포지션에 부채를 더합니다. 이는 자본 효율성과 잠재 수익을 높이지만, 하방 리스크, 청산 리스크, 가격 변동에 대한 민감도도 높입니다. 포지션에 레버리지를 걸 때는 건전성 확인이 더 중요해집니다."
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "Multiply를 사용할 때 LP을 유지하나요?",
-          "a": "네. Multiply 포지션이 열려 있는 동안 LP 포지션은 계속 담보 기반으로 남습니다. 레버리지 익스포저를 만들기 위해 AMM 포지션에서 나올 필요가 없습니다.\n\nLP 포지션은 여전히 부채를 뒷받침하므로 담보 규칙이 적용되며, 계정이 건전하지 않게 되면 청산될 수 있습니다. 루프가 열려 있는 동안 사용자는 담보 가치, 부채, 레버리지, 청산 버퍼를 모니터링합니다."
+          "q": "Leverage를 사용하는 동안 LP를 유지하나요?",
+          "a": "네. Leverage 포지션이 열려 있는 동안 LP 포지션은 계속 담보 기반으로 남습니다. 레버리지 익스포저를 만들기 위해 AMM 포지션에서 나올 필요가 없습니다.\n\nLP 포지션은 여전히 부채를 뒷받침하므로 담보 규칙이 적용되며, 계정이 건전하지 않게 되면 청산될 수 있습니다. 포지션이 열려 있는 동안 사용자는 담보 가치, 부채, 레버리지, 청산 버퍼를 모니터링합니다."
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "사용자는 포지션을 연 후 무엇을 모니터링합니까?",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Leverage flow, users also see leverage level and unwind controls."
         }
       ]
     }

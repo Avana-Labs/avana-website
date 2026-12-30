@@ -17,7 +17,7 @@ export default async function LeverageGlanceShowcaseSection({ locale }: { locale
       <div className="relative aspect-[1672/941] w-full overflow-hidden rounded-[1.35rem] sm:aspect-[2/1] md:rounded-[1.6rem]">
         <Image
           src={brandAssetPath("/images/Avana Multiply Light.png")}
-          alt="Core product tools for first-time loopers"
+          alt="Core product tools for first-time leverage users"
           fill
           sizes="(max-width: 1200px) 100vw, 1120px"
           className="object-cover object-center"

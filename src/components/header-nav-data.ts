@@ -33,5 +33,5 @@ export const desktopMenuButtons = [
 ] as const
 
 export const desktopUtilityLinks: readonly NavLink[] = [
-  { href: "https://app.avana.cc", labelKey: "cta.sandboxLong", external: true },
+  { href: "https://app.avana.cc", labelKey: "cta.useAvana", external: true },
 ]

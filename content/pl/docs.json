@@ -4259,7 +4259,7 @@
       "Brak",
       "Jeden punkt wejścia otwarty dla dowolnego adresu, finansowany przez wywołującego bezpośrednio lub przez publicznego pomocnika likwidacji flash, z wypłatą w spłaconym aktywie dłużnym; keeper Avana jest zobowiązanym operatorem w każdym łańcuchu",
       "Nieobjęte",
-      "Brak Invest Spoke, Multiply ani pętli lewarowanego LP.",
+      "Brak Invest Spoke i Leverage (lewarowanych pozycji LP).",
       "Brak listy dozwolonych kredytobiorców, minimalnego zadłużenia i dziennego limitu pożyczek; ekspozycję ograniczają limity.",
       "Brak funkcji przenoszącej konto do nowego proxy, brak przepływów z podpisem off-chain lub permitem i brak wypłat w natywnym ETH.",
       "Avana nie jest właścicielem żadnego Hub ani Spoke Aave i ich nie konfiguruje, a także nie jest pożyczkodawcą.",

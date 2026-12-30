@@ -30,21 +30,21 @@ const logoImageClassName = "w-full max-w-[27rem]"
 const logoVariants: readonly BrandLogoVariant[] = [
   {
     id: "horizontal",
-    title: "Full Black",
+    title: "Full Purple",
     description:
-      "Use this as the default Avana wordmark. It has the clearest contrast and works best on light backgrounds, product pages, partner decks, and documentation.",
-    asset: brandLogoAssets.fullBlack,
-    alt: "Avana full black logo",
+      "Use this as the default Avana wordmark. Keep it on white or very light backgrounds, such as product pages, partner decks, and documentation.",
+    asset: brandLogoAssets.fullPurple,
+    alt: "Avana full purple logo",
     mobileImageClassName: mobileLogoImageClassName,
     desktopImageClassName: logoImageClassName,
   },
   {
     id: "vertical",
-    title: "Full Cyan",
+    title: "Full Black",
     description:
-      "Use the cyan wordmark when the page already has a quiet layout and needs a stronger Avana signal. Keep it on white or very light backgrounds.",
-    asset: brandLogoAssets.fullCyan,
-    alt: "Avana full cyan logo",
+      "Use the black wordmark when color is not available, such as print or one-color layouts. Keep it on white or very light backgrounds.",
+    asset: brandLogoAssets.fullBlack,
+    alt: "Avana full black logo",
     mobileImageClassName: mobileLogoImageClassName,
     desktopImageClassName: logoImageClassName,
   },
@@ -63,8 +63,18 @@ const logoVariants: readonly BrandLogoVariant[] = [
 const colorGroups = [
   {
     title: "Core Colors",
-    description: "The Avana palette is intentionally simple: white for space, ink for clarity, and cyan for recognition.",
+    description: "The Avana palette is intentionally simple: white for space, ink for clarity, and purple for recognition.",
     colors: [
+      {
+        name: "Avana Purple",
+        hex: "#978EFF",
+        usage: "Primary accent for the logo, buttons, active states, key highlights, and Avana-led calls to action.",
+      },
+      {
+        name: "Avana Light Purple",
+        hex: "#BAB7FF",
+        usage: "Soft accent for tints, washes, and quiet backgrounds behind purple elements.",
+      },
       {
         name: "Avana White",
         hex: "#FFFFFF",
@@ -74,11 +84,6 @@ const colorGroups = [
         name: "Avana Ink",
         hex: "#0F1518",
         usage: "Main text and dark logo color. Use it when contrast and authority matter.",
-      },
-      {
-        name: "Avana Cyan",
-        hex: "#01AACF",
-        usage: "Primary accent for active states, links, key highlights, and Avana-led calls to action.",
       },
     ],
   },
@@ -179,14 +184,14 @@ export function BrandGuidelinesGrid() {
               <div className="flex items-center gap-1.5">
                 <div className="text-[#9E5537] hue-rotate-60 saturate-150">
                   <ThemeAwareBrandImage
-                    asset={brandLogoAssets.iconPersonal}
+                    asset={brandLogoAssets.iconPurple}
                     alt={t("Recolored logo example")}
                     className="w-full max-w-[5.5rem]"
                   />
                 </div>
                 <div className="text-[#BC846F] hue-rotate-180 saturate-150">
                   <ThemeAwareBrandImage
-                    asset={brandLogoAssets.iconPersonal}
+                    asset={brandLogoAssets.iconPurple}
                     alt={t("Second recolored logo example")}
                     className="w-full max-w-[5.5rem]"
                   />
@@ -203,7 +208,7 @@ export function BrandGuidelinesGrid() {
               </div>
             ) : null}
             {item.icon === "effects" ? (
-              <div className="blur-[1.5px] drop-shadow-[0_16px_12px_rgba(1,170,207,0.45)]">
+              <div className="blur-[1.5px] drop-shadow-[0_16px_12px_rgba(151,142,255,0.45)]">
                 <ThemeAwareBrandImage
                   asset={brandLogoAssets.iconBlack}
                   alt={t("Logo with effects example")}

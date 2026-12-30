@@ -19,9 +19,9 @@
       "developers": "Masu haɓakawa",
       "helpCenter": "Cibiyar Taimako",
       "aaveArfc": "Aave ARFC",
-      "borrow": "Arapa",
-      "lend": "Arziki",
-      "multiply": "Ninka",
+      "borrow": "Aro",
+      "lend": "Samu riba",
+      "multiply": "Leverage",
       "about": "Game da",
       "newsroom": "Dakin labarai",
       "brand": "Alamar kasuwanci",
@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "Kaddamar da Testnet"
+      "sandboxLong": "Kaddamar da Testnet",
+      "useAvana": "Yi amfani da Avana"
     },
     "mega": {
       "exploreProducts": "Binciki Kayayyaki",
@@ -45,9 +46,9 @@
       "highlights": "Manyan abubuwa",
       "borrowAgainstLp": "A aro da LP",
       "borrowAgainstLpDesc": "Buɗe ruwa daga LP fallasa ba tare da barin dabarar ba.",
-      "openMultiply": "Bude LP ninka",
+      "openMultiply": "Buɗe matsayin LP mai lefaris",
       "openMultiplyDesc": "Yi amfani da AMM matsayi a matsayin jinginar don sarrafa fitowar haɗari a cikin tafki.",
-      "lendThroughHub": "Bada bashi ta hanyar cibiyar",
+      "lendThroughHub": "Samu riba ta Hub",
       "lendThroughHubDesc": "Raba babban jari tare da fahimtar aiwatarwa da ƙari.",
       "aboutDesc": "Ƙungiya da taken samfurin a bayan Avana.",
       "followNotes": "Bi bayanin samfur",
@@ -62,7 +63,7 @@
       "understandLiquidationDesc": "Yadda ake sa ido da warware wuraren da LP ke tallafawa."
     },
     "footer": {
-      "blurb": "Avana wata ka’idar ba da lamuni ce da aka gina a kan Aave V4 wacce ke ba da damar amfani da matsayin tafkin ruwa na AMM a matsayin jingina. Masu samar da ruwa daga Uniswap, Balancer, Curve, ko Aerodrome za su iya ajiye matsayin LP da ake goyan baya, a kimanta su a cikin tsarin haɗari na kasuwa, kuma su karɓi lamuni a kansu yayin da matsayin ke ci gaba da aiki a cikin ainihin tafkuna.",
+      "blurb": "Avana yarjejeniya ce ta jinginar LP a kan Aave v4 da ke taimaka wa masu samar da liquidity su ci bashi kan matsayinsu masu aiki yayin da suke ci gaba da zama a cikin pool.",
       "explore": "Bincika",
       "resources": "Albarkatu",
       "docs": "Takardu",
@@ -217,16 +218,16 @@
       "description": "Avana Labs yana gina jinginar LP don Aave V4. LP Vault, kwangilolin ƙimantawa, da kwangilolin sasantawa suna haɗa matsayin Uniswap da Avana Hub."
     },
     "borrow": {
-      "title": "Arapa",
+      "title": "Aro",
       "description": "A aro bisa matsayi na rayuwa LP ba tare da fita daga tafkin ruwa ba. Ci gaba da samun kudin shiga yayin bude ruwa a Aave v4."
     },
     "lend": {
-      "title": "Arziki",
+      "title": "Samu riba",
       "description": "Samar da babban jari ga Lend Spoke na Avana kuma sami riba daga masu bashi da ke goyan bayan LP a kan Aave v4."
     },
     "multiply": {
-      "title": "Ninka",
-      "description": "Kara haske LP da dabaru masu sarrafawa na ninka da ke goyan bayan matsayi AMM da aka tallafa."
+      "title": "Leverage",
+      "description": "Ƙara fallasar LP da dabarun lefaris masu sarrafuwa waɗanda matsayin AMM da ake tallafawa ke goyon baya."
     },
     "brand": {
       "title": "Alamar kasuwanci",
@@ -234,7 +235,7 @@
     },
     "faq": {
       "title": "Tambayoyin da ake yawan yi",
-      "description": "Amsoshi game da Avana LP jinginar kaya, aro, bayar da aron kudi, ninka, sallama bashin, da Aave v4 gine-gine."
+      "description": "Amsoshi game da jinginar LP ta Avana, aro, ba da rance, lefaris, liquidation, da tsarin Aave v4."
     },
     "newsroom": {
       "title": "Dakin labarai",
@@ -272,7 +273,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "Karanta Shawarar ARFC",
-      "secondaryCta": "Buɗe hanyar sadarwar gwaji"
+      "secondaryCta": "Buɗe hanyar sadarwar gwaji",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "Testnet"
     },
     "features": {
       "eyebrow": "Manyan Fasali",
@@ -303,12 +306,12 @@
       "cta": "Buɗe hanyar sadarwar gwaji"
     },
     "lend": {
-      "title": "Bada rance ga LP kasuwanni",
+      "title": "Samu riba daga kasuwannin LP",
       "subtitle": "Samu ribar daga masu aro ta amfani da jinginar rayuwa LP a Aave v4.",
       "cta": "Buɗe hanyar sadarwar gwaji"
     },
     "multiply": {
-      "title": "Ninka LP fallasa",
+      "title": "Ƙara fallasar LP da Leverage",
       "subtitle": "Yi amfani da matsayin da ake tallafawa a matsayin jinginar kuɗi don ƙara tasirin shugabanci mai sarrafawa.",
       "cta": "Buɗe hanyar sadarwar gwaji"
     },

@@ -19,9 +19,9 @@
       "developers": "מפתחים",
       "helpCenter": "מרכז העזרה",
       "aaveArfc": "8 28/1",
-      "borrow": "להשאיל",
-      "lend": "להלוות",
-      "multiply": "להכפיל",
+      "borrow": "הלוואה",
+      "lend": "תשואה",
+      "multiply": "Leverage",
       "about": "אודות",
       "newsroom": "חדר חדשות",
       "brand": "מותג",
@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "השיקו את ה-Testnet"
+      "sandboxLong": "השיקו את ה-Testnet",
+      "useAvana": "השתמשו ב-Avana"
     },
     "mega": {
       "exploreProducts": "לחקור מוצרים",
@@ -45,9 +46,9 @@
       "highlights": "דגשים",
       "borrowAgainstLp": "להלוות נגד LP",
       "borrowAgainstLpDesc": "שחרר נזילות מחשיפה של LP מבלי לעזוב את האסטרטגיה.",
-      "openMultiply": "פתח LP כפל",
+      "openMultiply": "פתחו פוזיציית LP ממונפת",
       "openMultiplyDesc": "השתמש ב-AMM עמדות כבטוחה לחשיפה מנוהלת בתוך הבריכה.",
-      "lendThroughHub": "הַלְוָה דרך המרכז",
+      "lendThroughHub": "תשואה דרך ה-Hub",
       "lendThroughHubDesc": "הקצה הון עם הקשר ביצוע ברור יותר.",
       "aboutDesc": "התזה של החברה והמוצר מאחורי Avana.",
       "followNotes": "עקוב אחר ההערות למוצר",
@@ -62,7 +63,7 @@
       "understandLiquidationDesc": "כיצד עוקבים אחרי עמדות הנתמכות על ידי LP ומסדרים אותן."
     },
     "footer": {
-      "blurb": "Avana הוא פרוטוקול הלוואות שנבנה על גבי Aave V4 המאפשר להשתמש בפוזיציות בריכות נזילות של AMM כבטוחה. ספקי נזילות מ-Uniswap, Balancer, Curve או Aerodrome יכולים להפקיד פוזיציות LP נתמכות, לקבל עבורן הערכה במסגרת ניהול סיכונים ייעודית לכל שוק, וללוות כנגדן בעוד הפוזיציות ממשיכות לפעול בבריכות המקוריות.",
+      "blurb": "Avana הוא פרוטוקול בטוחות LP על Aave v4 שמאפשר לספקי נזילות ללוות כנגד פוזיציות פעילות בזמן שהן נשארות בפול.",
       "explore": "לחקור",
       "resources": "משאבים",
       "docs": "מסמכים",
@@ -208,16 +209,16 @@
       "description": "Avana Labs בונה ביטחונות LP עבור Aave V4. ה-LP Vault, חוזי הערכת השווי וחוזי הסילוק מחברים פוזיציות Uniswap ל-Avana Hub."
     },
     "borrow": {
-      "title": "להשאיל",
+      "title": "הלוואה",
       "description": "ללוות נגד עמדות חיות LP מבלי לצאת מהבריכה. המשיך להרוויח עמלות תוך כדי שחרור נזילות על Aave v4."
     },
     "lend": {
-      "title": "להלוות",
+      "title": "תשואה",
       "description": "ספק הון ל-Lend Spoke של Avana והרוויח תשואה מהלווים המגובהים על ידי LP בAave v4."
     },
     "multiply": {
-      "title": "להכפיל",
-      "description": "הגבר את החשיפה LP עם אסטרטגיות מוכפלות מנוהלות בגיבוי עמדות AMM נתמכות."
+      "title": "Leverage",
+      "description": "הגבירו את החשיפה ל-LP עם אסטרטגיות מינוף מנוהלות המגובות בפוזיציות AMM נתמכות."
     },
     "brand": {
       "title": "מותג",
@@ -225,7 +226,7 @@
     },
     "faq": {
       "title": "שאלות נפוצות",
-      "description": "תשובות על Avana LP בטחונות, הלוואה, הלוואה, כפל, חיסול, ו-Aave v4 ארכיטקטורה."
+      "description": "תשובות על בטוחות LP ב-Avana, לקיחת הלוואות, מתן הלוואות, מינוף, חיסול וארכיטקטורת Aave v4."
     },
     "newsroom": {
       "title": "חדר חדשות",
@@ -263,7 +264,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "קראו את הצעת ה-ARFC",
-      "secondaryCta": "פתיחת רשת הבדיקה"
+      "secondaryCta": "פתיחת רשת הבדיקה",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "רשת בדיקה"
     },
     "features": {
       "eyebrow": "תכונות מפתח",
@@ -294,12 +297,12 @@
       "cta": "פתיחת רשת הבדיקה"
     },
     "lend": {
-      "title": "להלוות ל-LP שווקים",
+      "title": "תשואה משווקי LP",
       "subtitle": "הרוויח תשואה מלוים באמצעות ביטחונות חיים LP ב-Aave v4.",
       "cta": "פתיחת רשת הבדיקה"
     },
     "multiply": {
-      "title": "להכפיל LP חשיפה",
+      "title": "הגדילו חשיפת LP עם Leverage",
       "subtitle": "השתמש בעמדות נתמכות כבטוחה כדי להוסיף חשיפה כיוונית מנוהלת.",
       "cta": "פתיחת רשת הבדיקה"
     },

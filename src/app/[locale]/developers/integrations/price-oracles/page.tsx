@@ -410,7 +410,7 @@ export default async function PriceOraclesPage({ params }: LocaleParamsProps) {
       <DeveloperScrollSpyRail
         sections={sections}
         pageSummary="How the LPOracle values vault tokens and how the DebtOracle prices non-GHO debt."
-        sectionColor="cyan"
+        sectionColor="purple"
       />
     </div>
   ))

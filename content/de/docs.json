@@ -4259,7 +4259,7 @@
       "None",
       "Ein Einstiegspunkt, offen für jede Adresse, vom Aufrufer direkt oder über den öffentlichen Flash-Liquidationshelfer finanziert, ausgezahlt im zurückgezahlten Schuldenasset; der Keeper von Avana ist auf jeder Chain der verpflichtete Operator",
       "Nicht enthalten",
-      "Kein Invest Spoke, kein Multiply oder Leveraged-LP-Loop.",
+      "Kein Invest Spoke und kein Leverage (gehebelte LP-Positionen).",
       "Keine Allowlist für Kreditnehmer, keine Mindestschuld und kein tägliches Kreditlimit; die Exposure wird durch Obergrenzen begrenzt.",
       "Keine Funktion, die ein Konto auf einen neuen Proxy verschiebt, keine Off-Chain-Signatur- oder Permit-Abläufe und keine Auszahlungen in nativem ETH.",
       "Avana besitzt oder konfiguriert keinen Aave Hub oder Spoke und ist kein Kreditgeber.",

@@ -19,9 +19,9 @@
       "developers": "开发者",
       "helpCenter": "帮助中心",
       "aaveArfc": "Aave ARFC",
-      "borrow": "借",
-      "lend": "借出",
-      "multiply": "乘",
+      "borrow": "借款",
+      "lend": "赚取",
+      "multiply": "Leverage",
       "about": "关于",
       "newsroom": "新闻编辑室",
       "brand": "品牌",
@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "启动测试网"
+      "sandboxLong": "启动测试网",
+      "useAvana": "使用 Avana"
     },
     "mega": {
       "exploreProducts": "探索产品",
@@ -45,9 +46,9 @@
       "highlights": "亮点",
       "borrowAgainstLp": "以LP作为抵押借款",
       "borrowAgainstLpDesc": "在不离开策略的情况下，从LP风险敞口中解锁流动性。",
-      "openMultiply": "打开 LP 乘",
+      "openMultiply": "开启杠杆 LP 仓位",
       "openMultiplyDesc": "使用AMM个头寸作为池内管理敞口的抵押品。",
-      "lendThroughHub": "通过中心借出",
+      "lendThroughHub": "通过 Hub 赚取",
       "lendThroughHubDesc": "在更清晰的执行背景下分配资本。",
       "aboutDesc": "Avana背后的公司和产品论点。",
       "followNotes": "遵循产品说明",
@@ -62,7 +63,7 @@
       "understandLiquidationDesc": "如何监控和结算LP支持的头寸。"
     },
     "footer": {
-      "blurb": "Avana 是基于 Aave V4 构建的借贷协议，支持将 AMM 流动性池头寸用作抵押品。来自 Uniswap、Balancer、Curve 或 Aerodrome 的流动性提供者可以存入受支持的 LP 头寸，在特定市场的风险框架内进行评估，并在头寸继续在底层池中保持活跃的同时进行借贷。",
+      "blurb": "Avana 是基于 Aave v4 的 LP 抵押协议，让流动性提供者在仓位留在池中的同时，以活跃仓位为抵押进行借款。",
       "explore": "探索",
       "resources": "资源",
       "docs": "文档",
@@ -208,16 +209,16 @@
       "description": "Avana Labs 为 Aave V4 构建 LP 抵押品。LP Vault、估值合约和结算合约将 Uniswap 仓位连接到 Avana Hub。"
     },
     "borrow": {
-      "title": "借",
+      "title": "借款",
       "description": "在不退出资金池的情况下，对活跃的LP个头寸进行借款。在解锁Aave v4上的流动性的同时继续赚取费用。"
     },
     "lend": {
-      "title": "借出",
+      "title": "赚取",
       "description": "向Avana的借贷分支提供资金，并从在Aave v4上的LP支持的借款人那里获得收益。"
     },
     "multiply": {
-      "title": "乘",
-      "description": "通过受支持的AMM头寸，利用管理的倍增策略来放大LP曝光。"
+      "title": "Leverage",
+      "description": "借助由受支持 AMM 头寸支撑的托管杠杆策略，放大 LP 敞口。"
     },
     "brand": {
       "title": "品牌",
@@ -225,7 +226,7 @@
     },
     "faq": {
       "title": "常见问题",
-      "description": "关于Avana LP 抵押品、借贷、放贷、乘法、清算以及Aave v4 架构的答案。"
+      "description": "关于 Avana LP 抵押品、借款、出借、杠杆、清算和 Aave v4 架构的解答。"
     },
     "newsroom": {
       "title": "新闻编辑室",
@@ -263,7 +264,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "阅读 ARFC 提案",
-      "secondaryCta": "启动测试网"
+      "secondaryCta": "启动测试网",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "测试网"
     },
     "features": {
       "eyebrow": "主要特点",
@@ -294,12 +297,12 @@
       "cta": "启动测试网"
     },
     "lend": {
-      "title": "向LP个市场借出",
+      "title": "从 LP 市场赚取收益",
       "subtitle": "通过在 Aave v4 上使用实时 LP 抵押品向借款人赚取收益。",
       "cta": "启动测试网"
     },
     "multiply": {
-      "title": "倍增LP曝光",
+      "title": "用 Leverage 放大 LP 敞口",
       "subtitle": "使用支持的头寸作为抵押品以增加受管理的方向性敞口。",
       "cta": "启动测试网"
     },

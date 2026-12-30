@@ -19,9 +19,9 @@
       "developers": "المطورون",
       "helpCenter": "مركز المساعدة",
       "aaveArfc": "Aave ARFC",
-      "borrow": "يستعير",
-      "lend": "يقترض",
-      "multiply": "اضرب",
+      "borrow": "اقتراض",
+      "lend": "اكسب",
+      "multiply": "Leverage",
       "about": "حول",
       "newsroom": "غرفة الأخبار",
       "brand": "علامة تجارية",
@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "أطلق Testnet"
+      "sandboxLong": "أطلق Testnet",
+      "useAvana": "استخدم Avana"
     },
     "mega": {
       "exploreProducts": "استكشاف المنتجات",
@@ -45,9 +46,9 @@
       "highlights": "أبرز الأحداث",
       "borrowAgainstLp": "اقترض مقابل LP",
       "borrowAgainstLpDesc": "افتح السيولة من التعرض LP دون مغادرة الاستراتيجية.",
-      "openMultiply": "فتح LP اضرب",
+      "openMultiply": "افتح مركز LP بالرافعة المالية",
       "openMultiplyDesc": "استخدم AMM مواضع كضمان للتعرض المدار داخل البِركة.",
-      "lendThroughHub": "أقرِض عبر المركز",
+      "lendThroughHub": "اكسب عبر الـHub",
       "lendThroughHubDesc": "تخصيص رأس المال بسياق تنفيذ أوضح.",
       "aboutDesc": "أطروحة الشركة والمنتج وراء Avana.",
       "followNotes": "اتبع ملاحظات المنتج",
@@ -62,7 +63,7 @@
       "understandLiquidationDesc": "كيف يتم مراقبة وتسوية المناصب المدعومة بـ LP."
     },
     "footer": {
-      "blurb": "Avana هو بروتوكول إقراض مبني على Aave V4 يتيح استخدام مراكز مجمعات سيولة AMM كضمان. يمكن لمزودي السيولة من Uniswap أو Balancer أو Curve أو Aerodrome إيداع مراكز LP المدعومة، وتقييمها ضمن أطر مخاطر خاصة بكل سوق، والاقتراض مقابلها بينما تظل المراكز نشطة في المجمعات الأساسية.",
+      "blurb": "Avana بروتوكول ضمانات LP مبني على Aave v4، يتيح لمزوّدي السيولة الاقتراض مقابل مراكزهم النشطة مع بقائها في المجمّع.",
       "explore": "اِسْتَكْشِف",
       "resources": "الموارد",
       "docs": "مستندات",
@@ -217,16 +218,16 @@
       "description": "تبني Avana Labs ضمان LP لـAave V4. تربط LP Vault وعقود التقييم وعقود التسوية مراكز Uniswap بـAvana Hub."
     },
     "borrow": {
-      "title": "يستعير",
+      "title": "اقتراض",
       "description": "اقترض مقابل مواقع LP الحية دون الخروج من المجموعة. استمر في كسب الرسوم أثناء تحرير السيولة على Aave v4."
     },
     "lend": {
-      "title": "يقترض",
+      "title": "اكسب",
       "description": "زوّد رأس المال إلى Lend Spoke الخاص بـ Avana واربح عائدًا من المقترضين المدعومين بـ LP على Aave v4."
     },
     "multiply": {
-      "title": "اضرب",
-      "description": "عزز التعرض LP باستخدام استراتيجيات مضاعفة مُدارة مدعومة بمواقف AMM مدعومة."
+      "title": "Leverage",
+      "description": "عزّز انكشافك على LP باستراتيجيات رافعة مالية مُدارة مدعومة بمراكز AMM المدعومة."
     },
     "brand": {
       "title": "علامة تجارية",
@@ -234,7 +235,7 @@
     },
     "faq": {
       "title": "الأسئلة الشائعة",
-      "description": "إجابات حول Avana LP الضمانات، الاقتراض، الإقراض، التضاعف، التصفية، وAave v4 الهندسة المعمارية."
+      "description": "إجابات حول ضمانات LP في Avana والاقتراض والإقراض والرافعة المالية والتصفية وبنية Aave v4."
     },
     "newsroom": {
       "title": "غرفة الأخبار",
@@ -272,7 +273,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "اقرأ مقترح ARFC",
-      "secondaryCta": "افتح الشبكة التجريبية"
+      "secondaryCta": "افتح الشبكة التجريبية",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "الشبكة التجريبية"
     },
     "features": {
       "eyebrow": "الميزات الرئيسية",
@@ -303,12 +306,12 @@
       "cta": "افتح الشبكة التجريبية"
     },
     "lend": {
-      "title": "أقرض إلى LP سوقًا",
+      "title": "اكسب من أسواق LP",
       "subtitle": "اكسب عائدًا من المقترضين باستخدام ضمان حي LP على Aave v4.",
       "cta": "افتح الشبكة التجريبية"
     },
     "multiply": {
-      "title": "ضاعف LP التعرض",
+      "title": "ضاعف انكشاف LP عبر Leverage",
       "subtitle": "استخدم المراكز المدعومة كضمان لإضافة تعرض موجه مدار.",
       "cta": "افتح الشبكة التجريبية"
     },

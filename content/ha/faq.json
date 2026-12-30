@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Kasuwoyin Multiply",
+      "name": "Kasuwoyin Leverage",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "Menene Avana Multiply?",
-          "a": "Multiply tsari ne a cikin sandbox na jama'a na Avana a app.avana.cc. A cikin tsarin aiki ɗaya, yana aro a kan jinginar LP kuma yana sake saka kuɗaɗen da aka aro don ƙara fallasa. Sandbox yana amfani da kadarorin kwaikwayo kuma ba ya yin ma'amaloli a kan chain.\n\nMultiply ba ɓangare ba ne na kasuwannin Aave V4 na Avana, waɗanda ke rufe aro a kan matsayin Uniswap v3 a Ethereum da matsayin Aerodrome Slipstream a Base."
+          "q": "Menene Avana Leverage?",
+          "a": "Leverage tsari ne a cikin sandbox na jama'a na Avana a app.avana.cc. A cikin tsarin aiki ɗaya, yana aro a kan jinginar LP kuma yana sake saka kuɗaɗen da aka aro don ƙara fallasa. Sandbox yana amfani da kadarorin kwaikwayo kuma ba ya yin ma'amaloli a kan chain.\n\nLeverage ba ɓangare ba ne na kasuwannin Aave V4 na Avana, waɗanda ke rufe aro a kan matsayin Uniswap v3 a Ethereum da matsayin Aerodrome Slipstream a Base."
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "Ta yaya Multiply ya bambanta da aron?",
-          "a": "Aro yana ba ku kadarorin da za ku iya amfani da su kai tsaye muddin asusun yana cikin ƙoshin lafiya. Multiply yana amfani da ƙarfin aro mai goyon bayan LP a cikin dabarun da ake gudanarwa. Jarin da aka aro yana shiga cikin fallasa da aka amince da ita kuma ana bibiyarsa a matsayin matsayi ɗaya.\n\nMultiply yana ƙara leverage. Leverage yana ƙara ingancin amfani da jari da yuwuwar riba, amma kuma yana ƙara asara idan farashi ya faɗi, haɗarin liquidation, da tasirin motsin farashi. Bin diddigin lafiyar asusu ya fi muhimmanci, ba ƙasa ba, idan aka maimaita aro a kan matsayi (loop)."
+          "q": "Yaya Leverage ya bambanta da aro?",
+          "a": "Aro yana ba ku kadarorin da za ku iya amfani da su kai tsaye muddin asusun yana cikin ƙoshin lafiya. Leverage yana amfani da ƙarfin aro mai goyon bayan LP a cikin dabarun da ake gudanarwa. Jarin da aka aro yana shiga cikin fallasa da aka amince da ita kuma ana bibiyarsa a matsayin matsayi ɗaya.\n\nLeverage yana ƙara bashi a kan matsayi. Wannan yana ƙara ingancin amfani da jari da yuwuwar riba, amma kuma yana ƙara asara idan farashi ya faɗi, haɗarin liquidation, da tasirin motsin farashi. Bin diddigin lafiyar asusu ya fi muhimmanci, ba ƙasa ba, idan matsayi yana da leverage."
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "Shin zan ci gaba da riƙe LP na yayin amfani da Multiply?",
-          "a": "Ee. Matsayin LP yana ci gaba da zama tushen jingina yayin da matsayin Multiply ke buɗe. Ba kwa buƙatar fita daga matsayin AMM don samar da fallasa mai leverage.\n\nMatsayin LP har yanzu yana tallafa wa bashi, don haka ƙa'idojin jingina suna aiki, kuma ana iya yi masa liquidation idan asusun ya zama mara lafiya. Masu amfani suna sa ido kan ƙimar jingina, bashi, leverage, da rarar tsaron liquidation muddin loop ɗin yana buɗe."
+          "q": "Shin ina riƙe LP ɗina yayin amfani da Leverage?",
+          "a": "Ee. Matsayin LP yana ci gaba da zama tushen jingina yayin da matsayin Leverage ke buɗe. Ba kwa buƙatar fita daga matsayin AMM don samar da fallasa mai leverage.\n\nMatsayin LP har yanzu yana tallafa wa bashi, don haka ƙa'idojin jingina suna aiki, kuma ana iya yi masa liquidation idan asusun ya zama mara lafiya. Masu amfani suna sa ido kan ƙimar jingina, bashi, leverage, da rarar tsaron liquidation muddin matsayin yana buɗe."
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Me masu amfani ke sa ido a kai bayan buɗe matsayi?",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Leverage flow, users also see leverage level and unwind controls."
         }
       ]
     }

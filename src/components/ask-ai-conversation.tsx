@@ -32,15 +32,15 @@ interface Scenario {
 // Scripted product previews: no market requests, wallet calls, or video assets.
 const scenarios: Scenario[] = [
   {
-    thinking: "Simulating your yield loop",
+    thinking: "Simulating your leverage",
     thinkingSteps: [
       "Reading onchain ETH and USDC prices",
       "Checking your collateral and debt",
-      "Simulating a 3x yield loop",
+      "Simulating 3x leverage",
       "Stress-testing a 15% ETH drop",
     ],
     answer:
-      "Here’s your 3x loop under a 15% ETH price drop. Review the downside before putting capital to work.",
+      "Here’s your 3x position under a 15% ETH price drop. Review the downside before putting capital to work.",
     title: "Simulation preview",
     titleTokens: ["ETH", "USDC"],
     rows: [
@@ -126,7 +126,7 @@ const scenarios: Scenario[] = [
 // Starter prompts stand in for an empty greeting: they carry the section's
 // value proposition instead of a hollow "what would you like to do?".
 const suggestions = [
-  "Simulate a yield loop",
+  "Simulate leverage",
   "Automate a borrow guard",
   "Find the best yields",
 ]

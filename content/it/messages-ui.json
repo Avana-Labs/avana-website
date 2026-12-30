@@ -19,9 +19,9 @@
       "developers": "Sviluppatori",
       "helpCenter": "Centro assistenza",
       "aaveArfc": "Aave ARFC",
-      "borrow": "Prendere in prestito",
-      "lend": "Prestare",
-      "multiply": "Moltiplicare",
+      "borrow": "Prestito",
+      "lend": "Guadagna",
+      "multiply": "Leverage",
       "about": "Informazioni",
       "newsroom": "Redazione",
       "brand": "Marca",
@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "Avvia la Testnet"
+      "sandboxLong": "Avvia la Testnet",
+      "useAvana": "Usa Avana"
     },
     "mega": {
       "exploreProducts": "Esplora Prodotti",
@@ -45,9 +46,9 @@
       "highlights": "Punti salienti",
       "borrowAgainstLp": "Prendere in prestito contro LP",
       "borrowAgainstLpDesc": "Sblocca liquidità dall'esposizione LP senza abbandonare la strategia.",
-      "openMultiply": "Apri LP moltiplica",
+      "openMultiply": "Apri una posizione LP con leva",
       "openMultiplyDesc": "Usa AMM posizioni come garanzia per l'esposizione gestita nel pool.",
-      "lendThroughHub": "Prestare tramite il Hub",
+      "lendThroughHub": "Guadagna tramite l'Hub",
       "lendThroughHubDesc": "Allocare capitale con un contesto di esecuzione più chiaro.",
       "aboutDesc": "Tesi aziendale e di prodotto dietro Avana.",
       "followNotes": "Segui le note del prodotto",
@@ -62,7 +63,7 @@
       "understandLiquidationDesc": "Come vengono monitorate e regolate le posizioni supportate da LP."
     },
     "footer": {
-      "blurb": "Avana è un protocollo di prestito sviluppato su Aave V4 che consente di utilizzare le posizioni dei pool di liquidità AMM come garanzia collaterale. I fornitori di liquidità di Uniswap, Balancer, Curve o Aerodrome possono depositare posizioni LP supportate, sottoporle a valutazione all’interno di framework di rischio specifici del mercato e prendere in prestito contro di esse mentre le posizioni rimangono attive nei pool sottostanti.",
+      "blurb": "Avana è un protocollo di collaterale LP su Aave v4 che consente ai fornitori di liquidità di prendere in prestito contro posizioni attive restando nel pool.",
       "explore": "Esplora",
       "resources": "Risorse",
       "docs": "Documenti",
@@ -208,16 +209,16 @@
       "description": "Avana Labs sviluppa collaterale LP per Aave V4. L'LP Vault, i contratti di valutazione e i contratti di regolamento collegano le posizioni Uniswap all'Avana Hub."
     },
     "borrow": {
-      "title": "Prendere in prestito",
+      "title": "Prestito",
       "description": "Prendi in prestito contro posizioni live LP senza uscire dal pool. Continua a guadagnare commissioni mentre sblocchi liquidità su Aave v4."
     },
     "lend": {
-      "title": "Prestare",
+      "title": "Guadagna",
       "description": "Fornisci capitale al Lend Spoke di Avana e guadagna rendimento dai mutuatari garantiti da LP su Aave v4."
     },
     "multiply": {
-      "title": "Moltiplicare",
-      "description": "Amplifica l'esposizione LP con strategie moltiplicate gestite supportate da posizioni AMM supportate."
+      "title": "Leverage",
+      "description": "Amplifica l'esposizione LP con strategie di leva gestite, supportate da posizioni AMM compatibili."
     },
     "brand": {
       "title": "Marca",
@@ -225,7 +226,7 @@
     },
     "faq": {
       "title": "Domande frequenti",
-      "description": "Risposte su Avana LP garanzia, prestito, finanziamento, moltiplicare, liquidazione e Aave v4 architettura."
+      "description": "Risposte su collaterale LP di Avana, prestiti, finanziamento, leva, liquidazione e architettura Aave v4."
     },
     "newsroom": {
       "title": "Redazione",
@@ -263,7 +264,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "Leggi l'ARFC",
-      "secondaryCta": "Apri la rete di test"
+      "secondaryCta": "Apri la rete di test",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "Rete di test"
     },
     "features": {
       "eyebrow": "Caratteristiche principali",
@@ -294,12 +297,12 @@
       "cta": "Apri la rete di test"
     },
     "lend": {
-      "title": "Prestare a LP mercati",
+      "title": "Guadagna dai mercati LP",
       "subtitle": "Ottieni rendimento dai mutuatari utilizzando garanzie live LP su Aave v4.",
       "cta": "Apri la rete di test"
     },
     "multiply": {
-      "title": "Moltiplica LP esposizione",
+      "title": "Esposizione LP con Leverage",
       "subtitle": "Utilizzare posizioni supportate come garanzia per aggiungere esposizione direzionale gestita.",
       "cta": "Apri la rete di test"
     },

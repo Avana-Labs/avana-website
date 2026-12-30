@@ -105,7 +105,7 @@ export default async function DeveloperAppKitPage({ params }: LocaleParamsProps)
       <DeveloperScrollSpyRail
         sections={sections}
         pageSummary="Developer integration guide for embedding AppKit inside partner product surfaces."
-        sectionColor="cyan"
+        sectionColor="purple"
       />
     </div>
   ))

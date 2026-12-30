@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Marchés Multiply",
+      "name": "Marchés Leverage",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "Qu’est-ce qu’Avana Multiply ?",
-          "a": "Multiply est un parcours du sandbox public d'Avana sur app.avana.cc. En un seul workflow, il emprunte contre une garantie LP et réinvestit les fonds empruntés pour augmenter l'exposition. Le sandbox utilise des actifs simulés et n'effectue aucune transaction on-chain.\n\nMultiply ne fait pas partie des marchés Aave V4 d'Avana, qui couvrent l'emprunt contre des positions Uniswap v3 sur Ethereum et des positions Aerodrome Slipstream sur Base."
+          "q": "Qu’est-ce qu’Avana Leverage ?",
+          "a": "Leverage est un parcours du sandbox public d'Avana sur app.avana.cc. En un seul workflow, il emprunte contre une garantie LP et réinvestit les fonds empruntés pour augmenter l'exposition. Le sandbox utilise des actifs simulés et n'effectue aucune transaction on-chain.\n\nLeverage ne fait pas partie des marchés Aave V4 d'Avana, qui couvrent l'emprunt contre des positions Uniswap v3 sur Ethereum et des positions Aerodrome Slipstream sur Base."
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "En quoi Multiply diffère-t-il de l’emprunt ?",
-          "a": "L'emprunt vous donne des actifs que vous pouvez utiliser directement tant que le compte reste sain. Multiply utilise la capacité d'emprunt adossée à des LP au sein d'une stratégie gérée. Le capital emprunté est placé dans une exposition approuvée et suivi comme une seule position.\n\nMultiply ajoute de l'effet de levier. Le levier augmente l'efficacité du capital et les rendements potentiels, mais il augmente aussi le risque de baisse, le risque de liquidation et la sensibilité aux variations de prix. Le suivi de la santé du compte devient plus important, et non moins, lorsqu'une position est bouclée."
+          "q": "En quoi Leverage diffère-t-il de l’emprunt ?",
+          "a": "L'emprunt vous donne des actifs que vous pouvez utiliser directement tant que le compte reste sain. Leverage utilise la capacité d'emprunt adossée à des LP au sein d'une stratégie gérée. Le capital emprunté est placé dans une exposition approuvée et suivi comme une seule position.\n\nLeverage ajoute de la dette à la position. Cela augmente l'efficacité du capital et les rendements potentiels, mais il augmente aussi le risque de baisse, le risque de liquidation et la sensibilité aux variations de prix. Le suivi de la santé du compte devient plus important, et non moins, lorsqu'une position est à effet de levier."
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "Est-ce que je garde mon LP en utilisant Multiply ?",
-          "a": "Oui. La position LP reste la base de la garantie tant que la position Multiply est ouverte. Vous n'avez pas besoin de sortir de la position AMM pour créer une exposition à effet de levier.\n\nLa position LP couvre toujours la dette : les règles de garantie s'appliquent donc, et elle peut être liquidée si le compte devient non sain. Les utilisateurs surveillent la valeur de la garantie, la dette, le levier et la marge avant liquidation tant que la boucle reste ouverte."
+          "q": "Est-ce que je garde mon LP en utilisant Leverage ?",
+          "a": "Oui. La position LP reste la base de la garantie tant que la position Leverage est ouverte. Vous n'avez pas besoin de sortir de la position AMM pour créer une exposition à effet de levier.\n\nLa position LP couvre toujours la dette : les règles de garantie s'appliquent donc, et elle peut être liquidée si le compte devient non sain. Les utilisateurs surveillent la valeur de la garantie, la dette, le levier et la marge avant liquidation tant que la position reste ouverte."
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Que surveillent les utilisateurs après avoir ouvert une position ?",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Leverage flow, users also see leverage level and unwind controls."
         }
       ]
     }

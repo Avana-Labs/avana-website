@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Mercati Multiply",
+      "name": "Mercati Leverage",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "Cos’è Avana Multiply?",
-          "a": "Multiply è un flusso nella sandbox pubblica di Avana su app.avana.cc. In un unico flusso di lavoro, prende in prestito a fronte del collaterale LP e reinveste i fondi presi in prestito per aumentare l'esposizione. La sandbox usa asset simulati e non effettua transazioni onchain.\n\nMultiply non fa parte dei mercati Aave V4 di Avana, che coprono il prestito a fronte di posizioni Uniswap v3 su Ethereum e posizioni Aerodrome Slipstream su Base."
+          "q": "Che cos'è Avana Leverage?",
+          "a": "Leverage è un flusso nella sandbox pubblica di Avana su app.avana.cc. In un unico flusso di lavoro, prende in prestito a fronte del collaterale LP e reinveste i fondi presi in prestito per aumentare l'esposizione. La sandbox usa asset simulati e non effettua transazioni onchain.\n\nLeverage non fa parte dei mercati Aave V4 di Avana, che coprono il prestito a fronte di posizioni Uniswap v3 su Ethereum e posizioni Aerodrome Slipstream su Base."
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "In cosa Multiply è diverso dal prestito?",
-          "a": "Il prestito fornisce asset utilizzabili direttamente finché l'account resta in salute. Multiply usa il potere di indebitamento garantito da LP all'interno di una strategia gestita. Il capitale preso in prestito confluisce in un'esposizione approvata ed è monitorato come un'unica posizione.\n\nMultiply aggiunge leva. La leva aumenta l'efficienza del capitale e i potenziali rendimenti, ma aumenta anche il rischio di ribasso, il rischio di liquidazione e la sensibilità ai movimenti di prezzo. La vista sulla salute della posizione diventa più importante, non meno, quando una posizione è in loop."
+          "q": "In cosa Leverage è diverso dal prestito?",
+          "a": "Il prestito fornisce asset utilizzabili direttamente finché l'account resta in salute. Leverage usa il potere di indebitamento garantito da LP all'interno di una strategia gestita. Il capitale preso in prestito confluisce in un'esposizione approvata ed è monitorato come un'unica posizione.\n\nLeverage aggiunge debito alla posizione. Questo aumenta l'efficienza del capitale e i potenziali rendimenti, ma aumenta anche il rischio di ribasso, il rischio di liquidazione e la sensibilità ai movimenti di prezzo. La vista sulla salute della posizione diventa più importante, non meno, quando una posizione è a leva."
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "Mantengo il mio LP mentre uso Multiply?",
-          "a": "Sì. La posizione LP resta la base del collaterale finché la posizione Multiply è aperta. Non è necessario uscire dalla posizione AMM per creare un'esposizione con leva.\n\nLa posizione LP continua a garantire il debito, quindi si applicano le regole sul collaterale, e può essere liquidata se l'account non è più in salute. Gli utenti monitorano valore del collaterale, debito, leva e margine di liquidazione per tutto il tempo in cui il loop è aperto."
+          "q": "Mantengo il mio LP mentre uso Leverage?",
+          "a": "Sì. La posizione LP resta la base del collaterale finché la posizione Leverage è aperta. Non è necessario uscire dalla posizione AMM per creare un'esposizione con leva.\n\nLa posizione LP continua a garantire il debito, quindi si applicano le regole sul collaterale, e può essere liquidata se l'account non è più in salute. Gli utenti monitorano valore del collaterale, debito, leva e margine di liquidazione per tutto il tempo in cui la posizione è aperta."
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Cosa monitorano gli utenti dopo aver aperto una posizione?",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Leverage flow, users also see leverage level and unwind controls."
         }
       ]
     }

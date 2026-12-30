@@ -5,11 +5,11 @@ export type ThemeBrandAsset = {
 }
 
 export const brandLogoAssets = {
-  fullBlack: {
-    light: brandAssetPath("/Full (Horizontal).png"),
+  fullPurple: {
+    light: brandAssetPath("/Avana PNG/Avana Full (Purple) PNG.png"),
   },
-  fullCyan: {
-    light: brandAssetPath("/Full (Personal).png"),
+  fullBlack: {
+    light: brandAssetPath("/Avana PNG/Avana Full (Black) PNG.png"),
   },
   icon: {
     light: brandAssetPath("/Logo.png"),
@@ -17,11 +17,8 @@ export const brandLogoAssets = {
   iconBlack: {
     light: brandAssetPath("/Avana PNG/Avana Icon (Black) PNG.png"),
   },
-  iconPersonal: {
-    light: brandAssetPath("/Avana PNG/Avana Icon (Personal) PNG.png"),
-  },
-  fullPersonal: {
-    light: brandAssetPath("/Avana PNG/Avana Full (Personal) PNG.png"),
+  iconPurple: {
+    light: brandAssetPath("/Avana PNG/Avana Icon (Purple) PNG.png"),
   },
 } satisfies Record<string, ThemeBrandAsset>
 

@@ -1,11 +1,11 @@
 /**
  * Footer - The site-wide footer component.
  */
-import { getImageProps } from "next/image"
 import { getLocale, getTranslations } from "next-intl/server"
+import { AvanaWordmark } from "@/components/avana-wordmark"
 import Link from "next/link"
 import { withLocale } from "@/lib/i18n/path"
-import { HEADER_WORDMARK_PATH, SITE_NAME, SOCIAL_URLS, siteRoutes } from "@/lib/site"
+import { SITE_NAME, SOCIAL_URLS, siteRoutes } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
 interface FooterLink {
@@ -58,7 +58,7 @@ export default async function Footer(): Promise<React.JSX.Element> {
       label: t("footer.socialAria", { network: t("footer.twitter") }),
       name: t("footer.twitter"),
       icon: socialIcons.twitter,
-      className: "bg-[#01AACF] text-white hover:bg-[#00a0c2]",
+      className: "bg-[#0F1518] text-white hover:bg-[#0F1518]/85",
     },
     {
       href: SOCIAL_URLS.github,
@@ -102,28 +102,15 @@ export default async function Footer(): Promise<React.JSX.Element> {
   return (
     <footer className="w-full">
       <div className="h-px w-full bg-border" aria-hidden="true" />
-      <div className="site-content-shell pt-12 pb-6">
+      <div className="site-content-shell pt-12 pb-6 lg:max-w-[76rem]!">
         <div className="grid gap-x-8 gap-y-12 lg:grid-cols-[minmax(16rem,1.2fr)_minmax(0,1fr)] lg:gap-x-8 xl:gap-x-10">
           <div className="space-y-5 lg:max-w-sm lg:justify-self-start">
             <Link
               prefetch={false}
               href={withLocale(locale, siteRoutes.home)}
-              className="inline-flex w-fit items-start justify-start"
+              className="avana-wordmark-link inline-flex w-fit items-start justify-start"
             >
-              {/* Keep this shared image in HTML instead of importing a page client chunk. */}
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                {...getImageProps({
-                  src: HEADER_WORDMARK_PATH,
-                  alt: t("a11y.logo", { site: SITE_NAME }),
-                  width: 480,
-                  height: 240,
-                  quality: 85,
-                  sizes: "121px",
-                  className: "h-[56px] w-auto origin-left scale-[1.08] -translate-x-[10%]",
-                }).props}
-                alt={t("a11y.logo", { site: SITE_NAME })}
-              />
+              <AvanaWordmark title={t("a11y.logo", { site: SITE_NAME })} className="h-10 w-auto text-[#0F1518]" />
             </Link>
             <p className="max-w-sm text-[1.02rem] font-normal leading-7 tracking-[-0.02em] text-type-secondary">
               {t("footer.blurb")}
@@ -138,7 +125,7 @@ export default async function Footer(): Promise<React.JSX.Element> {
                     target="_blank"
                     rel="noreferrer"
                     className={cn(
-                      "group inline-flex h-8 min-w-0 items-center gap-1.5 rounded-full px-3 text-sm font-medium leading-none transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-type-accent/50",
+                      "group inline-flex h-8 min-w-0 items-center gap-1.5 rounded-full px-3 text-sm font-medium leading-none transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/50",
                       link.className,
                     )}
                   >

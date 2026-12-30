@@ -32,10 +32,10 @@ export function HeaderHelpCenterMobileRow({ onNavigate }: { onNavigate?: () => v
       onClick={onNavigate}
     >
       <span className="inline-flex items-center gap-3">
-        <HelpCircle aria-hidden="true" className="h-5 w-5 shrink-0 text-type-accent" strokeWidth={2.1} />
+        <HelpCircle aria-hidden="true" className="h-5 w-5 shrink-0 text-foreground" strokeWidth={2.1} />
         <span className="text-[1rem] font-medium tracking-[-0.02em] text-foreground">{t("nav.helpCenter")}</span>
       </span>
-      <ArrowUpRight aria-hidden="true" className="h-[18px] w-[18px] shrink-0 text-type-accent" strokeWidth={2.1} />
+      <ArrowUpRight aria-hidden="true" className="h-[18px] w-[18px] shrink-0 text-foreground" strokeWidth={2.1} />
     </a>
   )
 }

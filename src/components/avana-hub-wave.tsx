@@ -113,13 +113,13 @@ export function AvanaHubWave({ variant }: { variant: HubWaveVariant }) {
       >
         <defs>
           <linearGradient id={fillId} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#01AACF" stopOpacity="0.22" />
-            <stop offset="100%" stopColor="#01AACF" stopOpacity="0" />
+            <stop offset="0%" stopColor="#978EFF" stopOpacity="0.22" />
+            <stop offset="100%" stopColor="#978EFF" stopOpacity="0" />
           </linearGradient>
           <linearGradient id={strokeId} x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stopColor="#01AACF" stopOpacity="0.55" />
-            <stop offset="50%" stopColor="#01AACF" stopOpacity="1" />
-            <stop offset="100%" stopColor="#01AACF" stopOpacity="0.55" />
+            <stop offset="0%" stopColor="#978EFF" stopOpacity="0.55" />
+            <stop offset="50%" stopColor="#978EFF" stopOpacity="1" />
+            <stop offset="100%" stopColor="#978EFF" stopOpacity="0.55" />
           </linearGradient>
         </defs>
 
@@ -135,7 +135,7 @@ export function AvanaHubWave({ variant }: { variant: HubWaveVariant }) {
             <path
               key={`f-${i}`}
               d={f.d}
-              fill={f.solid ? "#01AACF" : `url(#${fillId})`}
+              fill={f.solid ? "#978EFF" : `url(#${fillId})`}
               fillOpacity={f.opacity}
             />
           ))}
@@ -163,7 +163,7 @@ export function AvanaHubWave({ variant }: { variant: HubWaveVariant }) {
           overflow: hidden;
           border-radius: 8px;
           background:
-            radial-gradient(120% 90% at 50% 0%, rgba(1, 170, 207, 0.05), transparent 70%),
+            radial-gradient(120% 90% at 50% 0%, rgba(186, 183, 255, 0.18), transparent 70%),
             #f8fafb;
         }
         .hw-svg { display: block; width: 100%; height: 100%; }

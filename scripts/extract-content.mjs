@@ -235,8 +235,8 @@ if (process.argv.includes("--check-docs")) {
 const marketingFiles = {
   page: "src/app/[locale]/page.tsx",
   "borrow/page": "src/app/[locale]/borrow/page.tsx",
-  "lend/page": "src/app/[locale]/lend/page.tsx",
-  "multiply/multiply-content": "src/app/[locale]/multiply/multiply-content.tsx",
+  "lend/page": "src/app/[locale]/earn/page.tsx",
+  "multiply/multiply-content": "src/app/[locale]/leverage/multiply-content.tsx",
   "about/page": "src/app/[locale]/about/page.tsx",
   "brand/page": "src/app/[locale]/brand/page.tsx",
   "brand/brand-interactions": "src/app/[locale]/brand/brand-interactions.tsx",

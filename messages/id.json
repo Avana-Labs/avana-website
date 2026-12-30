@@ -19,9 +19,9 @@
       "developers": "Pengembang",
       "helpCenter": "Pusat Bantuan",
       "aaveArfc": "Aave ARFC",
-      "borrow": "Meminjam",
-      "lend": "Meminjamkan",
-      "multiply": "Kalikan",
+      "borrow": "Pinjam",
+      "lend": "Hasilkan",
+      "multiply": "Leverage",
       "about": "Tentang",
       "newsroom": "Ruang Berita",
       "brand": "Merek",
@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "Luncurkan Testnet"
+      "sandboxLong": "Luncurkan Testnet",
+      "useAvana": "Gunakan Avana"
     },
     "mega": {
       "exploreProducts": "Jelajahi Produk",
@@ -45,9 +46,9 @@
       "highlights": "Sorotan",
       "borrowAgainstLp": "Meminjam dengan jaminan LP",
       "borrowAgainstLpDesc": "Buka likuiditas dari eksposur LP tanpa meninggalkan strategi.",
-      "openMultiply": "Buka LP kali",
+      "openMultiply": "Buka posisi LP dengan leverage",
       "openMultiplyDesc": "Gunakan AMM posisi sebagai jaminan untuk eksposur yang dikelola dalam kolam.",
-      "lendThroughHub": "Pinjamkan melalui Hub",
+      "lendThroughHub": "Hasilkan melalui Hub",
       "lendThroughHubDesc": "Alokasikan modal dengan konteks pelaksanaan yang lebih jelas.",
       "aboutDesc": "Tesis perusahaan dan produk di balik Avana.",
       "followNotes": "Ikuti catatan produk",
@@ -62,7 +63,7 @@
       "understandLiquidationDesc": "Bagaimana posisi yang didukung LP dipantau dan diselesaikan."
     },
     "footer": {
-      "blurb": "Avana adalah protokol peminjaman yang dibangun di atas Aave V4 yang memungkinkan posisi liquidity pool AMM digunakan sebagai jaminan. Penyedia likuiditas dari Uniswap, Balancer, Curve, atau Aerodrome dapat mendepositkan posisi LP yang didukung, dievaluasi dalam kerangka risiko spesifik pasar, dan meminjam dengan jaminan tersebut sementara posisi tetap aktif di underlying pool.",
+      "blurb": "Avana adalah protokol jaminan LP di Aave v4 yang membantu penyedia likuiditas meminjam dengan jaminan posisi aktif sambil tetap berada di pool.",
       "explore": "Jelajahi",
       "resources": "Sumber Daya",
       "docs": "Dokumen",
@@ -217,16 +218,16 @@
       "description": "Avana Labs membangun kolateral LP untuk Aave V4. LP Vault, kontrak valuasi, dan kontrak penyelesaian menghubungkan posisi Uniswap ke Avana Hub."
     },
     "borrow": {
-      "title": "Meminjam",
+      "title": "Pinjam",
       "description": "Pinjam terhadap posisi live LP tanpa keluar dari pool. Terus dapatkan biaya sambil membuka likuiditas di Aave v4."
     },
     "lend": {
-      "title": "Meminjamkan",
+      "title": "Hasilkan",
       "description": "Salurkan modal ke Lend Spoke Avana dan hasilkan keuntungan dari peminjam yang didukung LP di Aave v4."
     },
     "multiply": {
-      "title": "Kalikan",
-      "description": "Perkuat LP eksposur dengan strategi perkalian yang dikelola didukung oleh posisi AMM yang didukung."
+      "title": "Leverage",
+      "description": "Perbesar eksposur LP dengan strategi leverage terkelola yang didukung posisi AMM yang didukung."
     },
     "brand": {
       "title": "Merek",
@@ -234,7 +235,7 @@
     },
     "faq": {
       "title": "Pertanyaan yang sering diajukan",
-      "description": "Jawaban tentang Avana LP jaminan, peminjaman, pemberian pinjaman, perkalian, likuidasi, dan Aave v4 arsitektur."
+      "description": "Jawaban tentang jaminan LP Avana, peminjaman, pemberian pinjaman, leverage, likuidasi, dan arsitektur Aave v4."
     },
     "newsroom": {
       "title": "Ruang Berita",
@@ -272,7 +273,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "Baca Proposal ARFC",
-      "secondaryCta": "Buka Testnet"
+      "secondaryCta": "Buka Testnet",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "Testnet"
     },
     "features": {
       "eyebrow": "Fitur Utama",
@@ -303,12 +306,12 @@
       "cta": "Buka Testnet"
     },
     "lend": {
-      "title": "Meminjamkan ke LP pasar",
+      "title": "Hasilkan dari pasar LP",
       "subtitle": "Dapatkan hasil dari peminjam dengan menggunakan jaminan LP yang aktif di Aave v4.",
       "cta": "Buka Testnet"
     },
     "multiply": {
-      "title": "Kalikan LP paparan",
+      "title": "Leverage eksposur LP",
       "subtitle": "Gunakan posisi yang didukung sebagai agunan untuk menambah eksposur arah yang dikelola.",
       "cta": "Buka Testnet"
     },

@@ -4259,7 +4259,7 @@
       "Aucun",
       "Un point d'entrée ouvert à toute adresse, financé par l'appelant directement ou via le helper de liquidation flash public, payé dans l'actif de dette remboursé ; le keeper d'Avana est l'opérateur engagé sur chaque chaîne",
       "Non inclus",
-      "Pas d'Invest Spoke, de Multiply ni de boucle LP à effet de levier.",
+      "Pas d'Invest Spoke ni de Leverage (positions LP à effet de levier).",
       "Pas de liste d'autorisation des emprunteurs, pas de dette minimale et pas de limite d'emprunt quotidienne ; l'exposition est limitée par les plafonds.",
       "Aucune fonction qui transfère un compte vers un nouveau proxy, aucun flux de signature off-chain ou de permit, et aucun paiement en ETH natif.",
       "Avana ne détient ni ne configure aucun Hub ou Spoke Aave, et n'est pas un prêteur.",

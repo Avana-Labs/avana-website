@@ -4259,7 +4259,7 @@
       "Tidak ada",
       "Satu entry point yang terbuka untuk alamat mana pun, didanai oleh pemanggil secara langsung atau melalui helper likuidasi flash publik, dibayar dalam aset utang yang dibayar kembali; keeper Avana adalah operator berkomitmen di setiap chain",
       "Tidak termasuk",
-      "Tidak ada Invest Spoke, Multiply, atau loop LP berleverage.",
+      "Tidak ada Invest Spoke maupun Leverage (posisi LP berleverage).",
       "Tidak ada allowlist peminjam, tidak ada utang minimum, dan tidak ada batas pinjaman harian; eksposur dibatasi oleh batas.",
       "Tidak ada fungsi yang memindahkan akun ke proxy baru, tidak ada alur tanda tangan off-chain atau permit, dan tidak ada pembayaran ETH native.",
       "Avana tidak memiliki atau mengonfigurasi Hub atau Spoke Aave mana pun, dan Avana bukan pemberi pinjaman.",

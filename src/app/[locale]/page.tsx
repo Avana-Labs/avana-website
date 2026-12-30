@@ -75,9 +75,9 @@ export default async function Home({ params }: LocaleParamsProps) {
             headline over the line field. */}
         <div className="site-content-shell pt-14 sm:flex sm:min-h-[38rem] sm:flex-col sm:items-center sm:pb-[19rem] sm:text-center md:min-h-[44rem] md:pt-32 lg:min-h-[48rem] lg:pt-44">
           <div className="max-w-[40rem] sm:flex sm:max-w-none sm:flex-col sm:items-center">
-            <h1 className="text-[1.875rem] leading-[1.25] tracking-[-0.0125em] text-foreground max-sm:text-balance sm:text-[2.375rem] sm:leading-[1.1] sm:tracking-[-0.03em] sm:[font-variation-settings:'wght'_350] md:text-[2.75rem] lg:text-[3rem]">
+            <h1 className="text-[length:min(1.875rem,calc(7.5vw-3px))] leading-[1.25] tracking-[-0.0125em] text-foreground max-sm:text-balance sm:text-[2.375rem] sm:leading-[1.1] sm:tracking-[-0.03em] sm:[font-variation-settings:'wght'_350] md:text-[2.75rem] lg:text-[3rem]">
               <span className="sm:hidden">{t("hero.titleLine1Mobile")}</span>
-              <span className="hidden text-type-accent sm:inline">{t("hero.titleLine1")}</span>
+              <span className="hidden sm:inline">{t("hero.titleLine1")}</span>
               <br />
               <span className="text-type-secondary sm:hidden">{t("hero.titleLine2Mobile")}</span>
               <span className="hidden text-type-secondary sm:inline">{t("hero.titleLine2")}</span>
@@ -88,9 +88,10 @@ export default async function Home({ params }: LocaleParamsProps) {
                 href="https://governance.aave.com/"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex h-[43px] items-center gap-1.5 rounded-full bg-[#01AACF] px-[1.35rem] text-base leading-none text-white transition-colors hover:bg-[#00a0c2]"
+                className="inline-flex h-[43px] items-center gap-1.5 rounded-full bg-brand px-[1.35rem] text-base leading-none text-white transition-colors hover:bg-brand/90"
               >
-                {t("hero.primaryCta")}
+                <span className="sm:hidden">{t("hero.primaryCtaShort")}</span>
+                <span className="hidden sm:inline">{t("hero.primaryCta")}</span>
                 <ArrowRight className="h-4 w-4 stroke-[1.75] rtl:rotate-180" aria-hidden />
               </Link>
               <Link
@@ -99,7 +100,8 @@ export default async function Home({ params }: LocaleParamsProps) {
                 rel="noreferrer"
                 className="inline-flex h-[43px] items-center gap-1.5 rounded-full bg-black/[0.06] px-[1.35rem] text-base leading-none text-foreground transition-colors hover:bg-black/[0.1]"
               >
-                {t("hero.secondaryCta")}
+                <span className="sm:hidden">{t("hero.secondaryCtaShort")}</span>
+                <span className="hidden sm:inline">{t("hero.secondaryCta")}</span>
                 <ArrowRight className="h-4 w-4 stroke-[1.75] rtl:rotate-180" aria-hidden />
               </Link>
             </div>

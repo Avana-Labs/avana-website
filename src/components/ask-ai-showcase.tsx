@@ -26,9 +26,9 @@ const accordionItems: AccordionItem[] = [
     number: "01",
     title: "Answer your next “what if?”",
     description:
-      "Ask how a 20% market dip impacts your health factor, or simulate a 3x yield loop before committing any capital.",
+      "Ask how a 20% market dip impacts your health factor, or simulate 3x leverage before committing any capital.",
     prompt:
-      "“Simulate a 3x ETH-USDC yield loop and show my liquidation price if ETH drops 15%”",
+      "“Simulate 3x ETH-USDC leverage and show my liquidation price if ETH drops 15%”",
   },
   {
     id: "one-sentence-execution",
@@ -81,7 +81,7 @@ export function AskAiShowcase() {
       <MarketingLeadHeader
         title={t("Command your portfolio with Ask AI")}
         subtitle={t(
-          "Simulate yield loops, automate borrow guards, and execute in plain English.",
+          "Simulate leverage, automate borrow guards, and execute in plain English.",
         )}
       />
 

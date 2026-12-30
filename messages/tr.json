@@ -19,9 +19,9 @@
       "developers": "Geliştiriciler",
       "helpCenter": "Yardım Merkezi",
       "aaveArfc": "Aave ARFC",
-      "borrow": "Ödünç almak",
-      "lend": "Ödünç vermek",
-      "multiply": "Çarpmak",
+      "borrow": "Borçlan",
+      "lend": "Kazan",
+      "multiply": "Leverage",
       "about": "Hakkında",
       "newsroom": "Haber Odası",
       "brand": "Marka",
@@ -34,7 +34,8 @@
     },
     "cta": {
       "sandboxShort": "Sandbox",
-      "sandboxLong": "Testnet'i başlat"
+      "sandboxLong": "Testnet'i başlat",
+      "useAvana": "Avana'yı kullan"
     },
     "mega": {
       "exploreProducts": "Ürünleri Keşfet",
@@ -45,9 +46,9 @@
       "highlights": "Öne Çıkanlar",
       "borrowAgainstLp": "LP karşılığında borç almak",
       "borrowAgainstLpDesc": "Stratejiden ayrılmadan LP maruziyetinden likiditeyi açın.",
-      "openMultiply": "Aç LP çarp",
+      "openMultiply": "Kaldıraçlı LP pozisyonu aç",
       "openMultiplyDesc": "Havuz içindeki yönetilen maruziyet için teminat olarak AMM pozisyonu kullanın.",
-      "lendThroughHub": "Merkez üzerinden ödünç ver",
+      "lendThroughHub": "Hub üzerinden kazan",
       "lendThroughHubDesc": "Sermayeyi daha net yürütme bağlamıyla tahsis edin.",
       "aboutDesc": "Avana'in arkasındaki şirket ve ürün tezi.",
       "followNotes": "Ürün notlarını takip edin",
@@ -62,7 +63,7 @@
       "understandLiquidationDesc": "LP destekli pozisyonlar nasıl izlenir ve sonuçlandırılır."
     },
     "footer": {
-      "blurb": "Avana, AMM likidite havuzu pozisyonlarının teminat olarak kullanılmasını sağlayan, Aave V4 üzerine inşa edilmiş bir borç verme protokolüdür. Uniswap, Balancer, Curve veya Aerodrome likidite sağlayıcıları, desteklenen LP pozisyonlarını yatırabilir, piyasaya özgü risk çerçevelerinde değerlendirilmesini sağlayabilir ve pozisyonlar temel havuzlarda aktif kalmaya devam ederken bunlara karşı borç alabilirler.",
+      "blurb": "Avana, Aave v4 üzerinde çalışan bir LP teminat protokolüdür; likidite sağlayıcılarının havuzda kalırken aktif pozisyonlarına karşı borç almasını sağlar.",
       "explore": "Keşfet",
       "resources": "Kaynaklar",
       "docs": "Belgeler",
@@ -217,16 +218,16 @@
       "description": "Avana Labs, Aave V4 için LP teminatı geliştirir. LP Vault, değerleme sözleşmeleri ve tasfiye sözleşmeleri Uniswap pozisyonlarını Avana Hub'a bağlar."
     },
     "borrow": {
-      "title": "Ödünç almak",
+      "title": "Borçlan",
       "description": "Havuzdan çıkmadan mevcut LP pozisyonlara karşı borç alın. Aave v4 üzerinde likiditeyi açarken ücret kazanmaya devam edin."
     },
     "lend": {
-      "title": "Ödünç vermek",
+      "title": "Kazan",
       "description": "Avana'in Borç Verme Dairesi'ne sermaye sağlayın ve Aave v4 üzerinde LP destekli borçlulardan getiri kazanın."
     },
     "multiply": {
-      "title": "Çarpmak",
-      "description": "Desteklenen AMM pozisyonlarla desteklenen yönetilen çarpan stratejileriyle LP maruziyeti artırın."
+      "title": "Leverage",
+      "description": "Desteklenen AMM pozisyonlarıyla desteklenen yönetilen kaldıraç stratejileriyle LP maruziyetini artırın."
     },
     "brand": {
       "title": "Marka",
@@ -234,7 +235,7 @@
     },
     "faq": {
       "title": "Sıkça sorulan sorular",
-      "description": "Avana LP teminat, borç alma, ödünç verme, çarpma, tasfiye ve Aave v4 mimari hakkında cevaplar."
+      "description": "Avana LP teminatı, borçlanma, borç verme, kaldıraç, tasfiye ve Aave v4 mimarisi hakkında yanıtlar."
     },
     "newsroom": {
       "title": "Haber Odası",
@@ -272,7 +273,9 @@
         "1": "using your AMM liquidity positions as collateral."
       },
       "primaryCta": "ARFC Önerisini Oku",
-      "secondaryCta": "Test Ağını Aç"
+      "secondaryCta": "Test Ağını Aç",
+      "primaryCtaShort": "ARFC",
+      "secondaryCtaShort": "Test Ağı"
     },
     "features": {
       "eyebrow": "Temel Özellikler",
@@ -303,12 +306,12 @@
       "cta": "Test Ağını Aç"
     },
     "lend": {
-      "title": "LP pazara ödünç ver",
+      "title": "LP piyasalarından kazanın",
       "subtitle": "Aave v4 üzerinde canlı LP teminat kullanan borçlulardan getiri kazanın.",
       "cta": "Test Ağını Aç"
     },
     "multiply": {
-      "title": "LP pozlamayı çarp",
+      "title": "Leverage ile LP maruziyeti",
       "subtitle": "Yönetilen yönlü pozisyon eklemek için desteklenen pozisyonları teminat olarak kullanın.",
       "cta": "Test Ağını Aç"
     },

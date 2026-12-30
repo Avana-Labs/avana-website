@@ -99,8 +99,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     applicationName: SITE_NAME,
     category: "Finance",
     icons: {
-      icon: [{ url: "/Avana-Favicon-180.png", type: "image/png", sizes: "180x180" }],
-      shortcut: "/Avana-Favicon-180.png",
+      icon: [{ url: "/favicon.svg", type: "image/svg+xml", sizes: "any" }],
+      shortcut: "/favicon.svg",
       apple: "/Avana-Favicon-180.png",
     },
     metadataBase: new URL(SITE_URL),
@@ -154,7 +154,7 @@ export default async function LocaleLayout({ children, params }: Props) {
         <NextIntlClientProvider locale={locale} messages={{ common: messages.common }}>
           <a
             href="#main-content"
-            className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:start-4 focus:z-[100] focus:rounded-lg focus:bg-[#01AACF] focus:px-4 focus:py-2 focus:text-[#0F1518] focus:outline-none focus:ring-2 focus:ring-[#01AACF] focus:ring-offset-2"
+            className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:start-4 focus:z-[100] focus:rounded-lg focus:bg-brand focus:px-4 focus:py-2 focus:text-[#0F1518] focus:outline-none focus:ring-2 focus:ring-brand focus:ring-offset-2"
           >
             {t("a11y.skipToContent")}
           </a>

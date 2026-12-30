@@ -54,68 +54,68 @@ interface ScrollSpySidebarProps {
   /** Optional brief description shown above the navigation links */
   pageSummary?: string
   /** Color theme for active section indicators */
-  sectionColor?: "blue" | "emerald" | "violet" | "amber" | "cyan" | "rose" | "slate"
+  sectionColor?: "blue" | "emerald" | "violet" | "amber" | "purple" | "rose" | "slate"
   /** Optional per-section color map; active section drives the current palette */
-  sectionColorsById?: Partial<Record<string, "blue" | "emerald" | "violet" | "amber" | "cyan" | "rose" | "slate">>
+  sectionColorsById?: Partial<Record<string, "blue" | "emerald" | "violet" | "amber" | "purple" | "rose" | "slate">>
 }
 
 // Color classes for each section
 const colorClasses = {
   blue: {
-    bar: "bg-[#01AACF]",
-    dot: "bg-[#01AACF]",
+    bar: "bg-brand",
+    dot: "bg-brand",
     text: "text-type-accent",
     labelText: "text-type-accent",
     summary: "text-type-accent",
-    glow: "shadow-[0_0_0_4px_rgba(1,170,207,0.14)]",
+    glow: "shadow-[0_0_0_4px_rgba(186,183,255,0.45)]",
   },
   emerald: {
-    bar: "bg-[#01AACF]",
-    dot: "bg-[#01AACF]",
+    bar: "bg-brand",
+    dot: "bg-brand",
     text: "text-type-accent",
     labelText: "text-type-accent",
     summary: "text-type-accent",
-    glow: "shadow-[0_0_0_4px_rgba(1,170,207,0.14)]",
+    glow: "shadow-[0_0_0_4px_rgba(186,183,255,0.45)]",
   },
   violet: {
-    bar: "bg-[#01AACF]",
-    dot: "bg-[#01AACF]",
+    bar: "bg-brand",
+    dot: "bg-brand",
     text: "text-type-accent",
     labelText: "text-type-accent",
     summary: "text-type-accent",
-    glow: "shadow-[0_0_0_4px_rgba(1,170,207,0.14)]",
+    glow: "shadow-[0_0_0_4px_rgba(186,183,255,0.45)]",
   },
   amber: {
-    bar: "bg-[#01AACF]",
-    dot: "bg-[#01AACF]",
+    bar: "bg-brand",
+    dot: "bg-brand",
     text: "text-type-accent",
     labelText: "text-type-accent",
     summary: "text-type-accent",
-    glow: "shadow-[0_0_0_4px_rgba(1,170,207,0.14)]",
+    glow: "shadow-[0_0_0_4px_rgba(186,183,255,0.45)]",
   },
-  cyan: {
-    bar: "bg-[#01AACF]",
-    dot: "bg-[#01AACF]",
+  purple: {
+    bar: "bg-brand",
+    dot: "bg-brand",
     text: "text-type-accent",
     labelText: "text-type-accent",
     summary: "text-type-accent",
-    glow: "shadow-[0_0_0_4px_rgba(1,170,207,0.14)]",
+    glow: "shadow-[0_0_0_4px_rgba(186,183,255,0.45)]",
   },
   rose: {
-    bar: "bg-[#01AACF]",
-    dot: "bg-[#01AACF]",
+    bar: "bg-brand",
+    dot: "bg-brand",
     text: "text-type-accent",
     labelText: "text-type-accent",
     summary: "text-type-accent",
-    glow: "shadow-[0_0_0_4px_rgba(1,170,207,0.14)]",
+    glow: "shadow-[0_0_0_4px_rgba(186,183,255,0.45)]",
   },
   slate: {
-    bar: "bg-[#01AACF]",
-    dot: "bg-[#01AACF]",
+    bar: "bg-brand",
+    dot: "bg-brand",
     text: "text-type-accent",
     labelText: "text-type-accent",
     summary: "text-type-accent",
-    glow: "shadow-[0_0_0_4px_rgba(1,170,207,0.14)]",
+    glow: "shadow-[0_0_0_4px_rgba(186,183,255,0.45)]",
   },
 }
 

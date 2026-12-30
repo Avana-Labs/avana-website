@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Multiply-Märkte",
+      "name": "Leverage-Märkte",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "Was ist Avana multiplizieren?",
-          "a": "Multiply ist ein Ablauf in der öffentlichen Sandbox von Avana unter app.avana.cc. In einem Workflow nimmt er Kredit gegen LP-Sicherheiten auf und reinvestiert die geliehenen Mittel, um die Exposure zu erhöhen. Die Sandbox verwendet simulierte Assets und führt keine On-Chain-Transaktionen aus.\n\nMultiply ist nicht Teil der Aave V4-Märkte von Avana, die die Kreditaufnahme gegen Uniswap v3-Positionen auf Ethereum und Aerodrome Slipstream-Positionen auf Base abdecken."
+          "q": "Was ist Avana Leverage?",
+          "a": "Leverage ist ein Ablauf in der öffentlichen Sandbox von Avana unter app.avana.cc. In einem Workflow nimmt er Kredit gegen LP-Sicherheiten auf und reinvestiert die geliehenen Mittel, um die Exposure zu erhöhen. Die Sandbox verwendet simulierte Assets und führt keine On-Chain-Transaktionen aus.\n\nLeverage ist nicht Teil der Aave V4-Märkte von Avana, die die Kreditaufnahme gegen Uniswap v3-Positionen auf Ethereum und Aerodrome Slipstream-Positionen auf Base abdecken."
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "Wie unterscheidet sich Multiplizieren vom Ausleihen?",
-          "a": "Durch die Kreditaufnahme erhalten Sie Assets, die Sie direkt nutzen können, solange das Konto gesund bleibt. Multiply nutzt den LP-gedeckten Kreditrahmen innerhalb einer verwalteten Strategie. Das geliehene Kapital fließt in zugelassenes Exposure und wird als eine Position geführt.\n\nMultiply fügt Hebel hinzu. Hebel erhöht die Kapitaleffizienz und potenzielle Renditen, aber auch das Verlustrisiko, das Liquidationsrisiko und die Empfindlichkeit gegenüber Preisbewegungen. Die Gesundheitsansicht wird wichtiger, nicht weniger wichtig, wenn eine Position geloopt wird."
+          "q": "Wie unterscheidet sich Leverage vom Leihen?",
+          "a": "Durch die Kreditaufnahme erhalten Sie Assets, die Sie direkt nutzen können, solange das Konto gesund bleibt. Leverage nutzt den LP-gedeckten Kreditrahmen innerhalb einer verwalteten Strategie. Das geliehene Kapital fließt in zugelassenes Exposure und wird als eine Position geführt.\n\nLeverage fügt der Position Schulden hinzu. Das erhöht die Kapitaleffizienz und potenzielle Renditen, aber auch das Verlustrisiko, das Liquidationsrisiko und die Empfindlichkeit gegenüber Preisbewegungen. Die Gesundheitsansicht wird wichtiger, nicht weniger wichtig, wenn eine Position gehebelt ist."
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "Behalte ich meine LP, während ich Multiplizieren benutze?",
-          "a": "Ja. Die LP-Position bleibt die Sicherheitenbasis, solange die Multiply-Position offen ist. Sie müssen die AMM-Position nicht verlassen, um ein gehebeltes Exposure aufzubauen.\n\nDie LP-Position deckt weiterhin Schulden, daher gelten die Sicherheitenregeln, und sie kann liquidiert werden, wenn das Konto ungesund wird. Nutzer überwachen Sicherheitenwert, Schulden, Hebel und Liquidationspuffer, solange der Loop offen ist."
+          "q": "Behalte ich meine LP, während ich Leverage nutze?",
+          "a": "Ja. Die LP-Position bleibt die Sicherheitenbasis, solange die Leverage-Position offen ist. Sie müssen die AMM-Position nicht verlassen, um ein gehebeltes Exposure aufzubauen.\n\nDie LP-Position deckt weiterhin Schulden, daher gelten die Sicherheitenregeln, und sie kann liquidiert werden, wenn das Konto ungesund wird. Nutzer überwachen Sicherheitenwert, Schulden, Hebel und Liquidationspuffer, solange die Position offen ist."
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Was überwachen Benutzer nach der Eröffnung einer Position?",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Leverage flow, users also see leverage level and unwind controls."
         }
       ]
     }

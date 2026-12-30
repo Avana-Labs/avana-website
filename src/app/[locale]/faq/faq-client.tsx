@@ -153,10 +153,10 @@ function FaqCategoryCard({
       aria-selected={active}
       aria-controls={`faq-panel-${category.id}`}
       className={`group flex h-full w-[14rem] shrink-0 snap-start flex-col rounded-[1.1rem] border border-black/8 border-t-2 bg-white p-4 text-start transition-all duration-300 sm:w-[14.5rem] md:w-[15rem] ${
-        active ? "border-t-[#01AACF]" : "border-t-[#01AACF]/30"
+        active ? "border-t-brand" : "border-t-brand-light"
       }`}
     >
-      <Icon className="h-6 w-6 text-type-accent" strokeWidth={1.8} />
+      <Icon className="h-6 w-6 text-brand" strokeWidth={1.8} />
 
       <span className="mt-5 block text-[0.95rem] font-semibold leading-[1.2] tracking-[-0.04em] text-type-accent">
         {category.name}
@@ -297,7 +297,7 @@ export function FaqView({
             {categories.map((category) => (
               <section key={category.id} id={category.id} className="scroll-mt-32 py-12 first:pt-0">
                 <div className="mb-6">
-                  <h2 className="text-[1.7rem] font-semibold leading-[1.15] tracking-[-0.04em] text-type-accent">
+                  <h2 className="text-[1.7rem] font-semibold leading-[1.15] tracking-[-0.04em] text-brand">
                     {category.name}
                   </h2>
                 </div>
@@ -308,7 +308,7 @@ export function FaqView({
           </div>
 
           <div className="hidden self-start xl:block xl:sticky xl:top-28 xl:justify-self-end xl:pt-4">
-            <ScrollSpySidebar sections={sidebarSections} sectionColor="cyan" />
+            <ScrollSpySidebar sections={sidebarSections} sectionColor="purple" />
           </div>
         </div>
       ) : null}

@@ -30,7 +30,7 @@ export function ReferenceCopyButton({ value }: { value: string }) {
       data-export-skip
       aria-label={copied ? t("copied") : t("copy")}
       title={copied ? t("copied") : t("copy")}
-      className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded text-type-tertiary transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#01AACF]"
+      className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded text-type-tertiary transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
     >
       {copied ? <Check aria-hidden="true" className="h-3.5 w-3.5" /> : <Copy aria-hidden="true" className="h-3.5 w-3.5" />}
     </button>

@@ -36,7 +36,9 @@
   --color-ring: var(--ring);
   --color-type-secondary: var(--type-color-secondary);
   --color-type-tertiary: var(--type-color-tertiary);
-  --color-type-accent: var(--avana-cyan);
+  --color-type-accent: var(--type-color-accent);
+  --color-brand: var(--avana-purple);
+  --color-brand-light: var(--avana-purple-light);
   --color-success: #00754a;
   --font-sans: var(--font-primary-stack);
   --font-serif: var(--font-primary-stack);
@@ -70,7 +72,8 @@
   --avana-white: #FFFFFF;
   --avana-ink: #0F1518;
   --avana-charcoal: #2F414B;
-  --avana-cyan: #01AACF;
+  --avana-purple: #978EFF;
+  --avana-purple-light: #BAB7FF;
   --avana-taupe: #BC846F;
   --avana-rust: #9E5537;
   --font-primary-stack: var(--font-diatype), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -93,7 +96,7 @@
   --destructive-foreground: oklch(0.985 0 0);
   --border: oklch(0.922 0 0);
   --input: oklch(0.922 0 0);
-  --ring: var(--avana-cyan);
+  --ring: var(--avana-purple);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -143,14 +146,14 @@
   --type-weight-display: var(--fw-400);
   --type-color-secondary: #73726c;
   --type-color-tertiary: #73726c;
-  --type-color-accent: var(--avana-cyan);
+  --type-color-accent: var(--avana-ink);
   --header-surface: rgba(255, 255, 255, 0.94);
   --surface-muted: #eef3f5;
   --surface-elevated: #ffffff;
   --apy-band-inactive: #eef2f6;
-  --apy-band-base: #d5f3fa;
-  --apy-band-premium: #7dd4e8;
-  --apy-band-risk: #01aacf;
+  --apy-band-base: color-mix(in oklab, var(--avana-purple-light) 40%, #fff);
+  --apy-band-premium: #BAB7FF;
+  --apy-band-risk: var(--avana-purple);
 }
 
 @layer base {
@@ -237,7 +240,7 @@
   font-weight: var(--fw-400);
   line-height: 1;
   letter-spacing: -0.04em;
-  color: #01AACF;
+  color: var(--avana-purple);
 }
 
 .type-page-title {
@@ -291,7 +294,7 @@
 }
 
 .type-doc-callout-info {
-  border-left-color: #01aacf;
+  border-left-color: var(--avana-purple);
 }
 
 .type-doc-code-block {
@@ -1036,7 +1039,7 @@ main p a {
 }
 
 .developer-content[data-developer-doc-shell] [data-developer-doc-export-root] a {
-  color: #01aacf;
+  color: var(--avana-ink);
 }
 
 .developer-content[data-developer-doc-shell] [data-developer-doc-export-root] a:hover {
@@ -1063,7 +1066,7 @@ main p a {
 }
 
 .site-blog-article section[id] > h2 {
-  --site-eyebrow-color: var(--avana-cyan);
+  --site-eyebrow-color: var(--avana-ink);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -1081,10 +1084,10 @@ main p a {
 .site-blog-article section[id] > h2.site-eyebrow-tone-emerald,
 .site-blog-article section[id] > h2.site-eyebrow-tone-violet,
 .site-blog-article section[id] > h2.site-eyebrow-tone-amber,
-.site-blog-article section[id] > h2.site-eyebrow-tone-cyan,
+.site-blog-article section[id] > h2.site-eyebrow-tone-purple,
 .site-blog-article section[id] > h2.site-eyebrow-tone-rose,
 .site-blog-article section[id] > h2.site-eyebrow-tone-slate {
-  --site-eyebrow-color: var(--avana-cyan);
+  --site-eyebrow-color: var(--avana-ink);
 }
 
 /* Eyebrow'd blog headings match the unified section-header look:
@@ -1604,10 +1607,10 @@ body:has([data-developer-doc-shell]) footer.site-content-shell {
   width: 52px;
   height: 52px;
   border-radius: 999px;
-  color: var(--avana-cyan);
-  background: linear-gradient(145deg, #f0fcff, #fff);
-  border: 1px solid #e3f5fa;
-  box-shadow: 0 8px 24px -12px rgb(1 170 207 / 35%);
+  color: var(--avana-purple);
+  background: linear-gradient(145deg, color-mix(in oklab, var(--avana-purple-light) 22%, #fff), #fff);
+  border: 1px solid color-mix(in oklab, var(--avana-purple-light) 55%, #fff);
+  box-shadow: 0 8px 24px -12px rgb(186 183 255 / 55%);
 }
 .ask-suggestions {
   display: flex;
@@ -1647,9 +1650,9 @@ body:has([data-developer-doc-shell]) footer.site-content-shell {
   width: 26px;
   height: 26px;
   border-radius: 999px;
-  color: var(--avana-cyan);
-  background: linear-gradient(145deg, #f0fcff, #fff);
-  border: 1px solid #e3f5fa;
+  color: var(--avana-purple);
+  background: linear-gradient(145deg, color-mix(in oklab, var(--avana-purple-light) 22%, #fff), #fff);
+  border: 1px solid color-mix(in oklab, var(--avana-purple-light) 55%, #fff);
 }
 .ask-response-body {
   flex: 1;
@@ -1673,8 +1676,8 @@ body:has([data-developer-doc-shell]) footer.site-content-shell {
   margin-top: 14px;
   padding: 12px 14px;
   border-radius: 14px;
-  background: color-mix(in oklab, var(--avana-cyan) 5%, #fff);
-  border: 1px solid color-mix(in oklab, var(--avana-cyan) 14%, transparent);
+  background: color-mix(in oklab, var(--avana-purple-light) 15%, #fff);
+  border: 1px solid color-mix(in oklab, var(--avana-purple-light) 45%, transparent);
 }
 .ask-result-head {
   display: flex;
@@ -1750,14 +1753,14 @@ body:has([data-developer-doc-shell]) footer.site-content-shell {
   margin-top: 12px;
   padding: 9px 16px;
   border-radius: 999px;
-  background: var(--avana-cyan);
+  background: var(--avana-purple);
   color: #fff;
   font-size: 13px;
   font-weight: var(--fw-500);
   transition: background-color 200ms;
 }
 .ask-cta:hover {
-  background: #0098bd;
+  background: color-mix(in oklab, var(--avana-purple) 90%, #fff);
 }
 .ask-composer {
   display: flex;
@@ -1773,7 +1776,7 @@ body:has([data-developer-doc-shell]) footer.site-content-shell {
 }
 .ask-composer:focus-within,
 .ask-conversation[data-step="1"] .ask-composer {
-  border-color: color-mix(in oklab, var(--avana-cyan) 45%, transparent);
+  border-color: var(--avana-purple-light);
 }
 .ask-composer > svg {
   flex-shrink: 0;
@@ -1861,13 +1864,13 @@ body:has([data-developer-doc-shell]) footer.site-content-shell {
   animation: ask-reveal 300ms ease-out both;
 }
 .ask-work-steps li[data-complete="true"] { color: var(--muted-foreground); }
-.ask-work-steps li > svg { flex-shrink: 0; color: var(--avana-cyan); }
+.ask-work-steps li > svg { flex-shrink: 0; color: var(--avana-purple); }
 .ask-work-spinner {
   width: 13px;
   height: 13px;
   flex-shrink: 0;
-  border: 1.5px solid #d5eff5;
-  border-top-color: var(--avana-cyan);
+  border: 1.5px solid color-mix(in oklab, var(--avana-purple-light) 45%, #fff);
+  border-top-color: var(--avana-purple);
   border-radius: 50%;
   animation: ask-work-spin 900ms linear infinite;
 }
@@ -1963,5 +1966,55 @@ body:has([data-developer-doc-shell]) footer.site-content-shell {
     --fw-400: 360;
     --fw-500: 460;
     --fw-600: 560;
+  }
+}
+
+/* Avana logo: the four wing feathers unfold once on load and sway on hover. CSS only. */
+.avana-wordmark__wing {
+  transform-box: fill-box;
+  transform-origin: 0% 100%;
+  animation: avana-wing-unfold 720ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--wing, 0) * 70ms + 120ms);
+}
+
+.avana-wordmark-link:hover .avana-wordmark__wing,
+.avana-wordmark-link:focus-visible .avana-wordmark__wing {
+  animation-name: avana-wing-unfold, avana-wing-sway;
+  animation-duration: 720ms, 560ms;
+  animation-delay: 0ms, calc(var(--wing, 0) * 45ms);
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1), ease-in-out;
+}
+
+@keyframes avana-wing-unfold {
+  from {
+    opacity: 0;
+    transform: rotate(-32deg) scale(0.55);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes avana-wing-sway {
+  0%,
+  100% {
+    transform: none;
+  }
+  45% {
+    transform: rotate(-9deg);
+  }
+}
+
+.avana-wordmark--still .avana-wordmark__wing,
+.avana-wordmark-link:hover .avana-wordmark--still .avana-wordmark__wing {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .avana-wordmark__wing,
+  .avana-wordmark-link:hover .avana-wordmark__wing,
+  .avana-wordmark-link:focus-visible .avana-wordmark__wing {
+    animation: none;
   }
 }

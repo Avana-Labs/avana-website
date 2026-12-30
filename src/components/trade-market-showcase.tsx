@@ -190,7 +190,7 @@ export default function TradeMarketShowcase() {
       <div className="site-content-shell">
         <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
           <div className="flex max-w-[600px] flex-col gap-2">
-            <SectionEyebrow tone="emerald">{t("Lend assets you already hold")}</SectionEyebrow>
+            <SectionEyebrow tone="emerald">{t("Earn on assets you already hold")}</SectionEyebrow>
             <SectionTitle className="max-w-none">
               {t("Supply Stablecoins, Eth and others.")}
             </SectionTitle>

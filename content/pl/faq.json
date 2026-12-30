@@ -290,23 +290,23 @@
     },
     {
       "id": "multiply-markets",
-      "name": "Rynki Multiply",
+      "name": "Rynki Leverage",
       "summary": "",
       "questions": [
         {
           "id": "what-is-avana-multiply",
-          "q": "Co to jest Avana Mnożenie?",
-          "a": "Multiply to przepływ w publicznym sandboksie Avana pod adresem app.avana.cc. W jednym procesie pożycza pod zabezpieczenie LP i reinwestuje pożyczone środki, aby zwiększyć ekspozycję. Sandbox używa symulowanych aktywów i nie wykonuje transakcji w łańcuchu.\n\nMultiply nie jest częścią rynków Aave V4 Avana, które obejmują pożyczanie pod pozycje Uniswap v3 na Ethereum i pozycje Aerodrome Slipstream na Base."
+          "q": "Czym jest Avana Leverage?",
+          "a": "Leverage to przepływ w publicznym sandboksie Avana pod adresem app.avana.cc. W jednym procesie pożycza pod zabezpieczenie LP i reinwestuje pożyczone środki, aby zwiększyć ekspozycję. Sandbox używa symulowanych aktywów i nie wykonuje transakcji w łańcuchu.\n\nLeverage nie jest częścią rynków Aave V4 Avana, które obejmują pożyczanie pod pozycje Uniswap v3 na Ethereum i pozycje Aerodrome Slipstream na Base."
         },
         {
           "id": "how-is-multiply-different-from-borrowing",
-          "q": "Czym różni się mnożenie od pożyczania?",
-          "a": "Pożyczka daje aktywa, z których można korzystać bezpośrednio, dopóki konto pozostaje w dobrej kondycji. Multiply wykorzystuje zdolność pożyczkową opartą na LP w ramach zarządzanej strategii. Pożyczony kapitał trafia do zatwierdzonej ekspozycji i jest śledzony jako jedna pozycja.\n\nMultiply dodaje dźwignię. Dźwignia zwiększa efektywność kapitałową i potencjalne zyski, ale zwiększa również ryzyko spadków, ryzyko likwidacji i wrażliwość na zmiany cen. Gdy pozycja jest zapętlona, widok kondycji ma większe, a nie mniejsze znaczenie."
+          "q": "Czym Leverage różni się od pożyczania?",
+          "a": "Pożyczka daje aktywa, z których można korzystać bezpośrednio, dopóki konto pozostaje w dobrej kondycji. Leverage wykorzystuje zdolność pożyczkową opartą na LP w ramach zarządzanej strategii. Pożyczony kapitał trafia do zatwierdzonej ekspozycji i jest śledzony jako jedna pozycja.\n\nLeverage dodaje do pozycji dług. To zwiększa efektywność kapitałową i potencjalne zyski, ale zwiększa również ryzyko spadków, ryzyko likwidacji i wrażliwość na zmiany cen. Gdy pozycja ma dźwignię, widok kondycji ma większe, a nie mniejsze znaczenie."
         },
         {
           "id": "do-i-keep-lp-while-using-multiply",
-          "q": "Czy zachowuję mój LP podczas używania Multiply?",
-          "a": "Tak. Pozycja LP pozostaje bazą zabezpieczenia, dopóki pozycja Multiply jest otwarta. Nie musisz wychodzić z pozycji AMM, aby uzyskać lewarowaną ekspozycję.\n\nPozycja LP nadal zabezpiecza zadłużenie, więc obowiązują zasady dotyczące zabezpieczeń i może ona zostać zlikwidowana, jeśli konto znajdzie się w złej kondycji. Użytkownicy monitorują wartość zabezpieczenia, zadłużenie, dźwignię i bufor do likwidacji przez cały czas, gdy pętla jest otwarta."
+          "q": "Czy zachowuję mój LP podczas korzystania z Leverage?",
+          "a": "Tak. Pozycja LP pozostaje bazą zabezpieczenia, dopóki pozycja Leverage jest otwarta. Nie musisz wychodzić z pozycji AMM, aby uzyskać lewarowaną ekspozycję.\n\nPozycja LP nadal zabezpiecza zadłużenie, więc obowiązują zasady dotyczące zabezpieczeń i może ona zostać zlikwidowana, jeśli konto znajdzie się w złej kondycji. Użytkownicy monitorują wartość zabezpieczenia, zadłużenie, dźwignię i bufor do likwidacji przez cały czas, gdy pozycja jest otwarta."
         },
         {
           "id": "what-limits-maximum-leverage",
@@ -333,7 +333,7 @@
         {
           "id": "what-users-monitor",
           "q": "Co użytkownicy monitorują po otwarciu pozycji?",
-          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Multiply flow, users also see leverage level and unwind controls."
+          "a": "Borrowers monitor health factor, debt, collateral value, borrowing rate, range status, the market's price state and distance to liquidation. The app shows these values, including recommended and maximum borrow amounts and cap headroom.\n\nIn the sandbox Leverage flow, users also see leverage level and unwind controls."
         }
       ]
     }

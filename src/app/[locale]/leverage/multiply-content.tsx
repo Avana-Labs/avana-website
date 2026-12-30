@@ -39,13 +39,13 @@ const loopingBenefits: {
   {
     title: "Skip the busywork",
     description:
-      "Avana opens the full loop so you can skip manual borrow, swap, and redeposit steps.",
+      "Avana opens the full position so you can skip manual borrow, swap, and redeposit steps.",
     icon: MousePointerClick,
   },
   {
     title: "Set your own multiple",
     description:
-      "Pick how aggressive the loop should be and stop where risk still feels right for you.",
+      "Pick how aggressive the leverage should be and stop where risk still feels right for you.",
     icon: Layers,
   },
   {
@@ -66,7 +66,7 @@ const leverageWorkflowSteps = [
   {
     title: "Pick a market",
     description:
-      "Choose your multiply market while watching loop APY and the liquidation threshold for that setup.",
+      "Choose your leverage market while watching its APY and the liquidation threshold for that setup.",
   },
   {
     title: "Set leverage",
@@ -74,7 +74,7 @@ const leverageWorkflowSteps = [
       "Deposit a supported LP position, then set your target exposure and multiplier for that market.",
   },
   {
-    title: "Open the loop",
+    title: "Open the position",
     description: "Avana handles the borrow, swap, and redeposit sequence to establish your chosen exposure.",
   },
 ] as const
@@ -126,7 +126,7 @@ const leverageFaqItems: InlineFaqItem[] = [
 
 export async function generateMetadata({ params }: LocaleParamsProps) {
   const locale = await resolveLocaleParam(params)
-  return createPageMetadata(locale, "multiply", "/multiply", {
+  return createPageMetadata(locale, "multiply", "/leverage", {
     keywords: ["LP leverage","AMM leverage","DeFi leverage","DeFi perps","LP perps","LP collateral","Aave v4"],
   })
 }
@@ -154,7 +154,7 @@ export default async function MultiplyPage({ params }: LocaleParamsProps) {
           href="https://app.avana.cc"
           target="_blank"
           rel="noreferrer"
-          className="inline-flex items-center justify-center rounded-full bg-[#01AACF] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#00a0c2]"
+          className="inline-flex items-center justify-center rounded-full bg-brand px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-brand/90"
         >
           Launch Testnet
         </Link>
@@ -171,7 +171,7 @@ export default async function MultiplyPage({ params }: LocaleParamsProps) {
           <div className="flex flex-col gap-6">
             <div className="flex max-w-[600px] flex-col gap-2">
               <SectionIntro
-                eyebrow="Build your first loop in three steps"
+                eyebrow="Build your first leveraged position in three steps"
                 eyebrowTone="rose"
                 title="Choose a market, set your leverage, and let Avana handle the borrow-and-reinvest sequence."
               />
@@ -215,7 +215,7 @@ export default async function MultiplyPage({ params }: LocaleParamsProps) {
                   key={feature.title}
                   className="flex flex-col bg-transparent"
                 >
-                  <feature.icon className="h-11 w-11 text-type-accent" strokeWidth={1.5} aria-hidden="true" />
+                  <feature.icon className="h-11 w-11 text-brand" strokeWidth={1.5} aria-hidden="true" />
                   <FeatureCardTitle className="mt-5">{feature.title}</FeatureCardTitle>
                   <FeatureCardDescription className="mt-2 max-w-[22rem]">
                     {feature.description}

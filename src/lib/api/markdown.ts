@@ -49,8 +49,8 @@ ${SITE_NAME} is a DeFi lending protocol that turns liquidity provider (LP) posit
 ## Products
 
 - **Borrow** — Post LP tokens as collateral and draw stablecoins or blue-chip assets without unwinding your position.
-- **Lend** — Supply assets to the Aave v4 Lend Spoke that funds LP-collateralized markets.
-- **Multiply** — Loop LP collateral to increase exposure with managed liquidation risk.
+- **Earn** — Supply assets to the Aave v4 Lend Spoke that funds LP-collateralized markets.
+- **Leverage** — Borrow against LP collateral and reinvest it to increase exposure, with managed liquidation risk.
 
 ## Use ${SITE_NAME} when you need to
 
@@ -92,12 +92,12 @@ Answers to common questions about borrowing against LP positions, supported pool
   "/borrow": withFooter(`# Borrow on ${SITE_NAME}
 
 Post Uniswap, Curve, Balancer, and other LP tokens as collateral and borrow against them while continuing to earn trading fees. See ${SITE_URL}/borrow.`),
-  "/lend": withFooter(`# Lend on ${SITE_NAME}
+  "/earn": withFooter(`# Earn on ${SITE_NAME}
 
 Supply assets to the Aave v4 Lend Spoke that funds LP-collateralized markets. See ${SITE_URL}/lend.`),
-  "/multiply": withFooter(`# Multiply on ${SITE_NAME}
+  "/leverage": withFooter(`# Leverage on ${SITE_NAME}
 
-Loop LP collateral to increase exposure with managed liquidation risk. See ${SITE_URL}/multiply.`),
+Leverage LP collateral to increase exposure with managed liquidation risk. See ${SITE_URL}/leverage.`),
 }
 
 function notFoundMarkdown(path: string): string {

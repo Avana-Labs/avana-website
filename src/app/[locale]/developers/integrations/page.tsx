@@ -168,7 +168,7 @@ export default async function SupportedIntegrationsPage({ params }: LocaleParams
       <DeveloperScrollSpyRail
         sections={sections}
         pageSummary="How to integrate with Avana's contracts directly on Ethereum and Base."
-        sectionColor="cyan"
+        sectionColor="purple"
       />
     </div>
   ))

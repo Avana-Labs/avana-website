@@ -276,7 +276,7 @@ export default async function RouterContractPage({ params }: LocaleParamsProps) 
       <DeveloperScrollSpyRail
         sections={sections}
         pageSummary="Every AaveAdapter borrower function, its gates, call bounds, events and errors."
-        sectionColor="cyan"
+        sectionColor="purple"
       />
     </div>
   ))
