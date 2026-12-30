@@ -99,8 +99,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     applicationName: SITE_NAME,
     category: "Finance",
     icons: {
-      icon: [{ url: "/Avana-Favicon-180.png", type: "image/png", sizes: "180x180" }],
-      shortcut: "/Avana-Favicon-180.png",
+      icon: [{ url: "/favicon.svg", type: "image/svg+xml", sizes: "any" }],
+      shortcut: "/favicon.svg",
       apple: "/Avana-Favicon-180.png",
     },
     metadataBase: new URL(SITE_URL),
