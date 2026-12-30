@@ -18,7 +18,7 @@ const bookCoverThemes = [
   {
     cover: "bg-[#0F1518]",
     coverColor: "#0F1518",
-    spineColor: "#01AACF",
+    spineColor: "#978EFF",
     text: "text-white",
     muted: "text-white/90",
     number: "text-white/90",
@@ -40,8 +40,8 @@ const bookCoverThemes = [
     number: "text-white/90",
   },
   {
-    cover: "bg-[#01AACF]",
-    coverColor: "#01AACF",
+    cover: "bg-brand",
+    coverColor: "#978EFF",
     spineColor: "#2F414B",
     text: "text-[#0F1518]",
     muted: "text-foreground",
@@ -50,7 +50,7 @@ const bookCoverThemes = [
   {
     cover: "bg-[#2F414B]",
     coverColor: "#2F414B",
-    spineColor: "#01AACF",
+    spineColor: "#978EFF",
     text: "text-white",
     muted: "text-white/90",
     number: "text-white/90",
@@ -196,7 +196,7 @@ export function BlogIndex({
                     aria-current={active ? "page" : undefined}
                     className={`inline-flex shrink-0 items-center justify-center rounded-full px-4 py-2 text-xs font-semibold transition-colors ${
                       active
-                        ? "bg-[#01AACF] text-white hover:bg-[#00a0c2]"
+                        ? "bg-brand text-white hover:bg-brand/90"
                         : "border border-gray-300 bg-white text-gray-900 hover:bg-gray-100"
                     }`}
                   >

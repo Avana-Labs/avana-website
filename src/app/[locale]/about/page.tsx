@@ -64,7 +64,7 @@ export default async function AboutPage({ params }: LocaleParamsProps) {
             >
               <span>{`Introducing ${SITE_NAME}:`}</span>
               <br />
-              <span className="text-type-accent">
+              <span className="text-brand">
                 The lending market for AMM liquidity.
               </span>
             </h1>
@@ -110,7 +110,7 @@ export default async function AboutPage({ params }: LocaleParamsProps) {
                       key={title}
                       className="flex h-full flex-col rounded-2xl border border-border bg-card p-5 md:min-h-[17rem] md:p-6"
                     >
-                      <Icon className="size-7 text-type-accent" strokeWidth={1.8} aria-hidden="true" />
+                      <Icon className="size-7 text-brand" strokeWidth={1.8} aria-hidden="true" />
                       <FeatureCardTitle as="h2" className="mt-7">
                         {number}. {title}
                       </FeatureCardTitle>

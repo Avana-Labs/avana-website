@@ -118,7 +118,7 @@ export default async function DocumentationPage({ params }: LocaleParamsProps) {
           <Link href="/developers/integrations/router-contract">Router &amp; Adapters</Link>
         </nav>
       </div>
-      <DeveloperScrollSpyRail sections={sections} sectionColor="cyan" />
+      <DeveloperScrollSpyRail sections={sections} sectionColor="purple" />
     </div>
   ))
 }

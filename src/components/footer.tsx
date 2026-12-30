@@ -58,7 +58,7 @@ export default async function Footer(): Promise<React.JSX.Element> {
       label: t("footer.socialAria", { network: t("footer.twitter") }),
       name: t("footer.twitter"),
       icon: socialIcons.twitter,
-      className: "bg-[#01AACF] text-white hover:bg-[#00a0c2]",
+      className: "bg-brand text-white hover:bg-brand/90",
     },
     {
       href: SOCIAL_URLS.github,
@@ -138,7 +138,7 @@ export default async function Footer(): Promise<React.JSX.Element> {
                     target="_blank"
                     rel="noreferrer"
                     className={cn(
-                      "group inline-flex h-8 min-w-0 items-center gap-1.5 rounded-full px-3 text-sm font-medium leading-none transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-type-accent/50",
+                      "group inline-flex h-8 min-w-0 items-center gap-1.5 rounded-full px-3 text-sm font-medium leading-none transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/50",
                       link.className,
                     )}
                   >

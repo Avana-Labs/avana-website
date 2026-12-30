@@ -29,7 +29,7 @@ interface TableOfContentsItem {
   title: string
 }
 
-type SidebarTone = "blue" | "emerald" | "violet" | "amber" | "cyan" | "rose" | "slate"
+type SidebarTone = "blue" | "emerald" | "violet" | "amber" | "purple" | "rose" | "slate"
 
 interface BlogPostLayoutProps {
   title: string

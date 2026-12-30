@@ -10,7 +10,7 @@ const BRAND_KIT_URL = "/avana-brand-kit.zip"
 const brandSections = {
   logo: { eyebrow: "Choose a mark for your layout", title: "Use the full wordmark or standalone icon in an approved colorway." },
   typography: { eyebrow: "Set the tone with type", title: "Diatype is primary; use Outfit where Diatype is unavailable." },
-  color: { eyebrow: "Build with the core palette", title: "Pair white and ink with Avana cyan for emphasis." },
+  color: { eyebrow: "Build with the core palette", title: "Pair white and ink with Avana purple for emphasis." },
   guidelines: { eyebrow: "Keep the logo intact", title: "Give it clear space and avoid stretching, recoloring, or adding effects." },
 } as const
 
@@ -60,7 +60,7 @@ export default async function BrandPage({ params }: LocaleParamsProps) {
             <a
               href={BRAND_KIT_URL}
               download
-              className="group inline-flex h-10 items-center justify-center gap-2 rounded-full border border-foreground/80 bg-background px-5 text-[0.98rem] font-semibold tracking-[-0.02em] text-foreground transition-[background-color,border-color,color] duration-200 ease-out hover:border-[#01AACF] hover:bg-[#01AACF] hover:text-white"
+              className="group inline-flex h-10 items-center justify-center gap-2 rounded-full border border-foreground/80 bg-background px-5 text-[0.98rem] font-semibold tracking-[-0.02em] text-foreground transition-[background-color,border-color,color] duration-200 ease-out hover:border-brand hover:bg-brand hover:text-white"
             >
               <span>Download Kit</span>
               <Download className="h-4 w-4 transition-transform duration-200 ease-out group-hover:translate-y-0.5" />
@@ -73,7 +73,7 @@ export default async function BrandPage({ params }: LocaleParamsProps) {
         <div className="site-content-shell">
           <section className="site-section-gap">
             <div className="mb-8 space-y-3 md:mb-12">
-              <SectionEyebrow tone="cyan">{brandSections.logo.eyebrow}</SectionEyebrow>
+              <SectionEyebrow tone="purple">{brandSections.logo.eyebrow}</SectionEyebrow>
               <SectionTitle>{brandSections.logo.title}</SectionTitle>
             </div>
 
@@ -82,7 +82,7 @@ export default async function BrandPage({ params }: LocaleParamsProps) {
 
           <section className="site-section-gap">
             <div className="mb-8 space-y-3 md:mb-12">
-              <SectionEyebrow tone="cyan">{brandSections.typography.eyebrow}</SectionEyebrow>
+              <SectionEyebrow tone="purple">{brandSections.typography.eyebrow}</SectionEyebrow>
               <SectionTitle>{brandSections.typography.title}</SectionTitle>
             </div>
 
@@ -123,7 +123,7 @@ export default async function BrandPage({ params }: LocaleParamsProps) {
 
           <section className="site-section-gap">
             <div className="mb-8 space-y-3 md:mb-12">
-              <SectionEyebrow tone="cyan">{brandSections.color.eyebrow}</SectionEyebrow>
+              <SectionEyebrow tone="purple">{brandSections.color.eyebrow}</SectionEyebrow>
               <SectionTitle>{brandSections.color.title}</SectionTitle>
             </div>
 
@@ -132,7 +132,7 @@ export default async function BrandPage({ params }: LocaleParamsProps) {
 
           <section className="site-section-gap">
             <div className="mb-8 space-y-3 md:mb-12">
-              <SectionEyebrow tone="cyan">{brandSections.guidelines.eyebrow}</SectionEyebrow>
+              <SectionEyebrow tone="purple">{brandSections.guidelines.eyebrow}</SectionEyebrow>
               <SectionTitle>{brandSections.guidelines.title}</SectionTitle>
             </div>
 

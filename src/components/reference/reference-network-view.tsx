@@ -104,10 +104,10 @@ export function ReferenceNetworkView({
                     aria-controls="reference-network-panel"
                     onClick={() => select(network.id)}
                     className={cn(
-                      "inline-flex items-center gap-2 rounded-full border py-1.5 pr-4 type-doc-body transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#01AACF]",
+                      "inline-flex items-center gap-2 rounded-full border py-1.5 pr-4 type-doc-body transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand",
                       network.icon ? "pl-2" : "pl-4",
                       selected
-                        ? "border-[#01AACF] bg-[#01AACF]/10 text-foreground"
+                        ? "border-brand bg-brand-light/30 text-foreground"
                         : "border-border text-type-secondary hover:border-gray-300 hover:text-foreground",
                     )}
                   >

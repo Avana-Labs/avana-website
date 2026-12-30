@@ -293,13 +293,13 @@ function HeroSectionBody(locale: AppLocale, spokeLabel: (pool: HomepagePool) => 
                             >
                               <path
                                 d="M46 82 V147 H67"
-                                stroke="#01AACF"
+                                stroke="#978EFF"
                                 strokeWidth="2"
                                 strokeLinecap="round"
                                 strokeLinejoin="round"
                               />
-                              <circle cx="46" cy="82" r="3.5" fill="#01AACF" />
-                              <circle cx="67" cy="147" r="3.5" fill="#01AACF" />
+                              <circle cx="46" cy="82" r="3.5" fill="#978EFF" />
+                              <circle cx="67" cy="147" r="3.5" fill="#978EFF" />
                             </svg>
 
                             {/* Net APY chip (top-right) */}
@@ -336,7 +336,7 @@ function HeroSectionBody(locale: AppLocale, spokeLabel: (pool: HomepagePool) => 
 
                             {/* Supply card */}
                             <div
-                              className="absolute rounded-2xl bg-card px-3 py-2.5 ring-1 ring-[#01AACF]/30"
+                              className="absolute rounded-2xl bg-card px-3 py-2.5 ring-1 ring-brand/30"
                               style={{ left: "2%", top: "8%", width: "70%", height: "33%" }}
                             >
                               <span className="block text-[10px] font-medium text-muted-foreground">Supply</span>
@@ -358,7 +358,7 @@ function HeroSectionBody(locale: AppLocale, spokeLabel: (pool: HomepagePool) => 
 
                             {/* Borrower demand card */}
                             <div
-                              className="absolute rounded-2xl bg-card px-3 py-2.5 ring-1 ring-[#01AACF]/30"
+                              className="absolute rounded-2xl bg-card px-3 py-2.5 ring-1 ring-brand/30"
                               style={{ left: "28%", top: "57%", width: "70%", height: "33%" }}
                             >
                               <span className="block text-[10px] font-medium text-muted-foreground">Borrowed</span>

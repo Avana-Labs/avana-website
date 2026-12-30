@@ -46,7 +46,7 @@ export default function Header(): React.JSX.Element {
             href="https://app.avana.cc"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-[#01AACF] px-3 py-1.5 text-xs leading-none text-white transition-colors hover:bg-[#00a0c2]"
+            className="inline-flex shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-brand px-3 py-1.5 text-xs leading-none text-white transition-colors hover:bg-brand/90"
           >
             {t("cta.sandboxLong")}
             <ArrowRight className="size-3 shrink-0 rtl:rotate-180" aria-hidden />

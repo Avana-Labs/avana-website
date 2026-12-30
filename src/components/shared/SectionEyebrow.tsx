@@ -5,7 +5,7 @@ export type SectionEyebrowTone =
   | "emerald"
   | "violet"
   | "amber"
-  | "cyan"
+  | "purple"
   | "rose"
   | "slate"
 

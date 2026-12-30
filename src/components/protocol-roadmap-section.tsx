@@ -88,7 +88,7 @@ function getRoadmapDisplayLabel(label: string) {
 
 function RoadmapMilestoneIcon({ label }: { label: string }) {
   const normalized = label.toLowerCase()
-  const iconClassName = "h-3.5 w-3.5 text-type-accent"
+  const iconClassName = "h-3.5 w-3.5 text-brand"
 
   if (
     normalized.includes("risk") ||
@@ -142,7 +142,7 @@ export default async function ProtocolRoadmapSection({ locale }: { locale: AppLo
   return withMarketingI18n(locale, ['protocol-roadmap-section'], (
     <section className="space-y-8" id="roadmap">
       <div className="space-y-3">
-        <SectionEyebrow tone="cyan">Roadmap</SectionEyebrow>
+        <SectionEyebrow tone="purple">Roadmap</SectionEyebrow>
         <SectionTitle>Borrow comes first, followed by Lend and Multiply.</SectionTitle>
       </div>
 

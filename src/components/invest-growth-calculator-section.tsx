@@ -100,7 +100,7 @@ export default function InvestGrowthCalculatorSection() {
               <p className="text-sm font-semibold tracking-[-0.03em] text-type-tertiary">
                 {t("Avana APY")}
               </p>
-              <div className="inline-flex items-center rounded-full bg-[#01AACF]/10 px-4 py-2 text-type-accent ring-1 ring-[#01AACF]/25">
+              <div className="inline-flex items-center rounded-full bg-brand-light/30 px-4 py-2 text-type-accent ring-1 ring-brand/25">
                 <span className="text-[1.15rem] font-semibold tracking-[-0.04em] md:text-[1.35rem]">
                   12.0%
                 </span>
@@ -121,7 +121,7 @@ export default function InvestGrowthCalculatorSection() {
                   inputMode="numeric"
                   value={depositInputDisplay}
                   onChange={(event) => setDepositInput(event.target.value.replace(/[^\d]/g, ""))}
-                  className={`h-14 w-full rounded-[20px] border border-border bg-card pl-11 pr-5 tracking-[-0.05em] text-foreground outline-none transition focus:border-type-accent/50 md:h-16 ${depositInputSize}`}
+                  className={`h-14 w-full rounded-[20px] border border-border bg-card pl-11 pr-5 tracking-[-0.05em] text-foreground outline-none transition focus:border-brand/50 md:h-16 ${depositInputSize}`}
                 />
               </div>
             </div>
@@ -144,7 +144,7 @@ export default function InvestGrowthCalculatorSection() {
                   max={MAX_MONTHS}
                   value={months}
                   onChange={(event) => setMonths(Number(event.target.value))}
-                  className="h-1.5 w-full cursor-pointer appearance-none rounded-full bg-muted accent-type-accent"
+                  className="h-1.5 w-full cursor-pointer appearance-none rounded-full bg-muted accent-brand"
                 />
                 <div
                   className="absolute top-6 -translate-x-1/2 rounded-full border border-border bg-card px-3 py-1.5 text-center text-foreground shadow-sm md:top-8 md:px-4 md:py-2"
@@ -166,7 +166,7 @@ export default function InvestGrowthCalculatorSection() {
                     <p className="text-sm font-semibold uppercase tracking-[0.18em] text-type-accent">
                       {t("Projected Value")}
                     </p>
-                    <p className="text-[2.35rem] whitespace-nowrap leading-[0.9] tracking-[-0.08em] text-type-accent">
+                    <p className="text-[2.35rem] whitespace-nowrap leading-[0.9] tracking-[-0.08em] text-brand">
                       {projectedValueDisplay}
                     </p>
                   </div>
@@ -185,7 +185,7 @@ export default function InvestGrowthCalculatorSection() {
                 <p className="text-sm font-semibold uppercase tracking-[0.18em] text-type-accent">
                   {t("Projected Value")}
                 </p>
-                <p className={`${projectedValueSize} max-w-full whitespace-nowrap leading-[0.88] tracking-[-0.09em] text-type-accent`}>
+                <p className={`${projectedValueSize} max-w-full whitespace-nowrap leading-[0.88] tracking-[-0.09em] text-brand`}>
                   {projectedValueDisplay}
                 </p>
                 <div className="flex flex-wrap items-center gap-3">

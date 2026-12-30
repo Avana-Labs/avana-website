@@ -19,15 +19,21 @@ function contrast(a, b) {
   return (values[0] + 0.05) / (values[1] + 0.05);
 }
 
-test("the accent token remains Avana cyan", () => {
-  assert.equal(color("--color-type-accent"), "#01AACF");
+test("the brand tokens are the Avana purples", () => {
+  assert.equal(color("--color-brand"), "#978EFF");
+  assert.equal(color("--color-brand-light"), "#BAB7FF");
+});
+
+test("accent text stays readable on white", () => {
+  assert.equal(color("--color-type-accent"), color("--avana-ink"));
+  assert.ok(contrast(color("--color-type-accent"), "#ffffff") >= 4.5);
 });
 
 test("the existing unified gray remains readable on white", () => {
   assert.ok(contrast(color("--type-color-secondary"), "#ffffff") >= 4.5);
 });
 
-test("Avana cyan controls keep white text", () => {
+test("Avana purple controls keep white text", () => {
   const files = [
     "src/app/[locale]/brand/page.tsx",
     "src/app/[locale]/lend/page.tsx",
@@ -44,7 +50,7 @@ test("Avana cyan controls keep white text", () => {
 
   for (const file of files) {
     const source = readFileSync(file, "utf8");
-    assert.doesNotMatch(source, /bg-\[#01AACF\][^"`\n]*text-foreground/);
-    assert.doesNotMatch(source, /hover:bg-\[#01AACF\][^"`\n]*hover:text-foreground/);
+    assert.doesNotMatch(source, /\bbg-brand\b(?![-/])[^"`\n]*text-foreground/);
+    assert.doesNotMatch(source, /hover:bg-brand\b(?![-/])[^"`\n]*hover:text-foreground/);
   }
 });

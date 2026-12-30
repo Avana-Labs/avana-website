@@ -1,7 +1,7 @@
 import styles from "./network-badge.module.css"
 
 /**
- * The webapp's network badge (monorepo webapp/app/components/network-badge.tsx): a light-blue pill
+ * The webapp's network badge (monorepo webapp/app/components/network-badge.tsx): a light-purple pill
  * with the network icon, an uppercase label and sparkles on hover. Used on the reference pages
  * whose values are testnet values, so they are not mistaken for mainnet.
  */

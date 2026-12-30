@@ -99,7 +99,7 @@ export function BorrowAgainstLP({ locale }: { locale: AppLocale }) {
           height: 100%;
           width: 49%;
           border-radius: 9999px;
-          background: #01aacf;
+          background: #978EFF;
         }
       `}</style>
     </div>

@@ -120,7 +120,7 @@ export default function InvestApySection() {
     <section className="bg-white site-section-gap">
       <div className="site-content-shell">
         <div className="space-y-4">
-          <SectionEyebrow tone="cyan">{eyebrow}</SectionEyebrow>
+          <SectionEyebrow tone="purple">{eyebrow}</SectionEyebrow>
           <SectionTitle className="max-w-none">
             {sectionTitle}
           </SectionTitle>
@@ -179,7 +179,7 @@ export default function InvestApySection() {
                   <div
                     className={cn(
                       "mb-5 h-[3px] w-full rounded-full transition-colors duration-200",
-                      active ? "bg-[#01AACF]" : "bg-muted",
+                      active ? "bg-brand" : "bg-muted",
                     )}
                   />
                   <h3

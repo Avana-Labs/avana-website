@@ -209,7 +209,7 @@ export default async function MarketLifecyclePage({ params }: LocaleParamsProps)
       <DeveloperScrollSpyRail
         sections={sections}
         pageSummary="Market states, deployment operations, delays, offboarding ramp, closure and relisting."
-        sectionColor="cyan"
+        sectionColor="purple"
       />
     </div>
   ))

@@ -238,7 +238,7 @@ export default async function AllowedPoolsPage({ params }: LocaleParamsProps) {
       <DeveloperScrollSpyRail
         sections={sections}
         pageSummary="Launch markets, listing criteria, excluded tokens and AMM integration rules."
-        sectionColor="cyan"
+        sectionColor="purple"
       />
     </div>
   ))

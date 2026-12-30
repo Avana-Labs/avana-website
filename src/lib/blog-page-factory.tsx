@@ -10,7 +10,7 @@ import { blogPosts, blogPostsBySlug, type BlogPostDefinition, type BlogSection }
 import { defaultLocale, type AppLocale } from "@/i18n/locales"
 import { absoluteLocaleUrl, languageAlternates } from "@/lib/i18n/path"
 
-const sectionTones = ["amber", "violet", "cyan", "emerald", "rose", "slate", "blue"] as const
+const sectionTones = ["amber", "violet", "purple", "emerald", "rose", "slate", "blue"] as const
 
 export function getBlogPost(slug: string): BlogPostDefinition {
   const post = blogPostsBySlug.get(slug)

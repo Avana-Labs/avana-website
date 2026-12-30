@@ -26,7 +26,7 @@
  * - Getting Started (emerald)
  * - Protocol Architecture (violet)
  * - Liquidation Framework (amber)
- * - Supported Integrations (cyan)
+ * - Supported Integrations (purple)
  * - Safety Mechanisms (rose)
  * - Security & Legal (slate)
  * 
@@ -197,11 +197,11 @@ export const navigationSections = [
 
 // Active section styling — accent tints work in both light and dark mode
 const activeSectionStyles = {
-  headerBg: "bg-type-accent/10",
+  headerBg: "bg-brand-light/25",
   headerText: "text-type-accent",
-  itemBg: "bg-type-accent/15",
+  itemBg: "bg-brand-light/35",
   itemText: "text-type-accent",
-  icon: "text-type-accent",
+  icon: "text-brand",
 } as const
 
 const sectionColors: Record<string, typeof activeSectionStyles> = {
