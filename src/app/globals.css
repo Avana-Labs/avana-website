@@ -2006,6 +2006,11 @@ body:has([data-developer-doc-shell]) footer.site-content-shell {
   }
 }
 
+.avana-wordmark--still .avana-wordmark__wing,
+.avana-wordmark-link:hover .avana-wordmark--still .avana-wordmark__wing {
+  animation: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .avana-wordmark__wing,
   .avana-wordmark-link:hover .avana-wordmark__wing,

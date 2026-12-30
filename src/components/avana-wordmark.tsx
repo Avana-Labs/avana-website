@@ -1,26 +1,29 @@
-import type React from "react";
+import type React from "react"
 
 // Avana full logo as inline vector: letters plus the four wing feathers, drawn in currentColor.
 // The feathers unfold once on load and sway on hover (CSS only, see .avana-wordmark in globals.css).
-export const WORDMARK_VIEWBOX = "0 -335 4118 1635";
+export const WORDMARK_VIEWBOX = "0 -335 4118 1635"
 /** Just the wings, for tight spaces such as the phone header. */
-export const WINGS_VIEWBOX = "2640 -335 1478 1635";
-export const WORDMARK_ASPECT = 2.5189;
+export const WINGS_VIEWBOX = "2640 -335 1478 1635"
+export const WORDMARK_ASPECT = 2.5189
 
 export function AvanaWordmark({
   title,
   className,
   wingsOnly = false,
+  still = false,
 }: {
-  title?: string;
-  className?: string;
-  wingsOnly?: boolean;
+  title?: string
+  className?: string
+  wingsOnly?: boolean
+  /** No wing motion, for small marks inside menus. */
+  still?: boolean
 }): React.JSX.Element {
   return (
     <svg
       viewBox={wingsOnly ? WINGS_VIEWBOX : WORDMARK_VIEWBOX}
       xmlns="http://www.w3.org/2000/svg"
-      className={["avana-wordmark", className].filter(Boolean).join(" ")}
+      className={["avana-wordmark", still && "avana-wordmark--still", className].filter(Boolean).join(" ")}
       role={title ? "img" : undefined}
       aria-hidden={title ? undefined : true}
       aria-label={title}
@@ -73,5 +76,5 @@ export function AvanaWordmark({
         />
       </g>
     </svg>
-  );
+  )
 }

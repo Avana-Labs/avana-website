@@ -17,7 +17,7 @@ export function AppNetworkIcon({ id }: { id: (typeof APP_NETWORK_LINKS)[number][
   if (id === "sandbox") {
     return (
       <span className="inline-flex size-6 shrink-0 items-center justify-center text-[#0F1518]">
-        <AvanaWordmark wingsOnly className="h-5 w-auto" />
+        <AvanaWordmark wingsOnly still className="h-5 w-auto" />
       </span>
     )
   }
